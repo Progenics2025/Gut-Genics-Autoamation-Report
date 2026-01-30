@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -29,11 +30,16 @@
             position: relative;
             overflow: hidden;
             page-break-after: always;
-            /* Match other pages width */
-            max-width: 1200px;
-            margin: 0 auto 50px auto;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            /* Force break after cover */
+            break-after: always;
+            /* Full page dimensions - matched to html2canvas windowWidth of 1200px */
+            /* A4 Ratio (210/297) -> 1200px width requires ~1698px height */
+            width: 100%;
+            min-height: 1698px;
+            aspect-ratio: 210/297;
+            margin: 0;
+            border-radius: 0;
+            box-shadow: none;
         }
 
         @page {
@@ -41,15 +47,7 @@
             margin: 0;
         }
 
-        @media print {
-            .cover-page {
-                width: 210mm;
-                height: 297mm;
-                margin: 0;
-                padding: 40px;
-                page-break-after: always;
-            }
-        }
+
 
         .cover-page::before {
             content: '';
@@ -149,26 +147,32 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            justify-content: flex-start;
+            /* Moved from center to top */
             position: relative;
             z-index: 1;
-            gap: 30px;
+            gap: 20px;
+            /* Reduced gap slightly */
+            padding-top: 40px;
+            /* Push content down slightly from header */
         }
 
         .cover-title {
-            font-size: 2.8em;
+            font-size: 3.2em;
+            /* Slightly larger */
             font-weight: 700;
             text-align: center;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
             text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-            line-height: 1.2;
+            line-height: 1.1;
         }
 
         .cover-subtitle {
-            font-size: 1.2em;
+            font-size: 1.4em;
             text-align: center;
             opacity: 0.95;
-            margin-bottom: 15px;
+            margin-bottom: 25px;
+            /* More space before badge */
             font-weight: 300;
             letter-spacing: 0.5px;
         }
@@ -177,31 +181,37 @@
         .elite-badge {
             background: #f39c12;
             color: white;
-            padding: 12px 30px;
-            border-radius: 25px;
+            padding: 12px 40px;
+            /* Wider badge */
+            border-radius: 30px;
             font-weight: 700;
-            font-size: 1.1em;
-            letter-spacing: 2px;
+            font-size: 1.2em;
+            letter-spacing: 3px;
             box-shadow: 0 4px 12px rgba(243, 156, 18, 0.3);
-            margin-bottom: 20px;
+            margin-bottom: 40px;
+            /* Space between badge and image */
         }
 
         /* ============== COVER ILLUSTRATION ============== */
         .cover-illustration {
             width: 100%;
-            max-width: 500px;
-            height: 420px;
+            max-width: 800px;
+            height: 55%;
+            /* Fixed percentage height instead of flex: 1 */
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             justify-content: center;
-            margin: 15px 0;
+            margin: 0;
+            margin-top: 50px;
+            /* Push down slightly */
+            position: relative;
         }
 
         .illustration-placeholder {
             width: 100%;
             height: 100%;
-            background: rgba(255, 255, 255, 0.1);
-            border: 2px dashed rgba(255, 255, 255, 0.3);
+            /* background: rgba(255, 255, 255, 0.1); remove placeholder bg */
+            /* border: 2px dashed rgba(255, 255, 255, 0.3); remove border */
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -215,7 +225,8 @@
         /* ============== COVER SIDE ILLUSTRATION ============== */
         .cover-side-illustration {
             position: absolute;
-            bottom: 80px;
+            bottom: 150px;
+            /* Moved up to align with patient card */
             left: 40px;
             width: 300px;
             height: 350px;
@@ -238,7 +249,8 @@
         /* ============== PATIENT INFO CARD ============== */
         .patient-info-card {
             position: absolute;
-            bottom: 120px;
+            bottom: 400px;
+            /* Moved up significantly from 250px */
             right: 50px;
             background: rgba(255, 255, 255, 0.15);
             backdrop-filter: blur(10px);
@@ -390,6 +402,9 @@
             overflow: hidden;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             transition: all 0.3s ease;
+            page-break-inside: avoid;
+            /* Avoid breaking within sections */
+            break-inside: avoid;
         }
 
         .part-section:hover {
@@ -2704,6 +2719,7 @@
                 font-size: 0.9em;
                 padding: 6px 0;
             }
+
             .summary-item ul {
                 font-size: 0.85em;
             }
@@ -3539,7 +3555,8 @@
             border-top: 1px solid #e0e0e0;
             color: #666;
             font-size: 0.9em;
-            display: none; /* Hide from screen */
+            display: none;
+            /* Hide from screen */
         }
 
         .page-number span {
@@ -3555,16 +3572,7 @@
 
         /* ============== PAGE FOOTER STYLES ============== */
         .page-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 20px;
-            border-top: 1px solid #e0e0e0;
-            font-size: 0.85em;
-            color: #666;
-            margin-top: 30px;
-            background: #f9f9f9;
-            display: none; /* Hide by default on screen */
+            display: none;
         }
 
         .footer-left {
@@ -3603,7 +3611,8 @@
         @media print {
             body {
                 background: white;
-                margin-bottom: 50px; /* Space for fixed footer */
+                margin-bottom: 50px;
+                /* Space for fixed footer */
             }
 
             .part-section {
@@ -3640,7 +3649,8 @@
                 right: 0;
                 justify-content: space-between;
                 align-items: center;
-                padding: 10px 40px; /* Match standard margins */
+                padding: 10px 40px;
+                /* Match standard margins */
                 border-top: 1px solid #e0e0e0;
                 font-size: 0.85em;
                 color: #666;
@@ -3658,7 +3668,7 @@
                 text-align: center;
                 font-weight: 500;
             }
-            
+
             /* Add page number counter */
             .print-footer .footer-center::after {
                 content: counter(page);
@@ -3676,10 +3686,10 @@
             @page {
                 margin: 15mm;
                 /* Removes default browser headers/footers if supported */
-                margin-bottom: 20mm; 
+                margin-bottom: 20mm;
             }
         }
-        
+
         /* Hide Print Footer on Screen */
         .print-footer {
             display: none;
@@ -3720,6 +3730,7 @@
         }
 
         @media print {
+
             .download-btn-container,
             .module-menu-container {
                 display: none;
@@ -3838,6 +3849,7 @@
 
         /* ============== PDF EXPORT STYLES ============== */
         @media screen {
+
             .container,
             .main-header,
             .cover-page,
@@ -3855,12 +3867,178 @@
                 margin: 10px auto !important;
             }
         }
+
+        /* ============== COVER PRINT ADJUSTMENTS ============== */
+        @media print {
+
+            /* Global Print Reset */
+            @page {
+                margin: 0;
+                size: auto;
+            }
+
+            body,
+            html {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                width: 100%;
+                background: white;
+            }
+
+            /* Hide UI elements specifically */
+            .download-btn-container,
+            .module-menu-container,
+            .page-number,
+            .page-footer {
+                display: none !important;
+            }
+
+            /* Main Content Reset */
+            .container,
+            .cover-page {
+                width: 100% !important;
+                max-width: none !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+            }
+
+            /* Cover Page Specifics */
+            .cover-page {
+                position: relative !important;
+                width: 210mm !important;
+                height: 297mm !important;
+                /* Force A4 height */
+                min-height: 297mm !important;
+                overflow: hidden !important;
+                /* CRITICAL: Clip any overflow to prevent 2nd blank page */
+                page-break-after: always !important;
+                page-break-inside: avoid !important;
+                padding: 20mm !important;
+                box-sizing: border-box !important;
+                border-radius: 0 !important;
+            }
+
+            /* Reposition Absolute Elements on Cover to ensure they stay within bounds */
+            .cover-illustration {
+                position: absolute !important;
+                left: 50% !important;
+                transform: translateX(-50%) !important;
+                top: 18% !important;
+                max-width: 85% !important;
+                max-height: 55% !important;
+                /* Reduced to 55% to prevent cutoff */
+                height: auto !important;
+                box-shadow: none !important;
+                border: none !important;
+                z-index: 0 !important;
+            }
+
+            .cover-side-illustration {
+                position: absolute !important;
+                left: 10mm !important;
+                bottom: 80mm !important;
+                /* Moved up from 20mm */
+                width: 25% !important;
+                height: auto !important;
+                max-height: 100mm !important;
+            }
+
+            .patient-info-card {
+                position: absolute !important;
+                right: 10mm !important;
+                bottom: 110mm !important;
+                /* Moved up from 80mm */
+                width: 35% !important;
+                padding: 15px !important;
+                background: rgba(255, 255, 255, 0.9) !important;
+                border: 1px solid #ccc !important;
+                backdrop-filter: none !important;
+                box-shadow: none !important;
+            }
+
+            /* Hide footer on cover to avoid overlap */
+            .cover-footer {
+                display: none !important;
+            }
+
+            /* Content Sections */
+            .part-section {
+                margin: 0 0 20mm 0 !important;
+                /* Add spacing between sections if they share a page */
+                padding: 0 !important;
+                break-inside: avoid;
+                /* Try to keep sections intact */
+                page-break-after: auto;
+            }
+
+            /* Start each major part on a new page if desired, or let them flow */
+            .part-section {
+                page-break-before: always;
+            }
+
+            /* Images and Charts */
+            img,
+            canvas,
+            .chart-container {
+                max-width: 100% !important;
+                page-break-inside: avoid !important;
+            }
+        }
+
+        /* PDF GENERATION MODE - Forces A4 Layout for html2pdf */
+        body.generating-pdf {
+            width: 210mm !important;
+            max-width: 210mm !important;
+            margin: 0 auto !important;
+            padding: 0 !important;
+            overflow-x: hidden !important;
+            background: white !important;
+        }
+
+        body.generating-pdf .container,
+        body.generating-pdf .cover-page,
+        body.generating-pdf .part-section {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            box-shadow: none !important;
+            border: none !important;
+        }
+
+        body.generating-pdf .cover-page {
+            height: 295mm !important;
+            /* Slightly less than 297mm to be safe */
+            min-height: 295mm !important;
+            overflow: hidden !important;
+            page-break-after: always !important;
+            border-radius: 0 !important;
+        }
+
+        body.generating-pdf .part-section {
+            page-break-after: always;
+            margin-bottom: 0 !important;
+        }
+
+        /* Hide UI elements specifically in this mode */
+        body.generating-pdf .module-menu-container,
+        body.generating-pdf .download-btn-container,
+        body.generating-pdf .menu-toggle-btn,
+        body.generating-pdf .go-to-btn {
+            display: none !important;
+        }
     </style>
     <!-- Chart Library -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
     <!-- Plotly for advanced charts -->
     <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <!-- jsPDF for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!-- html2canvas for DOM capture -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 </head>
+
 <body>
     <!-- ============== MODULE MENU ============== -->
     <div class="module-menu-container">
@@ -3869,55 +4047,56 @@
         </button>
         <div class="module-menu" id="moduleMenu">
             <h3>Report Modules</h3>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartA" checked onchange="toggleModule('part-a', this.checked)">
                 <label for="togglePartA"><span class="part-letter">A</span> Microbial Diversity and Balance</label>
                 <button class="go-to-btn" onclick="goToSection('part-a')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartB" checked onchange="toggleModule('part-b', this.checked)">
                 <label for="togglePartB"><span class="part-letter">B</span> Functional Insights</label>
                 <button class="go-to-btn" onclick="goToSection('part-b')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartC" checked onchange="toggleModule('part-c', this.checked)">
                 <label for="togglePartC"><span class="part-letter">C</span> Gut Axis with Organs</label>
                 <button class="go-to-btn" onclick="goToSection('part-c')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartD" checked onchange="toggleModule('part-d', this.checked)">
                 <label for="togglePartD"><span class="part-letter">D</span> Disease and Symptoms Risk</label>
                 <button class="go-to-btn" onclick="goToSection('part-d')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartE" checked onchange="toggleModule('part-e', this.checked)">
                 <label for="togglePartE"><span class="part-letter">E</span> For Clinicians</label>
                 <button class="go-to-btn" onclick="goToSection('part-e')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartF" checked onchange="toggleModule('part-f', this.checked)">
                 <label for="togglePartF"><span class="part-letter">F</span> Biochemical Tests</label>
                 <button class="go-to-btn" onclick="goToSection('part-f')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartG" checked onchange="toggleModule('part-g', this.checked)">
-                <label for="togglePartG"><span class="part-letter">G</span> Host DNA - PCR-Sanger Based SNP Tests</label>
+                <label for="togglePartG"><span class="part-letter">G</span> Host DNA - PCR-Sanger Based SNP
+                    Tests</label>
                 <button class="go-to-btn" onclick="goToSection('part-g')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartH" checked onchange="toggleModule('part-h', this.checked)">
                 <label for="togglePartH"><span class="part-letter">H</span> Gut on Restoration</label>
                 <button class="go-to-btn" onclick="goToSection('part-h')">Go</button>
             </div>
-            
+
             <div class="module-item">
                 <input type="checkbox" id="togglePartI" checked onchange="toggleModule('part-i', this.checked)">
                 <label for="togglePartI"><span class="part-letter">I</span> Diet Charts</label>
@@ -3931,10 +4110,11 @@
         <div class="cover-header">
             <div class="logo-section">
                 <div class="logo-box gutgenics-logo">
-                    <img src="Images/Gut Genics logo (2).png" alt="GutGenics Logo" class="logo-image"/>
+                    <img src="Images/Gut Genics logo (2).png" alt="GutGenics Logo" class="logo-image" />
                 </div>
                 <div class="logo-box logo-right progenics-logo-box">
-                    <img src="Images/Progenics Logo with TM.png" alt="Progenics Logo" class="logo-image progenics-logo"/>
+                    <img src="Images/Progenics Logo with TM.png" alt="Progenics Logo"
+                        class="logo-image progenics-logo" />
                 </div>
             </div>
         </div>
@@ -3942,15 +4122,12 @@
         <div class="cover-content">
             <h1 class="cover-title">Gut Microbiome Analysis Report</h1>
             <p class="cover-subtitle">Comprehensive Analysis of Your Gut Health</p>
-            
+
             <div class="elite-badge">ELITE</div>
 
             <div class="cover-illustration">
-                <img src="Images/holographic-human-figure.png.png" alt="Holographic Human Figure" class="illustration-image" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div class="cover-side-illustration">
-                <img src="Images/holographic-human-figure.png2.png" alt="Side Profile Illustration" class="illustration-image" style="width: 100%; height: 100%; object-fit: contain;">
+                <img src="Images/holographic-human-figure.png.png" alt="Holographic Human Figure"
+                    class="illustration-image" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
             <div class="patient-info-card">
@@ -3984,7 +4161,7 @@
     </div>
 
     <!-- PAGE BREAK FOR PRINTING -->
-    <div class="page-break"></div>
+    <!-- PAGE BREAK REMOVED (Handled by CSS) -->
 
     <div class="container">
         <!-- ============== KEY TAKEAWAYS SECTION ============== -->
@@ -4020,7 +4197,7 @@
         <!-- ============== PART A: MICROBIAL DIVERSITY AND BALANCE ============== -->
         <div class="part-section part-a">
             <div class="part-header">
-                <span class="part-label">PART A</span>
+                <!-- <span class="part-label">PART A</span> Removed -->
                 <h2>Microbial Diversity and Balance</h2>
                 <p>Comprehensive analysis of bacterial composition and community structure</p>
             </div>
@@ -4033,7 +4210,9 @@
                         <canvas id="alphaBetaDiversityChart"></canvas>
                     </div>
                     <div class="metric-box">
-                        <p><strong>Interpretation:</strong> This matrix shows the alpha diversity (within-sample diversity) and beta diversity (between-sample differences) comparing your microbiome pattern against healthy and dysbiotic references.</p>
+                        <p><strong>Interpretation:</strong> This matrix shows the alpha diversity (within-sample
+                            diversity) and beta diversity (between-sample differences) comparing your microbiome pattern
+                            against healthy and dysbiotic references.</p>
                     </div>
                 </div>
 
@@ -4045,7 +4224,9 @@
                         <div id="kingdomDistributionChart" style="width: 100%; height: 400px;"></div>
                     </div>
                     <div class="metric-box">
-                        <p><strong>Interpretation:</strong> This bubble plot visualizes the distribution of different microbial kingdoms in your gut sample. The size of bubbles represents abundance, while position indicates relationship between different kingdoms.</p>
+                        <p><strong>Interpretation:</strong> This bubble plot visualizes the distribution of different
+                            microbial kingdoms in your gut sample. The size of bubbles represents abundance, while
+                            position indicates relationship between different kingdoms.</p>
                     </div>
                 </div>
 
@@ -4057,7 +4238,8 @@
                         <canvas id="familyDistributionChart"></canvas>
                     </div>
                     <div class="metric-box">
-                        <p><strong>Interpretation:</strong> The Sankey diagram shows the hierarchical flow of taxonomic families and their proportional abundance in your microbiome.</p>
+                        <p><strong>Interpretation:</strong> The Sankey diagram shows the hierarchical flow of taxonomic
+                            families and their proportional abundance in your microbiome.</p>
                     </div>
                 </div>
 
@@ -4069,7 +4251,9 @@
                         <canvas id="healthyComparisonChart"></canvas>
                     </div>
                     <div class="metric-box">
-                        <p><strong>Interpretation:</strong> This comparison shows how your microbiome composition aligns with established healthy microbiome profiles. Green indicates beneficial alignment, while deviations are highlighted for attention.</p>
+                        <p><strong>Interpretation:</strong> This comparison shows how your microbiome composition aligns
+                            with established healthy microbiome profiles. Green indicates beneficial alignment, while
+                            deviations are highlighted for attention.</p>
                     </div>
                 </div>
 
@@ -4105,7 +4289,9 @@
                         </tbody>
                     </table>
                     <div class="metric-box">
-                        <p><strong>Key Points:</strong> The scatter plot identifies species that are beneficial for your health (typically associated with good digestion, immunity, and metabolic function) versus those that may be pathogenic or harmful.</p>
+                        <p><strong>Key Points:</strong> The scatter plot identifies species that are beneficial for your
+                            health (typically associated with good digestion, immunity, and metabolic function) versus
+                            those that may be pathogenic or harmful.</p>
                     </div>
                 </div>
 
@@ -4120,22 +4306,28 @@
                         <div class="ratio-card">
                             <h4>Firmicutes / Bacteroidetes Ratio</h4>
                             <p class="ratio-value">--</p>
-                            <p class="ratio-desc">This is one of the most important ratios. A higher ratio may indicate dysbiosis and increased risk of obesity and inflammation. An optimal ratio suggests a healthy, balanced microbiome.</p>
+                            <p class="ratio-desc">This is one of the most important ratios. A higher ratio may indicate
+                                dysbiosis and increased risk of obesity and inflammation. An optimal ratio suggests a
+                                healthy, balanced microbiome.</p>
                         </div>
                         <div class="ratio-card">
                             <h4>Beneficial / Pathogenic Ratio</h4>
                             <p class="ratio-value">--</p>
-                            <p class="ratio-desc">Compares the abundance of beneficial bacteria against known pathogens. A higher ratio indicates better microbial health and reduced disease risk.</p>
+                            <p class="ratio-desc">Compares the abundance of beneficial bacteria against known pathogens.
+                                A higher ratio indicates better microbial health and reduced disease risk.</p>
                         </div>
                         <div class="ratio-card">
                             <h4>Diversity Index</h4>
                             <p class="ratio-value">--</p>
-                            <p class="ratio-desc">Measures the richness and evenness of your microbiome. Higher diversity is generally associated with better health and resilience against infections.</p>
+                            <p class="ratio-desc">Measures the richness and evenness of your microbiome. Higher
+                                diversity is generally associated with better health and resilience against infections.
+                            </p>
                         </div>
                         <div class="ratio-card">
                             <h4>Stability Index</h4>
                             <p class="ratio-value">--</p>
-                            <p class="ratio-desc">Indicates how stable and resistant your microbiome is to perturbations. A higher stability index suggests better ability to maintain balance.</p>
+                            <p class="ratio-desc">Indicates how stable and resistant your microbiome is to
+                                perturbations. A higher stability index suggests better ability to maintain balance.</p>
                         </div>
                     </div>
                 </div>
@@ -4150,7 +4342,7 @@
         <!-- ============== PART B: FUNCTIONAL INSIGHTS ============== -->
         <div class="part-section part-b">
             <div class="part-header">
-                <span class="part-label">PART B</span>
+                <!-- <span class="part-label">PART B</span> Removed -->
                 <h2>Functional Insights</h2>
                 <p>Metabolic pathways and functional capabilities of your microbiome</p>
             </div>
@@ -4158,8 +4350,9 @@
                 <!-- Section 1: Short Chain Fatty Acids -->
                 <div class="subsection" style="border-left-color: #2980b9;">
                     <h3 class="subsection-title" style="color: #2980b9;">1. Short Chain Fatty Acids (SCFA)</h3>
-                    <p class="subsection-desc">Essential metabolic byproducts with Individual Line Graphs and Food Images</p>
-                    
+                    <p class="subsection-desc">Essential metabolic byproducts with Individual Line Graphs and Food
+                        Images</p>
+
                     <!-- Acetate -->
                     <div class="functional-item">
                         <h4>a) Acetate</h4>
@@ -4179,7 +4372,9 @@
                             </div>
                         </div>
                         <div class="explanation-box" style="border-left-color: #2980b9;">
-                            <p><strong>What it does:</strong> Acetate is the most abundant SCFA produced by your gut bacteria. It serves as an energy source for colon cells, helps regulate appetite, and supports brain function.</p>
+                            <p><strong>What it does:</strong> Acetate is the most abundant SCFA produced by your gut
+                                bacteria. It serves as an energy source for colon cells, helps regulate appetite, and
+                                supports brain function.</p>
                             <p><strong>Your Status:</strong> --</p>
                         </div>
                     </div>
@@ -4203,7 +4398,9 @@
                             </div>
                         </div>
                         <div class="explanation-box" style="border-left-color: #2980b9;">
-                            <p><strong>What it does:</strong> Propionate helps regulate blood glucose levels and supports immune function. It has anti-inflammatory properties and contributes to healthy metabolism.</p>
+                            <p><strong>What it does:</strong> Propionate helps regulate blood glucose levels and
+                                supports immune function. It has anti-inflammatory properties and contributes to healthy
+                                metabolism.</p>
                             <p><strong>Your Status:</strong> --</p>
                         </div>
                     </div>
@@ -4227,7 +4424,9 @@
                             </div>
                         </div>
                         <div class="explanation-box" style="border-left-color: #2980b9;">
-                            <p><strong>What it does:</strong> Butyrate is crucial for intestinal health. It strengthens the gut barrier, reduces inflammation, and provides energy for colon cells. Often called the "star" of SCFAs for its health benefits.</p>
+                            <p><strong>What it does:</strong> Butyrate is crucial for intestinal health. It strengthens
+                                the gut barrier, reduces inflammation, and provides energy for colon cells. Often called
+                                the "star" of SCFAs for its health benefits.</p>
                             <p><strong>Your Status:</strong> --</p>
                         </div>
                     </div>
@@ -4236,8 +4435,9 @@
                 <!-- Section 2: Vitamin Biosynthesis -->
                 <div class="subsection" style="border-left-color: #2980b9;">
                     <h3 class="subsection-title" style="color: #2980b9;">2. Vitamin Biosynthesis</h3>
-                    <p class="subsection-desc">Microbiome-produced vitamins with Individual Line Graphs and Food Images</p>
-                    
+                    <p class="subsection-desc">Microbiome-produced vitamins with Individual Line Graphs and Food Images
+                    </p>
+
                     <div class="vitamins-grid">
                         <!-- Vit B1 -->
                         <div class="vitamin-card">
@@ -4340,8 +4540,11 @@
                         </div>
                     </div>
 
-                    <div class="metric-box" style="background: #eff8ff; border-left-color: #2980b9; color: #0c3d66; margin-top: 30px;">
-                        <p><strong>Overall Vitamin Synthesis Status:</strong> Your microbiome's ability to produce essential vitamins is reflected above. A healthy microbiome significantly contributes to your nutritional status and overall well-being.</p>
+                    <div class="metric-box"
+                        style="background: #eff8ff; border-left-color: #2980b9; color: #0c3d66; margin-top: 30px;">
+                        <p><strong>Overall Vitamin Synthesis Status:</strong> Your microbiome's ability to produce
+                            essential vitamins is reflected above. A healthy microbiome significantly contributes to
+                            your nutritional status and overall well-being.</p>
                     </div>
                 </div>
             </div>
@@ -4355,13 +4558,15 @@
         <!-- ============== PART C: GUT AXIS WITH ORGANS ============== -->
         <div class="part-section part-c">
             <div class="part-header">
-                <span class="part-label">PART C</span>
+                <!-- <span class="part-label">PART C</span> Removed -->
                 <h2>Gut Axis with Organs</h2>
                 <p>Interaction between gut microbiome and systemic organ health</p>
             </div>
             <div class="part-content">
                 <div class="axis-intro">
-                    <p>The gut microbiome communicates with various organs throughout your body via multiple pathways. These interconnections, known as "axes," significantly influence your overall health and well-being.</p>
+                    <p>The gut microbiome communicates with various organs throughout your body via multiple pathways.
+                        These interconnections, known as "axes," significantly influence your overall health and
+                        well-being.</p>
                 </div>
 
                 <!-- 1. Gut-Brain Axis -->
@@ -4370,8 +4575,9 @@
                         <h3>1. Gut-Brain Axis</h3>
                         <span class="axis-badge">🧠</span>
                     </div>
-                    <p class="axis-description">How your microbiome influences mood, cognition, and neurological health</p>
-                    
+                    <p class="axis-description">How your microbiome influences mood, cognition, and neurological health
+                    </p>
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
@@ -4383,13 +4589,15 @@
                                 <h4>Key Mechanisms:</h4>
                                 <ul class="mechanism-list">
                                     <li><strong>Neurotransmitters:</strong> Production of serotonin, GABA, dopamine</li>
-                                    <li><strong>Inflammation:</strong> Microbial metabolites regulate neuroinflammation</li>
+                                    <li><strong>Inflammation:</strong> Microbial metabolites regulate neuroinflammation
+                                    </li>
                                     <li><strong>Vagal Signaling:</strong> Direct communication via vagus nerve</li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
                                 <p><strong>Health Impacts:</strong></p>
-                                <p>Mood disorders, anxiety, depression, cognitive function, learning, memory, focus, and mental clarity are all influenced by your gut microbiome composition.</p>
+                                <p>Mood disorders, anxiety, depression, cognitive function, learning, memory, focus, and
+                                    mental clarity are all influenced by your gut microbiome composition.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4402,8 +4610,9 @@
                         <h3>2. Gut-Lung Axis</h3>
                         <span class="axis-badge">💨</span>
                     </div>
-                    <p class="axis-description">The connection between gut microbiota and respiratory health and immunity</p>
-                    
+                    <p class="axis-description">The connection between gut microbiota and respiratory health and
+                        immunity</p>
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
@@ -4415,12 +4624,15 @@
                                 <h4>Key Mechanisms:</h4>
                                 <ul class="mechanism-list">
                                     <li><strong>Immune Regulation:</strong> Gut bacteria train immune system</li>
-                                    <li><strong>Molecular Mimicry:</strong> Bacterial metabolites cross mucous membranes</li>
-                                    <li><strong>Short-Chain Fatty Acids:</strong> Promote respiratory immune tolerance</li>
+                                    <li><strong>Molecular Mimicry:</strong> Bacterial metabolites cross mucous membranes
+                                    </li>
+                                    <li><strong>Short-Chain Fatty Acids:</strong> Promote respiratory immune tolerance
+                                    </li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
-                                <p><strong>Health Impacts:</strong> Respiratory infections, asthma, allergies, COPD, and overall lung function. A balanced microbiome strengthens lung immunity.</p>
+                                <p><strong>Health Impacts:</strong> Respiratory infections, asthma, allergies, COPD, and
+                                    overall lung function. A balanced microbiome strengthens lung immunity.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4433,8 +4645,9 @@
                         <h3>3. Gut-Liver Axis</h3>
                         <span class="axis-badge">🫘</span>
                     </div>
-                    <p class="axis-description">The critical relationship between microbiota and liver function and detoxification</p>
-                    
+                    <p class="axis-description">The critical relationship between microbiota and liver function and
+                        detoxification</p>
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
@@ -4446,12 +4659,14 @@
                                 <h4>Key Mechanisms:</h4>
                                 <ul class="mechanism-list">
                                     <li><strong>Bile Acid Metabolism:</strong> Bacterial modification of bile acids</li>
-                                    <li><strong>LPS & Endotoxins:</strong> Lipopolysaccharide transport affects liver</li>
+                                    <li><strong>LPS & Endotoxins:</strong> Lipopolysaccharide transport affects liver
+                                    </li>
                                     <li><strong>Metabolite Production:</strong> Supports detoxification pathways</li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
-                                <p><strong>Health Impacts:</strong> Liver disease, NAFLD (non-alcoholic fatty liver disease), cholesterol metabolism, detoxification capacity, and metabolic health.</p>
+                                <p><strong>Health Impacts:</strong> Liver disease, NAFLD (non-alcoholic fatty liver
+                                    disease), cholesterol metabolism, detoxification capacity, and metabolic health.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4464,12 +4679,14 @@
                         <h3>4. Gut-Muscle Axis</h3>
                         <span class="axis-badge">💪</span>
                     </div>
-                    <p class="axis-description">How microbiota influences muscle strength, growth, and metabolic function</p>
-                    
+                    <p class="axis-description">How microbiota influences muscle strength, growth, and metabolic
+                        function</p>
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
-                                <div class="chart-placeholder" style="background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%); height: 280px;">
+                                <div class="chart-placeholder"
+                                    style="background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%); height: 280px;">
                                     📊 Gut-Muscle Axis - Bar/Wave Plot & Network
                                 </div>
                             </div>
@@ -4478,13 +4695,16 @@
                             <div class="info-box">
                                 <h4>Key Mechanisms:</h4>
                                 <ul class="mechanism-list">
-                                    <li><strong>Amino Acid Metabolism:</strong> Bacterial synthesis and absorption support</li>
+                                    <li><strong>Amino Acid Metabolism:</strong> Bacterial synthesis and absorption
+                                        support</li>
                                     <li><strong>Myokines:</strong> Microbial metabolites influence muscle signaling</li>
-                                    <li><strong>Nutrient Availability:</strong> Enhanced absorption of essential minerals</li>
+                                    <li><strong>Nutrient Availability:</strong> Enhanced absorption of essential
+                                        minerals</li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
-                                <p><strong>Health Impacts:</strong> Muscle mass, strength, exercise performance, recovery, sarcopenia (age-related muscle loss), and metabolic rate.</p>
+                                <p><strong>Health Impacts:</strong> Muscle mass, strength, exercise performance,
+                                    recovery, sarcopenia (age-related muscle loss), and metabolic rate.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4498,11 +4718,12 @@
                         <span class="axis-badge">🦴</span>
                     </div>
                     <p class="axis-description">The influence of gut microbiota on bone health and joint integrity</p>
-                    
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
-                                <div class="chart-placeholder" style="background: linear-gradient(135deg, #f0f4c3 0%, #dcedc8 100%); height: 280px;">
+                                <div class="chart-placeholder"
+                                    style="background: linear-gradient(135deg, #f0f4c3 0%, #dcedc8 100%); height: 280px;">
                                     📊 Gut-Joint Axis - Bar/Wave Plot & Network
                                 </div>
                             </div>
@@ -4513,11 +4734,13 @@
                                 <ul class="mechanism-list">
                                     <li><strong>Immune Balance:</strong> Prevents autoimmune joint inflammation</li>
                                     <li><strong>Bone Metabolism:</strong> Vitamin K2 and calcium absorption</li>
-                                    <li><strong>Intestinal Barrier:</strong> Prevents leaky gut-induced inflammation</li>
+                                    <li><strong>Intestinal Barrier:</strong> Prevents leaky gut-induced inflammation
+                                    </li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
-                                <p><strong>Health Impacts:</strong> Rheumatoid arthritis, osteoarthritis, bone density, joint inflammation, arthritis risk, and bone strength.</p>
+                                <p><strong>Health Impacts:</strong> Rheumatoid arthritis, osteoarthritis, bone density,
+                                    joint inflammation, arthritis risk, and bone strength.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4531,11 +4754,12 @@
                         <span class="axis-badge">⏳</span>
                     </div>
                     <p class="axis-description">The relationship between microbiota composition and biological aging</p>
-                    
+
                     <div class="axis-content-grid">
                         <div class="axis-chart">
                             <div class="chart-container">
-                                <div class="chart-placeholder" style="background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%); height: 280px;">
+                                <div class="chart-placeholder"
+                                    style="background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%); height: 280px;">
                                     📊 Gut-Aging Axis - Bar/Wave Plot & Network
                                 </div>
                             </div>
@@ -4544,13 +4768,17 @@
                             <div class="info-box">
                                 <h4>Key Mechanisms:</h4>
                                 <ul class="mechanism-list">
-                                    <li><strong>Dysbiosis:</strong> Age-related decline in diversity accelerates aging</li>
-                                    <li><strong>Inflammaging:</strong> Chronic low-grade inflammation from dysbiosis</li>
-                                    <li><strong>Longevity Factors:</strong> Certain microbes associated with healthy aging</li>
+                                    <li><strong>Dysbiosis:</strong> Age-related decline in diversity accelerates aging
+                                    </li>
+                                    <li><strong>Inflammaging:</strong> Chronic low-grade inflammation from dysbiosis
+                                    </li>
+                                    <li><strong>Longevity Factors:</strong> Certain microbes associated with healthy
+                                        aging</li>
                                 </ul>
                             </div>
                             <div class="impact-box" style="border-left-color: #8e44ad;">
-                                <p><strong>Health Impacts:</strong> Biological age vs chronological age, cellular senescence, age-related diseases, longevity, and healthy aging trajectory.</p>
+                                <p><strong>Health Impacts:</strong> Biological age vs chronological age, cellular
+                                    senescence, age-related diseases, longevity, and healthy aging trajectory.</p>
                             </div>
                             <p class="status-line">Your Status: --</p>
                         </div>
@@ -4560,8 +4788,11 @@
                 <!-- Summary Box -->
                 <div class="axis-summary">
                     <h4>Integrated Microbiome-Organ Health Overview</h4>
-                    <p>Your microbiome is not isolated to your gut—it's a highly interconnected system that influences every major organ system in your body. The health of your microbiota directly impacts your neurological, respiratory, hepatic, muscular, skeletal, and overall biological age.</p>
-                    <p><strong>Key Takeaway:</strong> Maintaining microbiome diversity and balance is crucial for holistic health optimization across all body systems.</p>
+                    <p>Your microbiome is not isolated to your gut—it's a highly interconnected system that influences
+                        every major organ system in your body. The health of your microbiota directly impacts your
+                        neurological, respiratory, hepatic, muscular, skeletal, and overall biological age.</p>
+                    <p><strong>Key Takeaway:</strong> Maintaining microbiome diversity and balance is crucial for
+                        holistic health optimization across all body systems.</p>
                 </div>
             </div>
             <div class="page-footer">
@@ -4574,7 +4805,7 @@
         <!-- ============== PART D: DISEASE AND SYMPTOMS RISK ============== -->
         <div class="part-section part-d">
             <div class="part-header">
-                <span class="part-label">PART D</span>
+                <!-- <span class="part-label">PART D</span> Removed -->
                 <h2>Disease and Symptoms Risk</h2>
                 <p>Assessment of microbiome-related health risks, AMR analysis, and food intolerance</p>
             </div>
@@ -4585,7 +4816,8 @@
                     <p class="section-subtitle">Microbiome-based predictive health risks</p>
 
                     <div class="chart-container">
-                        <div class="chart-placeholder" style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 300px;">
+                        <div class="chart-placeholder"
+                            style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 300px;">
                             📊 Disease Probability - Lollipop Plot
                         </div>
                     </div>
@@ -4623,7 +4855,8 @@
                                 <h4>3. Hypertension</h4>
                                 <span class="risk-badge" style="background: #f39c12;">MEDIUM</span>
                             </div>
-                            <p class="disease-desc">Dysbiosis reduces short-chain fatty acid production affecting blood pressure</p>
+                            <p class="disease-desc">Dysbiosis reduces short-chain fatty acid production affecting blood
+                                pressure</p>
                             <div class="risk-meter">
                                 <div class="risk-bar" style="width: 0%;"></div>
                             </div>
@@ -4714,7 +4947,8 @@
                                 <h4>10. Crohn's Disease</h4>
                                 <span class="risk-badge" style="background: #c0392b;">CRITICAL</span>
                             </div>
-                            <p class="disease-desc">Dysbiosis triggers severe intestinal inflammation and barrier dysfunction</p>
+                            <p class="disease-desc">Dysbiosis triggers severe intestinal inflammation and barrier
+                                dysfunction</p>
                             <div class="risk-meter">
                                 <div class="risk-bar" style="width: 0%;"></div>
                             </div>
@@ -4726,14 +4960,18 @@
                 <!-- Food Intolerance Section -->
                 <div class="subsection" style="border-left-color: #d35400; margin-top: 50px;">
                     <h3 class="subsection-title" style="color: #d35400;">Food Intolerance Test (Microbiome-Based)</h3>
-                    <p class="subsection-desc">Personalized food sensitivity assessment based on your microbiota composition</p>
-                    
+                    <p class="subsection-desc">Personalized food sensitivity assessment based on your microbiota
+                        composition</p>
+
                     <div class="food-intolerance-info">
-                        <p>Your microbiome composition influences how you process certain foods. This analysis identifies foods that may trigger inflammatory responses based on your specific bacterial profile.</p>
+                        <p>Your microbiome composition influences how you process certain foods. This analysis
+                            identifies foods that may trigger inflammatory responses based on your specific bacterial
+                            profile.</p>
                     </div>
 
                     <div class="chart-container">
-                        <div class="chart-placeholder" style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 280px;">
+                        <div class="chart-placeholder"
+                            style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 280px;">
                             📊 Food Intolerance Analysis
                         </div>
                     </div>
@@ -4769,18 +5007,23 @@
                         </tbody>
                     </table>
 
-                    <div class="metric-box" style="background: #fff3e0; border-left-color: #d35400; color: #6d4c41; margin-top: 20px;">
-                        <p><strong>Personalized Note:</strong> Your detailed food intolerance results are tailored to your microbiome. Focus on foods marked as "LOW" intolerance while gradually reintroducing "HIGH" intolerance foods only if symptoms permit.</p>
+                    <div class="metric-box"
+                        style="background: #fff3e0; border-left-color: #d35400; color: #6d4c41; margin-top: 20px;">
+                        <p><strong>Personalized Note:</strong> Your detailed food intolerance results are tailored to
+                            your microbiome. Focus on foods marked as "LOW" intolerance while gradually reintroducing
+                            "HIGH" intolerance foods only if symptoms permit.</p>
                     </div>
                 </div>
 
                 <!-- AMR & Pathogenic Bacteria Section -->
                 <div class="subsection" style="border-left-color: #d35400; margin-top: 50px;">
-                    <h3 class="subsection-title" style="color: #d35400;">Potential Pathogens with Antimicrobial Resistance (AMR) Genes</h3>
+                    <h3 class="subsection-title" style="color: #d35400;">Potential Pathogens with Antimicrobial
+                        Resistance (AMR) Genes</h3>
                     <p class="subsection-desc">Analysis of virulence factors and antibiotic resistance profile</p>
-                    
+
                     <div class="chart-container">
-                        <div class="chart-placeholder" style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 300px;">
+                        <div class="chart-placeholder"
+                            style="background: linear-gradient(135deg, #ffe5cc 0%, #ffd699 100%); height: 300px;">
                             🧬 Circos Shanky Plot - AMR Gene Distribution
                         </div>
                     </div>
@@ -4835,8 +5078,11 @@
                         </div>
                     </div>
 
-                    <div class="metric-box" style="background: #fce4ec; border-left-color: #d35400; color: #880e4f; margin-top: 25px;">
-                        <p><strong>AMR Warning:</strong> The presence of antimicrobial resistance genes indicates potential treatment challenges. Discuss antibiotic options with your healthcare provider based on these findings.</p>
+                    <div class="metric-box"
+                        style="background: #fce4ec; border-left-color: #d35400; color: #880e4f; margin-top: 25px;">
+                        <p><strong>AMR Warning:</strong> The presence of antimicrobial resistance genes indicates
+                            potential treatment challenges. Discuss antibiotic options with your healthcare provider
+                            based on these findings.</p>
                     </div>
                 </div>
             </div>
@@ -4850,14 +5096,17 @@
         <!-- ============== PART E: FOR CLINICIANS ============== -->
         <div class="part-section part-e">
             <div class="part-header">
-                <span class="part-label">PART E</span>
+                <!-- <span class="part-label">PART E</span> Removed -->
                 <h2>For Clinicians</h2>
                 <p>Clinical interpretation and professional recommendations</p>
             </div>
             <div class="part-content">
                 <div class="clinical-intro">
-                    <p><strong>Target Audience:</strong> Healthcare Professionals, Physicians, and Registered Dietitians</p>
-                    <p>This section provides clinically relevant data for medical professionals to guide patient management, therapeutic interventions, and personalized medical recommendations based on microbiome analysis.</p>
+                    <p><strong>Target Audience:</strong> Healthcare Professionals, Physicians, and Registered Dietitians
+                    </p>
+                    <p>This section provides clinically relevant data for medical professionals to guide patient
+                        management, therapeutic interventions, and personalized medical recommendations based on
+                        microbiome analysis.</p>
                 </div>
 
                 <!-- Section 1: Dysbiosis Indicators -->
@@ -4866,7 +5115,8 @@
                         <h3>1. Dysbiosis Indicators</h3>
                         <span class="clinical-badge">🔬</span>
                     </div>
-                    <p class="clinical-subtitle">Quantitative markers of microbiotal imbalance and deviation from healthy eubiosis</p>
+                    <p class="clinical-subtitle">Quantitative markers of microbiotal imbalance and deviation from
+                        healthy eubiosis</p>
 
                     <div class="dysbiosis-content">
                         <div class="dysbiosis-metrics">
@@ -4874,33 +5124,38 @@
                                 <h4>Dysbiosis Index Score</h4>
                                 <p class="metric-value" style="color: #16a085;">--</p>
                                 <p class="metric-range">Range: 0 (Healthy) to 100 (Severe Dysbiosis)</p>
-                                <p class="metric-interpretation">Quantifies degree of microbiotal deviation from healthy state</p>
+                                <p class="metric-interpretation">Quantifies degree of microbiotal deviation from healthy
+                                    state</p>
                             </div>
 
                             <div class="metric-card clinical-metric">
                                 <h4>Shannon Diversity Index (α-diversity)</h4>
                                 <p class="metric-value" style="color: #16a085;">--</p>
                                 <p class="metric-range">Reference Range: 3.0-4.5 (Healthy)</p>
-                                <p class="metric-interpretation">Lower values indicate reduced species richness and evenness</p>
+                                <p class="metric-interpretation">Lower values indicate reduced species richness and
+                                    evenness</p>
                             </div>
 
                             <div class="metric-card clinical-metric">
                                 <h4>Firmicutes/Bacteroidetes Ratio</h4>
                                 <p class="metric-value" style="color: #16a085;">--</p>
                                 <p class="metric-range">Reference Range: 0.5-1.5 (Healthy)</p>
-                                <p class="metric-interpretation">Elevated ratios associated with obesity and metabolic dysfunction</p>
+                                <p class="metric-interpretation">Elevated ratios associated with obesity and metabolic
+                                    dysfunction</p>
                             </div>
 
                             <div class="metric-card clinical-metric">
                                 <h4>Proteobacteria Bloom</h4>
                                 <p class="metric-value" style="color: #16a085;">--</p>
                                 <p class="metric-range">Normal: <5% of total microbiota</p>
-                                <p class="metric-interpretation">Elevation indicates intestinal inflammation and dysbiosis</p>
+                                        <p class="metric-interpretation">Elevation indicates intestinal inflammation and
+                                            dysbiosis</p>
                             </div>
                         </div>
 
                         <div class="chart-container">
-                            <div class="chart-placeholder" style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
+                            <div class="chart-placeholder"
+                                style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
                                 📊 Dysbiosis Index Trend & Severity Classification
                             </div>
                         </div>
@@ -4910,19 +5165,23 @@
                             <div class="classification-grid">
                                 <div class="classification-item eubiosis">
                                     <h5>Eubiosis (Score: 0-20)</h5>
-                                    <p>Healthy microbiota with high diversity, balanced phyla distribution, and low pathogen burden.</p>
+                                    <p>Healthy microbiota with high diversity, balanced phyla distribution, and low
+                                        pathogen burden.</p>
                                 </div>
                                 <div class="classification-item mild">
                                     <h5>Mild Dysbiosis (Score: 21-40)</h5>
-                                    <p>Slightly reduced diversity, emerging pathogenic blooms, early inflammatory markers.</p>
+                                    <p>Slightly reduced diversity, emerging pathogenic blooms, early inflammatory
+                                        markers.</p>
                                 </div>
                                 <div class="classification-item moderate">
                                     <h5>Moderate Dysbiosis (Score: 41-60)</h5>
-                                    <p>Significant phyla imbalance, reduced SCFA producers, elevated pathogenic species.</p>
+                                    <p>Significant phyla imbalance, reduced SCFA producers, elevated pathogenic species.
+                                    </p>
                                 </div>
                                 <div class="classification-item severe">
                                     <h5>Severe Dysbiosis (Score: 61-100)</h5>
-                                    <p>Critical reduction in beneficial bacteria, predominance of pathogens, potential for acute illness.</p>
+                                    <p>Critical reduction in beneficial bacteria, predominance of pathogens, potential
+                                        for acute illness.</p>
                                 </div>
                             </div>
                         </div>
@@ -4972,11 +5231,13 @@
                         <h3>2. Infectional Resistance Risk</h3>
                         <span class="clinical-badge">🛡️</span>
                     </div>
-                    <p class="clinical-subtitle">Assessment of barrier integrity and susceptibility to pathogenic colonization</p>
+                    <p class="clinical-subtitle">Assessment of barrier integrity and susceptibility to pathogenic
+                        colonization</p>
 
                     <div class="infection-content">
                         <div class="chart-container">
-                            <div class="chart-placeholder" style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
+                            <div class="chart-placeholder"
+                                style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
                                 📊 Infectional Resistance Profile & Barrier Function
                             </div>
                         </div>
@@ -5071,7 +5332,9 @@
                         </table>
 
                         <div class="clinical-note" style="background: #e0f2f1; border-left-color: #16a085;">
-                            <p><strong>Clinical Recommendation:</strong> Consider targeted probiotic therapy or dietary interventions to strengthen barrier function and enhance competitive exclusion capacity.</p>
+                            <p><strong>Clinical Recommendation:</strong> Consider targeted probiotic therapy or dietary
+                                interventions to strengthen barrier function and enhance competitive exclusion capacity.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -5082,11 +5345,13 @@
                         <h3>3. Brief Antimicrobial Resistance (AMR) Profile</h3>
                         <span class="clinical-badge">🧬</span>
                     </div>
-                    <p class="clinical-subtitle">Summary of antibiotic resistance genes and clinical therapeutic implications</p>
+                    <p class="clinical-subtitle">Summary of antibiotic resistance genes and clinical therapeutic
+                        implications</p>
 
                     <div class="amr-clinical-content">
                         <div class="chart-container">
-                            <div class="chart-placeholder" style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
+                            <div class="chart-placeholder"
+                                style="background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); height: 280px;">
                                 📊 AMR Gene Burden Distribution & Antibiotic Susceptibility
                             </div>
                         </div>
@@ -5107,13 +5372,15 @@
                             <div class="amr-summary-card">
                                 <h4>Multi-Drug Resistant (MDR) Strains</h4>
                                 <p class="amr-count">--</p>
-                                <p class="amr-interpretation">Prevalence of strains resistant to ≥3 antibiotic classes</p>
+                                <p class="amr-interpretation">Prevalence of strains resistant to ≥3 antibiotic classes
+                                </p>
                             </div>
 
                             <div class="amr-summary-card">
                                 <h4>Critical Antibiotic Resistance</h4>
                                 <p class="amr-count">--</p>
-                                <p class="amr-interpretation">Resistance to critically important antimicrobials (WHO list)</p>
+                                <p class="amr-interpretation">Resistance to critically important antimicrobials (WHO
+                                    list)</p>
                             </div>
                         </div>
 
@@ -5194,8 +5461,12 @@
                             </div>
                         </div>
 
-                        <div class="clinical-note critical" style="background: #ffe0b2; border-left-color: #ff6f00; margin-top: 25px;">
-                            <p><strong>⚠️ Important Clinical Alert:</strong> This patient carries significant antimicrobial resistance. Empiric broad-spectrum therapy is not recommended. Culture-based susceptibility testing is strongly advised before antibiotic selection.</p>
+                        <div class="clinical-note critical"
+                            style="background: #ffe0b2; border-left-color: #ff6f00; margin-top: 25px;">
+                            <p><strong>⚠️ Important Clinical Alert:</strong> This patient carries significant
+                                antimicrobial resistance. Empiric broad-spectrum therapy is not recommended.
+                                Culture-based susceptibility testing is strongly advised before antibiotic selection.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -5203,7 +5474,10 @@
                 <!-- Clinical Summary -->
                 <div class="clinical-summary">
                     <h3>Clinical Summary & Management Strategy</h3>
-                    <p>Based on comprehensive microbiota analysis, this patient presents with specific dysbiosis, infection risk, and AMR profiles requiring tailored clinical management. Consider microbiota-targeted interventions including dietary optimization, targeted probiotics, and judicious antimicrobial stewardship.</p>
+                    <p>Based on comprehensive microbiota analysis, this patient presents with specific dysbiosis,
+                        infection risk, and AMR profiles requiring tailored clinical management. Consider
+                        microbiota-targeted interventions including dietary optimization, targeted probiotics, and
+                        judicious antimicrobial stewardship.</p>
                 </div>
             </div>
             <div class="page-footer">
@@ -5216,14 +5490,16 @@
         <!-- ============== PART F: BIOCHEMICAL TESTS ============== -->
         <div class="part-section part-f">
             <div class="part-header">
-                <span class="part-label">PART F</span>
+                <!-- <span class="part-label">PART F</span> Removed -->
                 <h2>Biochemical Tests</h2>
                 <p>Laboratory markers for intestinal health, inflammation, and pathogenic presence</p>
             </div>
             <div class="part-content">
                 <div class="biochemical-intro">
-                    <p><strong>Objective:</strong> Provide quantitative laboratory data to assess gut health, identify pathogenic organisms, and measure inflammatory markers.</p>
-                    <p>These biochemical tests complement microbiome analysis with specific measurements of inflammation, infections, and metabolic function.</p>
+                    <p><strong>Objective:</strong> Provide quantitative laboratory data to assess gut health, identify
+                        pathogenic organisms, and measure inflammatory markers.</p>
+                    <p>These biochemical tests complement microbiome analysis with specific measurements of
+                        inflammation, infections, and metabolic function.</p>
                 </div>
 
                 <!-- Test 1: Food Allergy Test (Blood) -->
@@ -5235,7 +5511,9 @@
                     <p class="test-subtitle">IgE and IgG food sensitivity detection</p>
 
                     <div class="test-content">
-                        <p class="test-description">This test identifies IgE-mediated food allergies (immediate reactions) and IgG-mediated food sensitivities (delayed reactions) by measuring antibodies against common food proteins.</p>
+                        <p class="test-description">This test identifies IgE-mediated food allergies (immediate
+                            reactions) and IgG-mediated food sensitivities (delayed reactions) by measuring antibodies
+                            against common food proteins.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5291,7 +5569,8 @@
                             <div class="interpretation-grid">
                                 <div class="interpretation-item">
                                     <h5>IgE (Immediate Hypersensitivity)</h5>
-                                    <p><strong>Positive:</strong> Immediate allergic reaction risk (minutes to hours)</p>
+                                    <p><strong>Positive:</strong> Immediate allergic reaction risk (minutes to hours)
+                                    </p>
                                     <p><strong>Action:</strong> STRICT AVOIDANCE required</p>
                                 </div>
                                 <div class="interpretation-item">
@@ -5303,7 +5582,9 @@
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> IgE-mediated allergies are true allergies; IgG-mediated responses are sensitivities. Both can affect gut health and microbiota composition.</p>
+                            <p><strong>💡 Clinical Note:</strong> IgE-mediated allergies are true allergies;
+                                IgG-mediated responses are sensitivities. Both can affect gut health and microbiota
+                                composition.</p>
                         </div>
                     </div>
                 </div>
@@ -5317,7 +5598,9 @@
                     <p class="test-subtitle">Quantitative measurement of acetate, propionate, and butyrate</p>
 
                     <div class="test-content">
-                        <p class="test-description">Liquid Chromatography-Mass Spectrometry (LC-MS) quantifies the three primary short-chain fatty acids produced by beneficial bacteria. These are crucial for colon health and systemic metabolism.</p>
+                        <p class="test-description">Liquid Chromatography-Mass Spectrometry (LC-MS) quantifies the three
+                            primary short-chain fatty acids produced by beneficial bacteria. These are crucial for colon
+                            health and systemic metabolism.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5367,18 +5650,22 @@
                                 <div class="ratio-metric">
                                     <p><strong>Acetate:Propionate Ratio</strong></p>
                                     <p class="ratio-value">-- (Target: 3-4:1)</p>
-                                    <p class="ratio-meaning">Indicates balanced microbiota with adequate propionate production</p>
+                                    <p class="ratio-meaning">Indicates balanced microbiota with adequate propionate
+                                        production</p>
                                 </div>
                                 <div class="ratio-metric">
                                     <p><strong>Butyrate Percentage</strong></p>
                                     <p class="ratio-value">-- % (Target: 5-15%)</p>
-                                    <p class="ratio-meaning">Lower percentages indicate dysbiosis and reduced butyrate producers</p>
+                                    <p class="ratio-meaning">Lower percentages indicate dysbiosis and reduced butyrate
+                                        producers</p>
                                 </div>
                             </div>
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> Low SCFA levels, especially butyrate, indicate dysbiosis and benefit from dietary intervention with prebiotic fibers and targeted probiotics.</p>
+                            <p><strong>💡 Clinical Note:</strong> Low SCFA levels, especially butyrate, indicate
+                                dysbiosis and benefit from dietary intervention with prebiotic fibers and targeted
+                                probiotics.</p>
                         </div>
                     </div>
                 </div>
@@ -5392,7 +5679,9 @@
                     <p class="test-subtitle">Neutrophil marker for intestinal inflammation assessment</p>
 
                     <div class="test-content">
-                        <p class="test-description">Calprotectin is a protein released by neutrophils in intestinal inflammation. Elevated levels indicate active gut inflammation and are associated with IBD, dysbiosis, and increased infection risk.</p>
+                        <p class="test-description">Calprotectin is a protein released by neutrophils in intestinal
+                            inflammation. Elevated levels indicate active gut inflammation and are associated with IBD,
+                            dysbiosis, and increased infection risk.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5432,15 +5721,20 @@
                         <div class="test-interpretation">
                             <h4>Inflammation Risk Assessment:</h4>
                             <ul class="inflammation-list">
-                                <li><strong>High Risk Indicators:</strong> Elevated calprotectin + dysbiosis + IBS symptoms</li>
-                                <li><strong>IBD Association:</strong> Calprotectin &gt;250 strongly suggests active inflammatory bowel disease</li>
-                                <li><strong>Infection Correlation:</strong> Elevated levels with pathogenic bacteria detection warrant treatment</li>
-                                <li><strong>Healing Indicator:</strong> Declining calprotectin over weeks indicates therapeutic success</li>
+                                <li><strong>High Risk Indicators:</strong> Elevated calprotectin + dysbiosis + IBS
+                                    symptoms</li>
+                                <li><strong>IBD Association:</strong> Calprotectin &gt;250 strongly suggests active
+                                    inflammatory bowel disease</li>
+                                <li><strong>Infection Correlation:</strong> Elevated levels with pathogenic bacteria
+                                    detection warrant treatment</li>
+                                <li><strong>Healing Indicator:</strong> Declining calprotectin over weeks indicates
+                                    therapeutic success</li>
                             </ul>
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> Calprotectin is non-invasive and sensitive for intestinal inflammation. Changes in levels help track response to interventions.</p>
+                            <p><strong>💡 Clinical Note:</strong> Calprotectin is non-invasive and sensitive for
+                                intestinal inflammation. Changes in levels help track response to interventions.</p>
                         </div>
                     </div>
                 </div>
@@ -5454,7 +5748,9 @@
                     <p class="test-subtitle">Biochemical antigen + qPCR DNA detection methods</p>
 
                     <div class="test-content">
-                        <p class="test-description">H. pylori is a gastric bacterium causing ulcers, gastritis, and altered microbiota. This test uses both antigen detection (biochemical) and genetic detection (qPCR) for high accuracy.</p>
+                        <p class="test-description">H. pylori is a gastric bacterium causing ulcers, gastritis, and
+                            altered microbiota. This test uses both antigen detection (biochemical) and genetic
+                            detection (qPCR) for high accuracy.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5518,7 +5814,9 @@
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> Dual testing (antigen + qPCR) provides comprehensive H. pylori detection. Positive results require medical treatment before microbiota restoration.</p>
+                            <p><strong>💡 Clinical Note:</strong> Dual testing (antigen + qPCR) provides comprehensive
+                                H. pylori detection. Positive results require medical treatment before microbiota
+                                restoration.</p>
                         </div>
                     </div>
                 </div>
@@ -5532,7 +5830,9 @@
                     <p class="test-subtitle">Toxin detection and bacterial DNA identification</p>
 
                     <div class="test-content">
-                        <p class="test-description">C. difficile is an opportunistic pathogen causing severe diarrhea and pseudomembranous colitis. Testing detects both the toxin-producing capability and bacterial presence.</p>
+                        <p class="test-description">C. difficile is an opportunistic pathogen causing severe diarrhea
+                            and pseudomembranous colitis. Testing detects both the toxin-producing capability and
+                            bacterial presence.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5588,7 +5888,9 @@
                         </div>
 
                         <div class="test-note critical">
-                            <p><strong>⚠️ Critical Note:</strong> Positive C. difficile requires immediate medical intervention. Avoid antimotility agents. Microbiota restoration can begin after treatment completion.</p>
+                            <p><strong>⚠️ Critical Note:</strong> Positive C. difficile requires immediate medical
+                                intervention. Avoid antimotility agents. Microbiota restoration can begin after
+                                treatment completion.</p>
                         </div>
                     </div>
                 </div>
@@ -5602,7 +5904,9 @@
                     <p class="test-subtitle">Detection of pathogenic vs. commensal E. coli strains</p>
 
                     <div class="test-content">
-                        <p class="test-description">While E. coli is a normal microbiota member, certain pathogenic strains (EAEC, EIEC, ETEC, STEC) can cause disease. This test differentiates between beneficial and harmful strains.</p>
+                        <p class="test-description">While E. coli is a normal microbiota member, certain pathogenic
+                            strains (EAEC, EIEC, ETEC, STEC) can cause disease. This test differentiates between
+                            beneficial and harmful strains.</p>
 
                         <table class="biochemical-table">
                             <thead>
@@ -5651,13 +5955,16 @@
                             <ul class="virulence-list">
                                 <li><strong>Adhesins (Fimbriae):</strong> Deterministic for pathogenic attachment</li>
                                 <li><strong>Toxin Production:</strong> Enterotoxins indicate pathogenic potential</li>
-                                <li><strong>Invasion Factors:</strong> Invasiveness markers suggest tissue penetration</li>
-                                <li><strong>Antibiotic Resistance:</strong> AMR gene presence affects treatment options</li>
+                                <li><strong>Invasion Factors:</strong> Invasiveness markers suggest tissue penetration
+                                </li>
+                                <li><strong>Antibiotic Resistance:</strong> AMR gene presence affects treatment options
+                                </li>
                             </ul>
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> Commensal E. coli are beneficial. Only pathogenic strains require intervention. Avoid unnecessary elimination of beneficial strains.</p>
+                            <p><strong>💡 Clinical Note:</strong> Commensal E. coli are beneficial. Only pathogenic
+                                strains require intervention. Avoid unnecessary elimination of beneficial strains.</p>
                         </div>
                     </div>
                 </div>
@@ -5668,10 +5975,13 @@
                         <h3>7. Blood Biomarkers - Systemic Health Assessment</h3>
                         <span class="test-icon">💉</span>
                     </div>
-                    <p class="test-subtitle">Systemic markers reflecting gut-derived inflammation and metabolic function</p>
+                    <p class="test-subtitle">Systemic markers reflecting gut-derived inflammation and metabolic function
+                    </p>
 
                     <div class="test-content">
-                        <p class="test-description">Blood biomarkers provide systemic assessment of gut-derived inflammation, metabolic health, immune function, and overall microbiota-related health status.</p>
+                        <p class="test-description">Blood biomarkers provide systemic assessment of gut-derived
+                            inflammation, metabolic health, immune function, and overall microbiota-related health
+                            status.</p>
 
                         <table class="biochemical-table large-table">
                             <thead>
@@ -5817,7 +6127,9 @@
                         </div>
 
                         <div class="test-note">
-                            <p><strong>💡 Clinical Note:</strong> Blood biomarkers track systemic effects of microbiota. Trending these values over time (quarterly) shows response to therapeutic interventions.</p>
+                            <p><strong>💡 Clinical Note:</strong> Blood biomarkers track systemic effects of microbiota.
+                                Trending these values over time (quarterly) shows response to therapeutic interventions.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -5859,7 +6171,7 @@
         <!-- ============== PART G: HOST DNA - PCR-SANGER BASED SNP TESTS ============== -->
         <div class="part-section part-g">
             <div class="part-header">
-                <span class="part-label">PART G</span>
+                <!-- <span class="part-label">PART G</span> Removed -->
                 <h2>Host DNA - PCR-Sanger Based SNP Tests</h2>
                 <p>Genetic markers and Single Nucleotide Polymorphisms analysis</p>
             </div>
@@ -5878,14 +6190,17 @@
         <!-- ============== PART H: GUT ON RESTORATION ============== -->
         <div class="part-section part-h">
             <div class="part-header">
-                <span class="part-label">PART H</span>
+                <!-- <span class="part-label">PART H</span> Removed -->
                 <h2>Gut on Restoration: Nutrition and Food Suggestions</h2>
                 <p>Personalized nutritional recommendations and dietary guidance for microbiome recovery</p>
             </div>
             <div class="part-content">
                 <div class="restoration-intro">
-                    <p><strong>Objective:</strong> Restore microbiome balance through targeted nutritional interventions that support beneficial bacteria growth, reduce pathogenic species, and strengthen gut integrity.</p>
-                    <p>The foods you consume directly influence your microbiota composition. This section provides personalized recommendations based on your specific microbiome profile.</p>
+                    <p><strong>Objective:</strong> Restore microbiome balance through targeted nutritional interventions
+                        that support beneficial bacteria growth, reduce pathogenic species, and strengthen gut
+                        integrity.</p>
+                    <p>The foods you consume directly influence your microbiota composition. This section provides
+                        personalized recommendations based on your specific microbiome profile.</p>
                 </div>
 
                 <!-- Section 1: Carbohydrates -->
@@ -5897,7 +6212,9 @@
                     <p class="nutrition-subtitle">Fuel for beneficial bacteria growth and SCFA production</p>
 
                     <div class="nutrition-info">
-                        <p><strong>Why Important:</strong> Carbohydrates, especially prebiotic fibers and resistant starch, feed beneficial bacteria like Bifidobacterium and Faecalibacterium, promoting SCFA production and gut barrier strengthening.</p>
+                        <p><strong>Why Important:</strong> Carbohydrates, especially prebiotic fibers and resistant
+                            starch, feed beneficial bacteria like Bifidobacterium and Faecalibacterium, promoting SCFA
+                            production and gut barrier strengthening.</p>
                     </div>
 
                     <div class="food-category-grid">
@@ -5993,7 +6310,8 @@
                     </div>
 
                     <div class="nutrition-note" style="background: #fffde7; border-left-color: #f39c12;">
-                        <p><strong>💡 Pro Tip:</strong> Consume 25-30g of fiber daily from diverse sources. Increase gradually to avoid digestive discomfort as your microbiota adapts.</p>
+                        <p><strong>💡 Pro Tip:</strong> Consume 25-30g of fiber daily from diverse sources. Increase
+                            gradually to avoid digestive discomfort as your microbiota adapts.</p>
                     </div>
                 </div>
 
@@ -6006,7 +6324,9 @@
                     <p class="nutrition-subtitle">Building blocks for gut barrier repair and immune function</p>
 
                     <div class="nutrition-info">
-                        <p><strong>Why Important:</strong> Proteins provide amino acids needed for tight junction proteins, immune cells, and neurotransmitter synthesis. Quality protein sources support microbiota diversity.</p>
+                        <p><strong>Why Important:</strong> Proteins provide amino acids needed for tight junction
+                            proteins, immune cells, and neurotransmitter synthesis. Quality protein sources support
+                            microbiota diversity.</p>
                     </div>
 
                     <div class="food-category-grid">
@@ -6102,7 +6422,8 @@
                     </div>
 
                     <div class="nutrition-note" style="background: #fffde7; border-left-color: #f39c12;">
-                        <p><strong>💡 Pro Tip:</strong> Consume 1.6-2.2g protein per kg of body weight daily. Combine plant and animal proteins for complete amino acid profiles.</p>
+                        <p><strong>💡 Pro Tip:</strong> Consume 1.6-2.2g protein per kg of body weight daily. Combine
+                            plant and animal proteins for complete amino acid profiles.</p>
                     </div>
                 </div>
 
@@ -6112,10 +6433,13 @@
                         <h3>3. Fats - Omega-3 & Anti-Inflammatory</h3>
                         <span class="macro-icon">🫒</span>
                     </div>
-                    <p class="nutrition-subtitle">Essential fatty acids for inflammation reduction and microbiota health</p>
+                    <p class="nutrition-subtitle">Essential fatty acids for inflammation reduction and microbiota health
+                    </p>
 
                     <div class="nutrition-info">
-                        <p><strong>Why Important:</strong> Omega-3 and other healthy fats reduce inflammation, support mucus layer production, and promote beneficial bacteria growth. They are critical for brain-gut axis function.</p>
+                        <p><strong>Why Important:</strong> Omega-3 and other healthy fats reduce inflammation, support
+                            mucus layer production, and promote beneficial bacteria growth. They are critical for
+                            brain-gut axis function.</p>
                     </div>
 
                     <div class="food-category-grid">
@@ -6199,7 +6523,8 @@
                     </div>
 
                     <div class="nutrition-note" style="background: #fffde7; border-left-color: #f39c12;">
-                        <p><strong>💡 Pro Tip:</strong> Target 15-20% of calories from healthy fats. Maintain omega-3 to omega-6 ratio of 1:2 or better for optimal anti-inflammatory effect.</p>
+                        <p><strong>💡 Pro Tip:</strong> Target 15-20% of calories from healthy fats. Maintain omega-3 to
+                            omega-6 ratio of 1:2 or better for optimal anti-inflammatory effect.</p>
                     </div>
                 </div>
 
@@ -6212,13 +6537,16 @@
                     <p class="nutrition-subtitle">Prebiotics that directly feed beneficial bacteria</p>
 
                     <div class="nutrition-info">
-                        <p><strong>Why Important:</strong> Dietary fiber is the primary fuel for beneficial bacteria, especially butyrate producers. Higher fiber intake correlates with greater microbiota diversity and better health outcomes.</p>
+                        <p><strong>Why Important:</strong> Dietary fiber is the primary fuel for beneficial bacteria,
+                            especially butyrate producers. Higher fiber intake correlates with greater microbiota
+                            diversity and better health outcomes.</p>
                     </div>
 
                     <div class="fiber-types">
                         <div class="fiber-type-card">
                             <h4>Soluble Fiber (Fermentable)</h4>
-                            <p class="fiber-desc">Dissolves in water, fermented by beneficial bacteria → produces SCFA</p>
+                            <p class="fiber-desc">Dissolves in water, fermented by beneficial bacteria → produces SCFA
+                            </p>
                             <div class="fiber-food-list">
                                 <span class="fiber-food">🥕 Carrots</span>
                                 <span class="fiber-food">🍎 Apples</span>
@@ -6227,7 +6555,8 @@
                                 <span class="fiber-food">🍌 Oats</span>
                                 <span class="fiber-food">🫘 Legumes</span>
                             </div>
-                            <p class="fiber-benefit"><strong>Benefit:</strong> Promotes acetate, propionate, butyrate production</p>
+                            <p class="fiber-benefit"><strong>Benefit:</strong> Promotes acetate, propionate, butyrate
+                                production</p>
                         </div>
 
                         <div class="fiber-type-card">
@@ -6241,7 +6570,8 @@
                                 <span class="fiber-food">🥬 Cabbage</span>
                                 <span class="fiber-food">🌰 Seeds & nuts</span>
                             </div>
-                            <p class="fiber-benefit"><strong>Benefit:</strong> Improves bowel regularity and gut motility</p>
+                            <p class="fiber-benefit"><strong>Benefit:</strong> Improves bowel regularity and gut
+                                motility</p>
                         </div>
                     </div>
 
@@ -6283,7 +6613,8 @@
                     </table>
 
                     <div class="nutrition-note" style="background: #fffde7; border-left-color: #f39c12;">
-                        <p><strong>💡 Pro Tip:</strong> Aim for 35-40g of fiber daily. Increase gradually over 4-6 weeks to allow microbiota adaptation and avoid bloating.</p>
+                        <p><strong>💡 Pro Tip:</strong> Aim for 35-40g of fiber daily. Increase gradually over 4-6 weeks
+                            to allow microbiota adaptation and avoid bloating.</p>
                     </div>
                 </div>
 
@@ -6293,54 +6624,70 @@
                         <h3>5. Vitamins & Micronutrients - Microbiota Cofactors</h3>
                         <span class="macro-icon">💊</span>
                     </div>
-                    <p class="nutrition-subtitle">Essential micronutrients that support microbiota function and recovery</p>
+                    <p class="nutrition-subtitle">Essential micronutrients that support microbiota function and recovery
+                    </p>
 
                     <div class="vitamins-restoration-grid">
                         <div class="vitamin-restoration-card">
                             <h4>Vitamin D</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Fatty fish, egg yolks, mushrooms exposed to sunlight, sun exposure</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> Immune regulation, tight junction integrity, Treg cell induction</p>
-                            <p class="vitamin-goal"><strong>Target:</strong> 1000-2000 IU daily (Test level: 30-50 ng/mL)</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Fatty fish, egg yolks, mushrooms
+                                exposed to sunlight, sun exposure</p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> Immune regulation, tight junction
+                                integrity, Treg cell induction</p>
+                            <p class="vitamin-goal"><strong>Target:</strong> 1000-2000 IU daily (Test level: 30-50
+                                ng/mL)</p>
                         </div>
 
                         <div class="vitamin-restoration-card">
                             <h4>Magnesium</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Dark leafy greens, pumpkin seeds, almonds, spinach</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> SCFA production support, intestinal motility, stress reduction</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Dark leafy greens, pumpkin seeds,
+                                almonds, spinach</p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> SCFA production support, intestinal
+                                motility, stress reduction</p>
                             <p class="vitamin-goal"><strong>Target:</strong> 350-400mg daily</p>
                         </div>
 
                         <div class="vitamin-restoration-card">
                             <h4>Zinc</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Oysters, beef, pumpkin seeds, chickpeas</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> Tight junction proteins, immune function, barrier repair</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Oysters, beef, pumpkin seeds, chickpeas
+                            </p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> Tight junction proteins, immune function,
+                                barrier repair</p>
                             <p class="vitamin-goal"><strong>Target:</strong> 8-11mg daily</p>
                         </div>
 
                         <div class="vitamin-restoration-card">
                             <h4>B Vitamins (Complex)</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Leafy greens, whole grains, legumes, fortified cereals</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> Energy metabolism, neurotransmitter synthesis, microbiota diversity</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Leafy greens, whole grains, legumes,
+                                fortified cereals</p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> Energy metabolism, neurotransmitter
+                                synthesis, microbiota diversity</p>
                             <p class="vitamin-goal"><strong>Target:</strong> RDA for each B vitamin</p>
                         </div>
 
                         <div class="vitamin-restoration-card">
                             <h4>Polyphenols</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Berries, red wine, green tea, dark chocolate (70%+), turmeric</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> Antioxidant, prebiotic, selective beneficial bacteria promoter</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Berries, red wine, green tea, dark
+                                chocolate (70%+), turmeric</p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> Antioxidant, prebiotic, selective
+                                beneficial bacteria promoter</p>
                             <p class="vitamin-goal"><strong>Target:</strong> 500-1000mg daily from whole foods</p>
                         </div>
 
                         <div class="vitamin-restoration-card">
                             <h4>Iron</h4>
-                            <p class="vitamin-sources"><strong>Sources:</strong> Red meat, lentils, spinach, fortified grains (heme vs non-heme)</p>
-                            <p class="vitamin-benefit"><strong>Role:</strong> Immune function, microbiota composition modulation</p>
+                            <p class="vitamin-sources"><strong>Sources:</strong> Red meat, lentils, spinach, fortified
+                                grains (heme vs non-heme)</p>
+                            <p class="vitamin-benefit"><strong>Role:</strong> Immune function, microbiota composition
+                                modulation</p>
                             <p class="vitamin-goal"><strong>Target:</strong> 8-18mg daily (avoid excess)</p>
                         </div>
                     </div>
 
                     <div class="nutrition-note" style="background: #fffde7; border-left-color: #f39c12;">
-                        <p><strong>💡 Pro Tip:</strong> Prioritize whole food sources of vitamins. Micronutrient absorption is enhanced by diverse microbiota, so focus on feeding your beneficial bacteria first.</p>
+                        <p><strong>💡 Pro Tip:</strong> Prioritize whole food sources of vitamins. Micronutrient
+                            absorption is enhanced by diverse microbiota, so focus on feeding your beneficial bacteria
+                            first.</p>
                     </div>
                 </div>
 
@@ -6350,7 +6697,8 @@
                         <h3>6. Supplements - Strategic Support</h3>
                         <span class="macro-icon">💊</span>
                     </div>
-                    <p class="nutrition-subtitle">Evidence-based supplement recommendations tailored to your microbiome profile</p>
+                    <p class="nutrition-subtitle">Evidence-based supplement recommendations tailored to your microbiome
+                        profile</p>
 
                     <div class="supplement-categories">
                         <div class="supplement-category">
@@ -6537,7 +6885,10 @@
                     </table>
 
                     <div class="nutrition-note critical" style="background: #ffebee; border-left-color: #c62828;">
-                        <p><strong>⚠️ Important:</strong> Consult with your healthcare provider or registered dietitian before starting any supplement regimen, especially if you have existing health conditions or take medications. Some supplements may interact with medications or not be suitable for your specific condition.</p>
+                        <p><strong>⚠️ Important:</strong> Consult with your healthcare provider or registered dietitian
+                            before starting any supplement regimen, especially if you have existing health conditions or
+                            take medications. Some supplements may interact with medications or not be suitable for your
+                            specific condition.</p>
                     </div>
                 </div>
 
@@ -6585,14 +6936,16 @@
         <!-- ============== PART I: DIET CHARTS ============== -->
         <div class="part-section part-i">
             <div class="part-header">
-                <span class="part-label">PART I</span>
+                <!-- <span class="part-label">PART I</span> Removed -->
                 <h2>Diet Charts</h2>
                 <p>Personalized meal plans and dietary schedules for microbiome restoration</p>
             </div>
             <div class="part-content">
                 <div class="diet-intro">
-                    <p><strong>Objective:</strong> Provide structured, day-by-day meal planning based on your microbiome profile and restoration phase.</p>
-                    <p>This section includes actionable diet charts with specific food combinations designed to optimize your gut health journey.</p>
+                    <p><strong>Objective:</strong> Provide structured, day-by-day meal planning based on your microbiome
+                        profile and restoration phase.</p>
+                    <p>This section includes actionable diet charts with specific food combinations designed to optimize
+                        your gut health journey.</p>
                 </div>
 
                 <!-- Section 1: Action Plan to Restore Balance -->
@@ -6612,7 +6965,8 @@
                             <ul class="action-list">
                                 <li><strong>Goal:</strong> Reduce inflammatory load and remove problematic foods</li>
                                 <li><strong>Focus:</strong> Gentle proteins, cooked vegetables, low-FODMAP</li>
-                                <li><strong>Foods to AVOID:</strong> Processed foods, high sugar, dairy (if sensitive), gluten</li>
+                                <li><strong>Foods to AVOID:</strong> Processed foods, high sugar, dairy (if sensitive),
+                                    gluten</li>
                                 <li><strong>Supplements:</strong> Probiotics, L-glutamine, omega-3</li>
                                 <li><strong>Water:</strong> 8-10 glasses daily with lemon</li>
                                 <li><strong>Key Actions:</strong> Start food diary, eliminate trigger foods</li>
@@ -6626,8 +6980,10 @@
                             </div>
                             <ul class="action-list">
                                 <li><strong>Goal:</strong> Establish healthy eating patterns and gut barrier repair</li>
-                                <li><strong>Focus:</strong> Introduce prebiotic fibers gradually, diverse vegetables</li>
-                                <li><strong>Foods to ADD:</strong> Fermented foods, soluble fiber, colorful vegetables</li>
+                                <li><strong>Focus:</strong> Introduce prebiotic fibers gradually, diverse vegetables
+                                </li>
+                                <li><strong>Foods to ADD:</strong> Fermented foods, soluble fiber, colorful vegetables
+                                </li>
                                 <li><strong>Supplements:</strong> Add inulin/FOS, butyrate, continue probiotics</li>
                                 <li><strong>Water:</strong> 10-12 glasses daily</li>
                                 <li><strong>Key Actions:</strong> Monitor energy levels, note symptom improvements</li>
@@ -6641,9 +6997,11 @@
                             </div>
                             <ul class="action-list">
                                 <li><strong>Goal:</strong> Maximize microbiota diversity and metabolic optimization</li>
-                                <li><strong>Focus:</strong> Full fiber spectrum, diverse plant foods (30+ varieties)</li>
+                                <li><strong>Focus:</strong> Full fiber spectrum, diverse plant foods (30+ varieties)
+                                </li>
                                 <li><strong>Foods to INCLUDE:</strong> All whole foods, experiment with new recipes</li>
-                                <li><strong>Supplements:</strong> Maintenance dose, can reduce if foods are adequate</li>
+                                <li><strong>Supplements:</strong> Maintenance dose, can reduce if foods are adequate
+                                </li>
                                 <li><strong>Water:</strong> 12+ glasses daily with herbal teas</li>
                                 <li><strong>Key Actions:</strong> Retest microbiome, celebrate improvements</li>
                             </ul>
@@ -6655,7 +7013,8 @@
                                 <span class="phase-badge phase-4">Maintenance</span>
                             </div>
                             <ul class="action-list">
-                                <li><strong>Goal:</strong> Sustain long-term microbiome health and prevent dysbiosis</li>
+                                <li><strong>Goal:</strong> Sustain long-term microbiome health and prevent dysbiosis
+                                </li>
                                 <li><strong>Focus:</strong> Variety, seasonal eating, mindful consumption</li>
                                 <li><strong>Foods to MAINTAIN:</strong> All previous gains plus occasional treats</li>
                                 <li><strong>Supplements:</strong> Minimal, focus on food-based nutrients</li>
@@ -6887,13 +7246,20 @@
                                 <h4>💡 Personalized Suggestions</h4>
                             </div>
                             <ul class="suggestion-list">
-                                <li><strong>Meal Timing:</strong> Eat breakfast within 1 hour of waking. Dinner 2-3 hours before bed.</li>
-                                <li><strong>Food Combinations:</strong> Pair proteins with soluble fiber for better nutrient absorption</li>
-                                <li><strong>Cooking Method:</strong> Prefer steaming, baking, and boiling over frying</li>
-                                <li><strong>Food Quality:</strong> Choose organic when possible, especially for "Dirty Dozen" produce</li>
-                                <li><strong>Hydration:</strong> Drink water before meals, not during (aids digestion)</li>
-                                <li><strong>Supplementation Timing:</strong> Probiotics in morning, prebiotics with meals</li>
-                                <li><strong>Spices & Herbs:</strong> Add turmeric, ginger, and oregano (natural antimicrobials)</li>
+                                <li><strong>Meal Timing:</strong> Eat breakfast within 1 hour of waking. Dinner 2-3
+                                    hours before bed.</li>
+                                <li><strong>Food Combinations:</strong> Pair proteins with soluble fiber for better
+                                    nutrient absorption</li>
+                                <li><strong>Cooking Method:</strong> Prefer steaming, baking, and boiling over frying
+                                </li>
+                                <li><strong>Food Quality:</strong> Choose organic when possible, especially for "Dirty
+                                    Dozen" produce</li>
+                                <li><strong>Hydration:</strong> Drink water before meals, not during (aids digestion)
+                                </li>
+                                <li><strong>Supplementation Timing:</strong> Probiotics in morning, prebiotics with
+                                    meals</li>
+                                <li><strong>Spices & Herbs:</strong> Add turmeric, ginger, and oregano (natural
+                                    antimicrobials)</li>
                             </ul>
                         </div>
 
@@ -6902,13 +7268,20 @@
                                 <h4>📝 Important Notes</h4>
                             </div>
                             <ul class="suggestion-list">
-                                <li><strong>Flexibility:</strong> These are guidelines, not rigid rules. Adjust based on your response.</li>
-                                <li><strong>Individual Variation:</strong> What works for others may differ for you—track your symptoms.</li>
-                                <li><strong>Detoxification:</strong> Initially may experience bloating or mild fatigue (die-off symptoms). Normal and temporary.</li>
-                                <li><strong>Progress Tracking:</strong> Keep a food and symptom diary for 4 weeks minimum.</li>
-                                <li><strong>Food Reintroduction:</strong> After phase 2, slowly reintroduce eliminated foods one at a time.</li>
-                                <li><strong>Medication Interactions:</strong> Some supplements may interact with medications—consult pharmacist.</li>
-                                <li><strong>Professional Support:</strong> Work with dietitian for personalized adjustments if needed.</li>
+                                <li><strong>Flexibility:</strong> These are guidelines, not rigid rules. Adjust based on
+                                    your response.</li>
+                                <li><strong>Individual Variation:</strong> What works for others may differ for
+                                    you—track your symptoms.</li>
+                                <li><strong>Detoxification:</strong> Initially may experience bloating or mild fatigue
+                                    (die-off symptoms). Normal and temporary.</li>
+                                <li><strong>Progress Tracking:</strong> Keep a food and symptom diary for 4 weeks
+                                    minimum.</li>
+                                <li><strong>Food Reintroduction:</strong> After phase 2, slowly reintroduce eliminated
+                                    foods one at a time.</li>
+                                <li><strong>Medication Interactions:</strong> Some supplements may interact with
+                                    medications—consult pharmacist.</li>
+                                <li><strong>Professional Support:</strong> Work with dietitian for personalized
+                                    adjustments if needed.</li>
                             </ul>
                         </div>
 
@@ -6917,13 +7290,20 @@
                                 <h4>⭐ Key Remarks for Success</h4>
                             </div>
                             <ul class="suggestion-list">
-                                <li><strong>Consistency Over Perfection:</strong> 80% adherence is better than 100% for 1 week then zero.</li>
-                                <li><strong>Stress Matters:</strong> Gut health is intimately linked to stress—prioritize sleep and relaxation.</li>
-                                <li><strong>Exercise Benefits:</strong> Regular movement enhances microbiota diversity significantly.</li>
-                                <li><strong>Social Support:</strong> Share meal plans with family/friends—makes it easier to stick to.</li>
-                                <li><strong>Budget Consciousness:</strong> Frozen vegetables are as nutritious as fresh and less expensive.</li>
-                                <li><strong>Seasonal Eating:</strong> Local, seasonal produce is fresher, cheaper, and microbiota-appropriate.</li>
-                                <li><strong>Celebrate Progress:</strong> Recognize improvements—better energy, clearer skin, improved digestion.</li>
+                                <li><strong>Consistency Over Perfection:</strong> 80% adherence is better than 100% for
+                                    1 week then zero.</li>
+                                <li><strong>Stress Matters:</strong> Gut health is intimately linked to
+                                    stress—prioritize sleep and relaxation.</li>
+                                <li><strong>Exercise Benefits:</strong> Regular movement enhances microbiota diversity
+                                    significantly.</li>
+                                <li><strong>Social Support:</strong> Share meal plans with family/friends—makes it
+                                    easier to stick to.</li>
+                                <li><strong>Budget Consciousness:</strong> Frozen vegetables are as nutritious as fresh
+                                    and less expensive.</li>
+                                <li><strong>Seasonal Eating:</strong> Local, seasonal produce is fresher, cheaper, and
+                                    microbiota-appropriate.</li>
+                                <li><strong>Celebrate Progress:</strong> Recognize improvements—better energy, clearer
+                                    skin, improved digestion.</li>
                             </ul>
                         </div>
                     </div>
@@ -6931,7 +7311,8 @@
                     <!-- Daily Nutrition Intake Tracker -->
                     <div class="nutrition-tracker-section">
                         <h4>Daily Nutrition Intake Tracker</h4>
-                        <p class="tracker-subtitle">Target macronutrient and micronutrient intake for optimal microbiota health</p>
+                        <p class="tracker-subtitle">Target macronutrient and micronutrient intake for optimal microbiota
+                            health</p>
 
                         <div class="tracker-grid">
                             <div class="tracker-card">
@@ -6989,16 +7370,17 @@
 
                         <div class="nutrition-intake-image">
                             <div class="chart-container">
-                                <div class="chart-placeholder" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); height: 350px;">
+                                <div class="chart-placeholder"
+                                    style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); height: 350px;">
                                     📊 Daily Nutrition Intake Visual Guide<br>
                                     (Plate model showing macronutrient distribution and food group proportions)
                                 </div>
                             </div>
                             <p class="image-description"><strong>The Healthy Plate Model:</strong><br>
-                            • 1/4 plate: Lean protein (palm-sized)<br>
-                            • 1/4 plate: Complex carbohydrates (fist-sized)<br>
-                            • 1/2 plate: Colorful vegetables & fruits<br>
-                            • Side: Healthy fat (thumb-sized) + water
+                                • 1/4 plate: Lean protein (palm-sized)<br>
+                                • 1/4 plate: Complex carbohydrates (fist-sized)<br>
+                                • 1/2 plate: Colorful vegetables & fruits<br>
+                                • Side: Healthy fat (thumb-sized) + water
                             </p>
                         </div>
                     </div>
@@ -7059,7 +7441,9 @@
                     </div>
 
                     <div class="diet-note success">
-                        <p><strong>✓ Success Indicators:</strong> Improved energy, better digestion, clearer skin, improved mood, reduced bloating, regular bowel movements, enhanced focus and mental clarity.</p>
+                        <p><strong>✓ Success Indicators:</strong> Improved energy, better digestion, clearer skin,
+                            improved mood, reduced bloating, regular bowel movements, enhanced focus and mental clarity.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -7075,7 +7459,8 @@
     <div class="print-header"></div>
     <div class="print-footer">
         <div class="footer-left">Progenics Laboratories Private Limited</div>
-        <div class="footer-center"></div> <!-- Browser will fill page number if configured, or we leave blank to avoid errors -->
+        <div class="footer-center"></div>
+        <!-- Browser will fill page number if configured, or we leave blank to avoid errors -->
         <div class="footer-right"><a href="mailto:connect@progenicslabs.com">connect@progenicslabs.com</a></div>
     </div>
 
@@ -7085,10 +7470,13 @@
         <p>This report is intended for educational and informational purposes only.</p>
     </div>
 
-    <!-- ============== PDF DOWNLOAD BUTTON ============== -->
+    <!-- ============== PDF DOWNLOAD BUTTONS ============== -->
     <div class="download-btn-container">
-        <button class="download-pdf-btn" onclick="downloadPDF()">
-            📥 Download Report as PDF
+        <button class="download-pdf-btn primary" onclick="printToPDF()">
+            🖨️ Print to PDF (Recommended)
+        </button>
+        <button class="download-pdf-btn secondary" onclick="downloadPDF()">
+            📥 Quick Download (Experimental)
         </button>
     </div>
 
@@ -7107,9 +7495,9 @@
                         {
                             label: 'Your Microbiome',
                             data: [
-                                {x: 3.2, y: 0.75},
-                                {x: 3.5, y: 0.78},
-                                {x: 3.1, y: 0.72}
+                                { x: 3.2, y: 0.75 },
+                                { x: 3.5, y: 0.78 },
+                                { x: 3.1, y: 0.72 }
                             ],
                             backgroundColor: 'rgba(46, 204, 113, 0.6)',
                             borderColor: 'rgb(46, 204, 113)',
@@ -7119,9 +7507,9 @@
                         {
                             label: 'Healthy Reference',
                             data: [
-                                {x: 3.3, y: 0.76},
-                                {x: 3.4, y: 0.74},
-                                {x: 3.2, y: 0.77}
+                                { x: 3.3, y: 0.76 },
+                                { x: 3.4, y: 0.74 },
+                                { x: 3.2, y: 0.77 }
                             ],
                             backgroundColor: 'rgba(52, 152, 219, 0.6)',
                             borderColor: 'rgb(52, 152, 219)',
@@ -7131,9 +7519,9 @@
                         {
                             label: 'Dysbiotic Pattern',
                             data: [
-                                {x: 2.1, y: 0.45},
-                                {x: 1.9, y: 0.42},
-                                {x: 2.2, y: 0.48}
+                                { x: 2.1, y: 0.45 },
+                                { x: 1.9, y: 0.42 },
+                                { x: 2.2, y: 0.48 }
                             ],
                             backgroundColor: 'rgba(231, 76, 60, 0.6)',
                             borderColor: 'rgb(231, 76, 60)',
@@ -7150,7 +7538,7 @@
                             display: true,
                             position: 'top',
                             labels: {
-                                font: {size: 14, weight: 'bold'},
+                                font: { size: 14, weight: 'bold' },
                                 padding: 20,
                                 usePointStyle: true
                             }
@@ -7158,8 +7546,8 @@
                         tooltip: {
                             backgroundColor: 'rgba(0,0,0,0.8)',
                             padding: 12,
-                            titleFont: {size: 14},
-                            bodyFont: {size: 13},
+                            titleFont: { size: 14 },
+                            bodyFont: { size: 13 },
                             cornerRadius: 6
                         }
                     },
@@ -7168,21 +7556,21 @@
                             title: {
                                 display: true,
                                 text: 'Alpha Diversity (Shannon Index)',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             },
                             min: 1.5,
                             max: 4,
-                            ticks: {font: {size: 12}}
+                            ticks: { font: { size: 12 } }
                         },
                         y: {
                             title: {
                                 display: true,
                                 text: 'Beta Diversity (Bray-Curtis)',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             },
                             min: 0.3,
                             max: 0.9,
-                            ticks: {font: {size: 12}}
+                            ticks: { font: { size: 12 } }
                         }
                     }
                 }
@@ -7200,7 +7588,7 @@
                     size: [60, 30, 20, 10, 5],
                     color: ['#2ecc71', '#3498db', '#f39c12', '#e74c3c', '#9b59b6'],
                     opacity: 0.7,
-                    line: {color: '#333', width: 2}
+                    line: { color: '#333', width: 2 }
                 },
                 text: ['Bacteria: 85%', 'Archaea: 8%', 'Fungi: 4%', 'Viruses: 2%', 'Protozoa: 1%'],
                 type: 'scatter'
@@ -7208,13 +7596,13 @@
 
             const layout = {
                 title: 'Microbial Kingdom Distribution',
-                xaxis: {title: 'Kingdom Type'},
-                yaxis: {title: 'Relative Abundance (%)'},
+                xaxis: { title: 'Kingdom Type' },
+                yaxis: { title: 'Relative Abundance (%)' },
                 hovermode: 'closest',
-                margin: {t: 40, b: 40, l: 60, r: 40}
+                margin: { t: 40, b: 40, l: 60, r: 40 }
             };
 
-            Plotly.newPlot(kingdomChart, kingdomData, layout, {responsive: true});
+            Plotly.newPlot(kingdomChart, kingdomData, layout, { responsive: true });
         }
 
         // 3. Family Distribution Chart - Stacked Bar
@@ -7249,7 +7637,7 @@
                         legend: {
                             position: 'top',
                             labels: {
-                                font: {size: 14, weight: 'bold'},
+                                font: { size: 14, weight: 'bold' },
                                 padding: 20,
                                 usePointStyle: true
                             }
@@ -7257,30 +7645,30 @@
                         title: {
                             display: true,
                             text: 'Family Distribution Comparison',
-                            font: {size: 16, weight: 'bold'},
+                            font: { size: 16, weight: 'bold' },
                             padding: 20
                         },
                         tooltip: {
                             backgroundColor: 'rgba(0,0,0,0.8)',
                             padding: 12,
-                            titleFont: {size: 14},
-                            bodyFont: {size: 13},
+                            titleFont: { size: 14 },
+                            bodyFont: { size: 13 },
                             cornerRadius: 6
                         }
                     },
                     scales: {
                         x: {
                             stacked: false,
-                            ticks: {font: {size: 12}},
-                            title: {display: false}
+                            ticks: { font: { size: 12 } },
+                            title: { display: false }
                         },
                         y: {
                             stacked: false,
-                            ticks: {font: {size: 12}},
+                            ticks: { font: { size: 12 } },
                             title: {
                                 display: true,
                                 text: 'Abundance (%)',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             }
                         }
                     }
@@ -7319,7 +7707,7 @@
                         legend: {
                             position: 'top',
                             labels: {
-                                font: {size: 14, weight: 'bold'},
+                                font: { size: 14, weight: 'bold' },
                                 padding: 20,
                                 usePointStyle: true
                             }
@@ -7327,8 +7715,8 @@
                         tooltip: {
                             backgroundColor: 'rgba(0,0,0,0.8)',
                             padding: 12,
-                            titleFont: {size: 14},
-                            bodyFont: {size: 13},
+                            titleFont: { size: 14 },
+                            bodyFont: { size: 13 },
                             cornerRadius: 6
                         }
                     },
@@ -7336,10 +7724,10 @@
                         r: {
                             beginAtZero: true,
                             max: 100,
-                            ticks: {font: {size: 12}},
+                            ticks: { font: { size: 12 } },
                             title: {
                                 display: true,
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             }
                         }
                     }
@@ -7357,10 +7745,10 @@
                         {
                             label: 'Beneficial Species',
                             data: [
-                                {x: 25, y: 8.5, r: 12},
-                                {x: 18, y: 7.2, r: 10},
-                                {x: 22, y: 8.1, r: 11},
-                                {x: 15, y: 6.8, r: 9}
+                                { x: 25, y: 8.5, r: 12 },
+                                { x: 18, y: 7.2, r: 10 },
+                                { x: 22, y: 8.1, r: 11 },
+                                { x: 15, y: 6.8, r: 9 }
                             ],
                             backgroundColor: 'rgba(46, 204, 113, 0.6)',
                             borderColor: 'rgb(46, 204, 113)',
@@ -7369,9 +7757,9 @@
                         {
                             label: 'Pathogenic Species',
                             data: [
-                                {x: 8, y: 2.1, r: 6},
-                                {x: 5, y: 1.5, r: 5},
-                                {x: 6, y: 1.8, r: 5}
+                                { x: 8, y: 2.1, r: 6 },
+                                { x: 5, y: 1.5, r: 5 },
+                                { x: 6, y: 1.8, r: 5 }
                             ],
                             backgroundColor: 'rgba(231, 76, 60, 0.6)',
                             borderColor: 'rgb(231, 76, 60)',
@@ -7386,7 +7774,7 @@
                         legend: {
                             position: 'top',
                             labels: {
-                                font: {size: 14, weight: 'bold'},
+                                font: { size: 14, weight: 'bold' },
                                 padding: 20,
                                 usePointStyle: true
                             }
@@ -7394,14 +7782,14 @@
                         title: {
                             display: true,
                             text: 'Beneficial vs Harmful Microbes',
-                            font: {size: 16, weight: 'bold'},
+                            font: { size: 16, weight: 'bold' },
                             padding: 20
                         },
                         tooltip: {
                             backgroundColor: 'rgba(0,0,0,0.8)',
                             padding: 12,
-                            titleFont: {size: 14},
-                            bodyFont: {size: 13},
+                            titleFont: { size: 14 },
+                            bodyFont: { size: 13 },
                             cornerRadius: 6
                         }
                     },
@@ -7410,17 +7798,17 @@
                             title: {
                                 display: true,
                                 text: 'Abundance (%)',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             },
-                            ticks: {font: {size: 12}}
+                            ticks: { font: { size: 12 } }
                         },
                         y: {
                             title: {
                                 display: true,
                                 text: 'Health Impact Score',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             },
-                            ticks: {font: {size: 12}}
+                            ticks: { font: { size: 12 } }
                         }
                     }
                 }
@@ -7458,7 +7846,7 @@
                         legend: {
                             position: 'top',
                             labels: {
-                                font: {size: 14, weight: 'bold'},
+                                font: { size: 14, weight: 'bold' },
                                 padding: 20,
                                 usePointStyle: true
                             }
@@ -7466,22 +7854,22 @@
                         tooltip: {
                             backgroundColor: 'rgba(0,0,0,0.8)',
                             padding: 12,
-                            titleFont: {size: 14},
-                            bodyFont: {size: 13},
+                            titleFont: { size: 14 },
+                            bodyFont: { size: 13 },
                             cornerRadius: 6
                         }
                     },
                     scales: {
                         x: {
-                            ticks: {font: {size: 12}}
+                            ticks: { font: { size: 12 } }
                         },
                         y: {
                             beginAtZero: true,
-                            ticks: {font: {size: 12}},
+                            ticks: { font: { size: 12 } },
                             title: {
                                 display: true,
                                 text: 'Score / Ratio',
-                                font: {size: 14, weight: 'bold'}
+                                font: { size: 14, weight: 'bold' }
                             }
                         }
                     }
@@ -7513,10 +7901,10 @@
                         responsive: true,
                         maintainAspectRatio: false,
                         plugins: {
-                            legend: {display: false}
+                            legend: { display: false }
                         },
                         scales: {
-                            y: {beginAtZero: true}
+                            y: { beginAtZero: true }
                         }
                     }
                 });
@@ -7546,17 +7934,17 @@
                         responsive: true,
                         maintainAspectRatio: false,
                         plugins: {
-                            legend: {display: false}
+                            legend: { display: false }
                         }
                     }
                 });
             }
         };
 
-        ['vitaminB1Chart', 'vitaminB2Chart', 'vitaminB3Chart', 'vitaminB5Chart', 'vitaminB6Chart', 
-         'vitaminB7Chart', 'vitaminB9Chart', 'vitaminB12Chart', 'vitaminCChart', 'vitaminK2Chart'].forEach(id => {
-            createVitaminChart(id, id.replace('vitamin', '').replace('Chart', ''));
-        });
+        ['vitaminB1Chart', 'vitaminB2Chart', 'vitaminB3Chart', 'vitaminB5Chart', 'vitaminB6Chart',
+            'vitaminB7Chart', 'vitaminB9Chart', 'vitaminB12Chart', 'vitaminCChart', 'vitaminK2Chart'].forEach(id => {
+                createVitaminChart(id, id.replace('vitamin', '').replace('Chart', ''));
+            });
 
         // 9. Gut-Brain Axis Chart
         const gutBrainCtx = document.getElementById('gutBrainAxisChart');
@@ -7589,7 +7977,7 @@
                     indexAxis: 'y',
                     responsive: true,
                     plugins: {
-                        legend: {display: false}
+                        legend: { display: false }
                     },
                     scales: {
                         x: {
@@ -7632,7 +8020,7 @@
                     indexAxis: 'y',
                     responsive: true,
                     plugins: {
-                        legend: {display: false}
+                        legend: { display: false }
                     },
                     scales: {
                         x: {
@@ -7675,7 +8063,7 @@
                     indexAxis: 'y',
                     responsive: true,
                     plugins: {
-                        legend: {display: false}
+                        legend: { display: false }
                     },
                     scales: {
                         x: {
@@ -7688,9 +8076,176 @@
         }
 
         // ============== PDF DOWNLOAD FUNCTION ==============
-        function downloadPDF() {
-            // Simply use window.print() which triggers the print stylesheet
-            // This is the most reliable way to render the exact CSS changes we made
+        async function downloadPDF() {
+            const btn = document.querySelector('.download-pdf-btn.secondary');
+            if (!btn) return;
+
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '⏳ Generating...';
+            btn.disabled = true;
+
+            try {
+                const { jsPDF } = window.jspdf;
+                const pdf = new jsPDF('p', 'mm', 'a4');
+                const pageHeight = 297; // A4 height in mm
+                const imgWidth = 210; // A4 width in mm
+                let isFirstPage = true;
+
+                // Helper function to convert image to base64
+                const getBase64Image = (img) => {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = img.naturalWidth;
+                    canvas.height = img.naturalHeight;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0);
+                    return canvas.toDataURL('image/png');
+                };
+
+                // Load and convert logos to base64
+                let gutGenicsLogoData = null;
+                let progenicsLogoData = null;
+
+                try {
+                    const gutGenicsImg = document.querySelector('.gutgenics-logo img');
+                    const progenicsImg = document.querySelector('.progenics-logo');
+
+                    if (gutGenicsImg && gutGenicsImg.complete) {
+                        gutGenicsLogoData = getBase64Image(gutGenicsImg);
+                    }
+                    if (progenicsImg && progenicsImg.complete) {
+                        progenicsLogoData = getBase64Image(progenicsImg);
+                    }
+                } catch (logoError) {
+                    console.warn('Could not load logos:', logoError);
+                }
+
+                // Get all sections to capture
+                const sections = [
+                    document.querySelector('.cover-page'),
+                    ...document.querySelectorAll('.part-section:not(.hidden)')
+                ];
+
+                for (const section of sections) {
+                    if (!section) continue;
+
+                    // Capture this section with all its styling
+                    const canvas = await html2canvas(section, {
+                        scale: 2,
+                        useCORS: true,
+                        logging: false,
+                        backgroundColor: '#ffffff',
+                        windowWidth: 1200
+                    });
+
+                    const imgHeight = (canvas.height * imgWidth) / canvas.width;
+                    const imgData = canvas.toDataURL('image/jpeg', 0.95);
+
+                    // If this section fits on one page
+                    if (imgHeight <= pageHeight) {
+                        if (!isFirstPage) {
+                            pdf.addPage();
+                        }
+                        pdf.addImage(imgData, 'JPEG', 0, 0, imgWidth, imgHeight);
+                        isFirstPage = false;
+                    } else {
+                        // Section needs multiple pages
+                        let heightLeft = imgHeight;
+                        let position = 0;
+
+                        while (heightLeft > 0) {
+                            if (!isFirstPage) {
+                                pdf.addPage();
+                            }
+                            pdf.addImage(imgData, 'JPEG', 0, position, imgWidth, imgHeight);
+                            heightLeft -= pageHeight;
+                            position -= pageHeight;
+                            isFirstPage = false;
+                        }
+                    }
+                }
+
+                // ADD HEADER AND FOOTER TO EVERY PAGE (Skip Cover Page)
+                const totalPages = pdf.getNumberOfPages();
+
+                for (let i = 1; i <= totalPages; i++) {
+                    // Skip Cover Page (page 1)
+                    if (i === 1) continue;
+
+                    pdf.setPage(i);
+                    const pageWidth = pdf.internal.pageSize.getWidth();
+                    const currentPageHeight = pdf.internal.pageSize.getHeight();
+
+                    // ===== HEADER SECTION =====
+                    // Draw White Background for Header
+                    pdf.setFillColor(255, 255, 255);
+                    pdf.rect(0, 0, pageWidth, 25, 'F');
+
+                    // Add Gut Genics Logo (Left)
+                    if (gutGenicsLogoData) {
+                        try {
+                            pdf.addImage(gutGenicsLogoData, 'PNG', 10, 5, 30, 15);
+                        } catch (e) {
+                            console.warn('Could not add Gut Genics logo');
+                        }
+                    }
+
+                    // Add Progenics Logo (Right)
+                    if (progenicsLogoData) {
+                        try {
+                            pdf.addImage(progenicsLogoData, 'PNG', pageWidth - 40, 5, 30, 15);
+                        } catch (e) {
+                            console.warn('Could not add Progenics logo');
+                        }
+                    }
+
+                    // Draw bottom border line for header
+                    pdf.setDrawColor(220, 220, 220);
+                    pdf.setLineWidth(0.5);
+                    pdf.line(10, 23, pageWidth - 10, 23);
+
+                    // ===== FOOTER SECTION =====
+                    pdf.setFontSize(9);
+
+                    // Draw White Background for Footer
+                    pdf.setFillColor(255, 255, 255);
+                    pdf.rect(0, currentPageHeight - 18, pageWidth, 18, 'F');
+
+                    // Draw Top Border Line for footer
+                    pdf.setDrawColor(220, 220, 220);
+                    pdf.setLineWidth(0.5);
+                    pdf.line(10, currentPageHeight - 15, pageWidth - 10, currentPageHeight - 15);
+
+                    // Add Footer Text
+                    pdf.setTextColor(100, 100, 100);
+
+                    // Left: Company Name
+                    pdf.text('Progenics Laboratories Private Limited', 10, currentPageHeight - 8);
+
+                    // Center: Page Number
+                    pdf.text('Page ' + i, pageWidth / 2, currentPageHeight - 8, { align: 'center' });
+
+                    // Right: Email
+                    pdf.text('connect@progenicslabs.com', pageWidth - 10, currentPageHeight - 8, { align: 'right' });
+                }
+
+                // Save the PDF
+                pdf.save('Gut_Genics_Report.pdf');
+
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            } catch (error) {
+                console.error('PDF Error:', error);
+                alert('Error: ' + error.message);
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }
+        }
+
+        // ============== PRINT TO PDF FUNCTION (RELIABLE) ==============
+        function printToPDF() {
+            // This uses the browser's native print dialog
+            // It's the MOST RELIABLE method for complex reports
+            // The print CSS we defined ensures perfect A4 layout
             window.print();
         }
 
@@ -7728,7 +8283,7 @@
         }
 
         // Close menu when clicking outside
-        document.addEventListener('click', function(event) {
+        document.addEventListener('click', function (event) {
             const menuContainer = document.querySelector('.module-menu-container');
             if (menuContainer && !menuContainer.contains(event.target)) {
                 document.getElementById('moduleMenu').classList.remove('active');
@@ -7739,10 +8294,10 @@
         function updatePageNumbers() {
             // Get all visible part sections (not hidden)
             const visibleSections = document.querySelectorAll('.part-section:not(.hidden)');
-            
+
             // Update page numbers for each visible section
             let pageNum = 1;
-            visibleSections.forEach(function(section) {
+            visibleSections.forEach(function (section) {
                 const pageNumElement = section.querySelector('.page-num');
                 const footerPageNum = section.querySelector('.footer-page-num');
                 if (pageNumElement) {
@@ -7753,10 +8308,10 @@
                 }
                 pageNum++;
             });
-            
+
             // Hide page numbers in hidden sections
             const hiddenSections = document.querySelectorAll('.part-section.hidden');
-            hiddenSections.forEach(function(section) {
+            hiddenSections.forEach(function (section) {
                 const pageNumElement = section.querySelector('.page-num');
                 const footerPageNum = section.querySelector('.footer-page-num');
                 if (pageNumElement) {
@@ -7770,16 +8325,17 @@
 
         // Update page numbers when modules are toggled
         const originalToggleModule = toggleModule;
-        toggleModule = function(partClass, isVisible) {
+        toggleModule = function (partClass, isVisible) {
             originalToggleModule(partClass, isVisible);
             // Recalculate after a short delay to allow DOM to update
             setTimeout(updatePageNumbers, 100);
         };
 
         // Initial page number calculation
-        window.addEventListener('load', function() {
+        window.addEventListener('load', function () {
             setTimeout(updatePageNumbers, 500);
         });
     </script>
 </body>
+
 </html>
