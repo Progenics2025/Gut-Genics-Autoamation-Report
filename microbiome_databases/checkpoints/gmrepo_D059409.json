@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Stroke, Lacunar",
+  "mesh_id": "D059409",
+  "total_runs": 70,
+  "downloaded_runs": 70,
+  "last_offset": 70,
+  "completed": true,
+  "timestamp": "2026-02-09T13:52:15.999996"
+}

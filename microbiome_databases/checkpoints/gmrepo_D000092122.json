@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Bronchiolitis Obliterans Syndrome",
+  "mesh_id": "D000092122",
+  "total_runs": 9,
+  "downloaded_runs": 9,
+  "last_offset": 9,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:52.067177"
+}

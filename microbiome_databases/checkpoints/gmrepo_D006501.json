@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hepatic Encephalopathy",
+  "mesh_id": "D006501",
+  "total_runs": 192,
+  "downloaded_runs": 192,
+  "last_offset": 192,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:19.435009"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Health Benefit Plans, Employee",
+  "mesh_id": "D006264",
+  "total_runs": 1,
+  "downloaded_runs": 1,
+  "last_offset": 1,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:31.334543"
+}

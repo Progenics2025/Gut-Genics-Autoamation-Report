@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Chart Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body style="padding: 40px; font-family: Arial;">
+    <h1>Simple Chart Update Test</h1>
+
+    <div>
+        <input type="file" id="csvInput" accept=".csv">
+        <p id="status"></p>
+    </div>
+
+    <div style="width: 500px; height: 300px; margin-top: 20px;">
+        <canvas id="testChart"></canvas>
+    </div>
+
+    <script>
+        // Create a simple chart on page load
+        const ctx = document.getElementById('testChart');
+        const chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['A', 'B', 'C'],
+                datasets: [{
+                    label: 'Test Data',
+                    data: [10, 20, 30],
+                    backgroundColor: '#4CAF50'
+                }]
+            }
+        });
+
+        // Handle CSV upload
+        document.getElementById('csvInput').addEventListener('change', async function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const text = await file.text();
+            const lines = text.split('\n');
+
+            document.getElementById('status').textContent = 'Parsing CSV...';
+
+            for (let i = 1; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (!line) continue;
+
+                // Simple parser
+                const parts = [];
+                let current = '';
+                let inQuote = false;
+
+                for (let j = 0; j < line.length; j++) {
+                    const char = line[j];
+                    if (char === '"') {
+                        inQuote = !inQuote;
+                    } else if (char === ',' && !inQuote) {
+                        parts.push(current);
+                        current = '';
+                    } else {
+                        current += char;
+                    }
+                }
+                parts.push(current);
+
+                if (parts[0] && parts[0].includes('testChart_data')) {
+                    const value = parts[1].trim();
+                    console.log('Found testChart_data:', value);
+
+                    // Parse the data
+                    const cleanJson = value.replace(/'/g, '"');
+                    const newData = JSON.parse(cleanJson);
+
+                    console.log('Parsed data:', newData);
+
+                    // Update the chart
+                    chart.data.datasets[0].data = newData;
+                    chart.update();
+
+                    document.getElementById('status').textContent = '✅ Chart updated with: ' + JSON.stringify(newData);
+                    break;
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

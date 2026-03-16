@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Blind Loop Syndrome",
+  "mesh_id": "D001765",
+  "total_runs": 25,
+  "downloaded_runs": 25,
+  "last_offset": 25,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:28.530330"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Campylobacter Infections",
+  "mesh_id": "D002169",
+  "total_runs": 26,
+  "downloaded_runs": 26,
+  "last_offset": 26,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:21.277999"
+}

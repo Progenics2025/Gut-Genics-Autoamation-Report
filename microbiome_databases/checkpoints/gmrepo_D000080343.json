@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Meibomian Gland Dysfunction",
+  "mesh_id": "D000080343",
+  "total_runs": 3,
+  "downloaded_runs": 3,
+  "last_offset": 3,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:46.448448"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hepatolenticular Degeneration",
+  "mesh_id": "D006527",
+  "total_runs": 92,
+  "downloaded_runs": 92,
+  "last_offset": 92,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:58.179781"
+}

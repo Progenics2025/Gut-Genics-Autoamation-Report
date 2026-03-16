@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Carcinoma, Hepatocellular",
+  "mesh_id": "D006528",
+  "total_runs": 174,
+  "downloaded_runs": 174,
+  "last_offset": 174,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:37.687788"
+}

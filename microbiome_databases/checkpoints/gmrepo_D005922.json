@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Glomerulonephritis, IGA",
+  "mesh_id": "D005922",
+  "total_runs": 216,
+  "downloaded_runs": 216,
+  "last_offset": 216,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:17.569819"
+}

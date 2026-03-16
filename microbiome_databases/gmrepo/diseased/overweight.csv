@@ -1,0 +1,9 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR11248724,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248730,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248725,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248726,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248728,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248729,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248731,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,
+SRR11248732,PRJNA610672,Overweight,D050177,Diseased,,Thailand,Asia,,,,,,

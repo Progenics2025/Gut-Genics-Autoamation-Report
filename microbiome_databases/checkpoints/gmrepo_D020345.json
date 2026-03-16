@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Enterocolitis, Necrotizing",
+  "mesh_id": "D020345",
+  "total_runs": 136,
+  "downloaded_runs": 136,
+  "last_offset": 136,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:41.455217"
+}

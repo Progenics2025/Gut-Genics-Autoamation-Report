@@ -1,0 +1,10 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <path fill="#8B4513" d="M15 40c0-10 10-20 25-20s20 5 20 15-5 20-20 20-25-5-25-15z"/>
+    <path fill="#A0522D" d="M18 42c2-5 8-10 18-10s15 3 15 8-5 12-18 12-15-5-15-10z"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" d="M15 40c0-10 10-20 25-20s20 5 20 15-5 20-20 20-25-5-25-15z"/>
+    <path fill="none" stroke="#000" stroke-width="1" d="M25 25c2 2 5 2 7 0M45 45c2 2 5 2 7 0M20 45l3 2M50 30l3 2"/>
+  </g>
+</svg>

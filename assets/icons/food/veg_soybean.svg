@@ -1,0 +1,23 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Soybean - light yellow oval beans in pod -->
+    <path fill="#8bc34a" d="M16,30c2-4,6-6,10-6h20c4,0,8,2,10,6,1,4-1,8-4,10H20C17,38,15,34,16,30Z"/>
+    <path fill="#689f38" d="M16,30c2-4,6-6,10-6h20c4,0,8,2,10,6"/>
+    <!-- Beans inside -->
+    <circle cx="28" cy="34" r="6" fill="#f9e866"/>
+    <circle cx="44" cy="34" r="6" fill="#f9e866"/>
+    <circle cx="36" cy="34" r="6" fill="#f9e866"/>
+    <!-- Highlights -->
+    <circle cx="26" cy="32" r="2" fill="#fcf2a8"/>
+    <circle cx="34" cy="32" r="2" fill="#fcf2a8"/>
+    <circle cx="42" cy="32" r="2" fill="#fcf2a8"/>
+    <!-- Pod stem -->
+    <path fill="#689f38" d="M54,32c3-1,6,0,7,2s0,5-2,5-4-2-5-4Z"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" d="M16,30c2-4,6-6,10-6h20c4,0,8,2,10,6,1,4-1,8-4,10H20C17,38,15,34,16,30Z"/>
+    <circle cx="28" cy="34" r="6" fill="none" stroke="#000" stroke-width="1.5"/>
+    <circle cx="44" cy="34" r="6" fill="none" stroke="#000" stroke-width="1.5"/>
+    <circle cx="36" cy="34" r="6" fill="none" stroke="#000" stroke-width="1.5"/>
+  </g>
+</svg>

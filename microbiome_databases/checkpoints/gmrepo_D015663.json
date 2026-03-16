@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Osteoporosis, Postmenopausal",
+  "mesh_id": "D015663",
+  "total_runs": 423,
+  "downloaded_runs": 423,
+  "last_offset": 423,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:30.011641"
+}

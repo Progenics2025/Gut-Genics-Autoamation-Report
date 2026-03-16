@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Intestinal Polyps",
+  "mesh_id": "D007417",
+  "total_runs": 102,
+  "downloaded_runs": 102,
+  "last_offset": 102,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:16.038196"
+}

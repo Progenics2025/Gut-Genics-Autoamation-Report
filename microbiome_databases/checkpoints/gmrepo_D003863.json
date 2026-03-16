@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Depression",
+  "mesh_id": "D003863",
+  "total_runs": 133,
+  "downloaded_runs": 133,
+  "last_offset": 133,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:54.171133"
+}

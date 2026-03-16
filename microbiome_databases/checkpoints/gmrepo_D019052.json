@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Depression, Postpartum",
+  "mesh_id": "D019052",
+  "total_runs": 56,
+  "downloaded_runs": 56,
+  "last_offset": 56,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:56.286106"
+}

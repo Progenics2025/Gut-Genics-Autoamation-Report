@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Polycythemia Vera",
+  "mesh_id": "D011087",
+  "total_runs": 19,
+  "downloaded_runs": 19,
+  "last_offset": 19,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:36.915593"
+}

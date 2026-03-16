@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Chronic Urticaria",
+  "mesh_id": "D000080223",
+  "total_runs": 74,
+  "downloaded_runs": 74,
+  "last_offset": 74,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:58.219897"
+}

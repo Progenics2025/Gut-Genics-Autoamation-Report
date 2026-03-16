@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Amebiasis",
+  "mesh_id": "D000562",
+  "total_runs": 11,
+  "downloaded_runs": 11,
+  "last_offset": 11,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:59.773665"
+}

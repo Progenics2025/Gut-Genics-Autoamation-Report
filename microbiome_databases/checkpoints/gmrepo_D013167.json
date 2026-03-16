@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Spondylitis, Ankylosing",
+  "mesh_id": "D013167",
+  "total_runs": 138,
+  "downloaded_runs": 138,
+  "last_offset": 138,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:05.810261"
+}

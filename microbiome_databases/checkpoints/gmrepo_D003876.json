@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Dermatitis, Atopic",
+  "mesh_id": "D003876",
+  "total_runs": 609,
+  "downloaded_runs": 609,
+  "last_offset": 609,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:55.777953"
+}

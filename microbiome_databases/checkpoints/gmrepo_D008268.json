@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Macular Degeneration",
+  "mesh_id": "D008268",
+  "total_runs": 59,
+  "downloaded_runs": 59,
+  "last_offset": 59,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:37.179416"
+}

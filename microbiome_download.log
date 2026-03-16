@@ -1,0 +1,1393 @@
+2026-02-08 20:33:41,907 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-08 20:33:41,907 - INFO - Fetching all phenotypes...
+2026-02-08 20:33:46,594 - WARNING - Request failed (attempt 1): 500 Server Error: Internal Server Error for url: https://gmrepo.humangut.info/api/get_all_phenotypes. Retrying in 0.5s...
+2026-02-08 20:33:49,972 - WARNING - Request failed (attempt 2): 500 Server Error: Internal Server Error for url: https://gmrepo.humangut.info/api/get_all_phenotypes. Retrying in 1.0s...
+2026-02-08 20:33:56,127 - WARNING - Request failed (attempt 3): 500 Server Error: Internal Server Error for url: https://gmrepo.humangut.info/api/get_all_phenotypes. Retrying in 2.0s...
+2026-02-08 20:33:58,127 - ERROR - Failed to fetch get_all_phenotypes after 3 attempts
+2026-02-09 12:36:32,983 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:32,983 - INFO - Fetching all phenotypes...
+2026-02-09 12:36:34,760 - INFO - Found 303 phenotypes
+2026-02-09 12:36:48,009 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:48,009 - INFO - Fetching all phenotypes...
+2026-02-09 12:36:51,486 - INFO - Found 303 phenotypes
+2026-02-09 12:36:57,697 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:57,697 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:36:57,697 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:57,697 - INFO - Downloading data for Health (D006262)...
+2026-02-09 12:36:59,501 - WARNING - No runs found for Health (D006262)
+2026-02-09 12:36:59,502 - WARNING - No data found for Health
+2026-02-09 12:36:59,503 - INFO - Downloading data for Inflammatory Bowel Disease (D015212)...
+2026-02-09 12:36:59,864 - WARNING - No runs found for Inflammatory Bowel Disease (D015212)
+2026-02-09 12:36:59,865 - WARNING - No data found for Inflammatory Bowel Disease
+2026-02-09 12:36:59,865 - INFO - Downloading data for Crohn's Disease (D003424)...
+2026-02-09 12:37:00,377 - WARNING - No runs found for Crohn's Disease (D003424)
+2026-02-09 12:37:00,377 - WARNING - No data found for Crohn's Disease
+2026-02-09 12:37:00,377 - INFO - Downloading data for Ulcerative Colitis (D003093)...
+2026-02-09 12:37:00,864 - WARNING - No runs found for Ulcerative Colitis (D003093)
+2026-02-09 12:37:00,864 - WARNING - No data found for Ulcerative Colitis
+2026-02-09 12:37:00,864 - INFO - Downloading data for Type 2 Diabetes (D003924)...
+2026-02-09 12:37:01,365 - WARNING - No runs found for Type 2 Diabetes (D003924)
+2026-02-09 12:37:01,365 - WARNING - No data found for Type 2 Diabetes
+2026-02-09 12:37:01,366 - INFO - Downloading data for Obesity (D009765)...
+2026-02-09 12:37:01,869 - WARNING - No runs found for Obesity (D009765)
+2026-02-09 12:37:01,869 - WARNING - No data found for Obesity
+2026-02-09 12:37:01,870 - INFO - Downloading data for Colorectal Cancer (D015179)...
+2026-02-09 12:37:02,370 - WARNING - No runs found for Colorectal Cancer (D015179)
+2026-02-09 12:37:02,370 - WARNING - No data found for Colorectal Cancer
+2026-02-09 12:37:02,370 - INFO - Downloading data for Liver Cirrhosis (D008103)...
+2026-02-09 12:37:02,868 - WARNING - No runs found for Liver Cirrhosis (D008103)
+2026-02-09 12:37:02,869 - WARNING - No data found for Liver Cirrhosis
+2026-02-09 12:37:02,869 - WARNING - No samples to generate reports from
+2026-02-09 12:37:02,869 - INFO - Download completed successfully!
+2026-02-09 12:37:44,635 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:37:44,635 - INFO - Starting download for 1 phenotypes...
+2026-02-09 12:37:44,635 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:37:44,635 - INFO - Downloading data for Liver Cirrhosis (D008103)...
+2026-02-09 12:37:45,854 - INFO - Downloading 837 runs for Liver Cirrhosis...
+2026-02-09 12:37:53,118 - WARNING - Request failed (attempt 1): Expecting value: line 1 column 1 (char 0). Retrying in 0.5s...
+2026-02-09 12:37:53,898 - WARNING - Request failed (attempt 2): Expecting value: line 1 column 1 (char 0). Retrying in 1.0s...
+2026-02-09 12:37:55,173 - WARNING - Request failed (attempt 3): Expecting value: line 1 column 1 (char 0). Retrying in 2.0s...
+2026-02-09 12:37:57,174 - ERROR - Failed to fetch getAssociatedSpeciesByMeshID/ after 3 attempts
+2026-02-09 12:37:57,454 - WARNING - Request failed (attempt 1): Expecting value: line 1 column 1 (char 0). Retrying in 0.5s...
+2026-02-09 12:37:58,234 - WARNING - Request failed (attempt 2): Expecting value: line 1 column 1 (char 0). Retrying in 1.0s...
+2026-02-09 12:38:00,319 - WARNING - Request failed (attempt 3): Expecting value: line 1 column 1 (char 0). Retrying in 2.0s...
+2026-02-09 12:38:02,319 - ERROR - Failed to fetch getAssociatedGeneraByMeshID/ after 3 attempts
+2026-02-09 12:38:02,321 - INFO - Summary report saved to /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases/summary/download_summary.json
+2026-02-09 12:38:02,327 - INFO - Reports generated successfully
+2026-02-09 12:38:02,328 - INFO - Download completed successfully!
+2026-02-09 12:38:44,879 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:38:44,880 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:38:44,880 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:38:44,880 - INFO - Downloading data for Health (D006262)...
+2026-02-09 12:38:46,276 - INFO - Downloading 49587 runs for Health...
+2026-02-09 12:44:53,651 - WARNING - Request failed (attempt 1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 0.5s...
+2026-02-09 12:45:38,684 - WARNING - Request failed (attempt 1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 0.5s...
+2026-02-09 12:50:59,436 - ERROR - Download failed: [Errno 32] Broken pipe
+2026-02-09 12:52:20,736 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:52:20,736 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:52:20,736 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:52:20,737 - ERROR - Download failed: 'GMrepoClient' object has no attribute 'get_statistics'
+2026-02-09 12:52:54,635 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:52:54,635 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:52:54,635 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:52:56,167 - INFO - Stats for Health: 49587 runs, 2178 species, 0 genera
+2026-02-09 12:52:56,626 - INFO - Downloading 49587 runs for Health...
+2026-02-09 12:53:49,779 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:53:49,779 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:53:49,779 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:53:51,042 - INFO - Stats for Health: 49587 runs, 2178 species, 1774 genera
+2026-02-09 12:53:51,528 - INFO - Downloading 49587 runs for Health...
+2026-02-09 13:08:06,987 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:06,987 - WARNING - Failed to download species for Health
+2026-02-09 13:08:07,487 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:08,797 - INFO - Stats for Inflammatory Bowel Disease: 1300 runs, 606 species, 361 genera
+2026-02-09 13:08:09,156 - INFO - Downloading 1300 runs for Inflammatory Bowel Disease...
+2026-02-09 13:08:22,324 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:22,324 - WARNING - Failed to download species for Inflammatory Bowel Disease
+2026-02-09 13:08:22,827 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:23,329 - INFO - Stats for Crohn's Disease: 3751 runs, 1183 species, 595 genera
+2026-02-09 13:08:23,910 - INFO - Downloading 3751 runs for Crohn's Disease...
+2026-02-09 13:08:54,473 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:54,473 - WARNING - Failed to download species for Crohn's Disease
+2026-02-09 13:08:54,974 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:08:55,478 - INFO - Stats for Ulcerative Colitis: 2010 runs, 1054 species, 589 genera
+2026-02-09 13:08:56,055 - INFO - Downloading 2010 runs for Ulcerative Colitis...
+2026-02-09 13:09:14,047 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:14,048 - WARNING - Failed to download species for Ulcerative Colitis
+2026-02-09 13:09:15,047 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:15,339 - INFO - Stats for Type 2 Diabetes: 1257 runs, 568 species, 465 genera
+2026-02-09 13:09:15,905 - INFO - Downloading 1257 runs for Type 2 Diabetes...
+2026-02-09 13:09:28,615 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:28,616 - WARNING - Failed to download species for Type 2 Diabetes
+2026-02-09 13:09:29,108 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:29,618 - INFO - Stats for Obesity: 629 runs, 740 species, 329 genera
+2026-02-09 13:09:30,199 - INFO - Downloading 629 runs for Obesity...
+2026-02-09 13:09:35,822 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:35,823 - WARNING - Failed to download species for Obesity
+2026-02-09 13:09:36,331 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:09:36,821 - INFO - Stats for Colorectal Cancer: 5542 runs, 1376 species, 1077 genera
+2026-02-09 13:09:37,407 - INFO - Downloading 5542 runs for Colorectal Cancer...
+2026-02-09 13:11:11,270 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:11:11,270 - WARNING - Failed to download species for Colorectal Cancer
+2026-02-09 13:11:11,757 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:11:13,890 - INFO - Stats for Liver Cirrhosis: 837 runs, 0 species, 216 genera
+2026-02-09 13:11:13,891 - INFO - Skipping Liver Cirrhosis - already completed
+2026-02-09 13:11:14,042 - INFO - Summary report saved to /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases/summary/download_summary.json
+2026-02-09 13:11:14,560 - INFO - Reports generated successfully
+2026-02-09 13:11:14,593 - INFO - Download completed successfully!
+2026-02-09 13:26:34,811 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 13:26:34,811 - INFO - Starting download for 24 phenotypes...
+2026-02-09 13:26:34,811 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 13:26:36,483 - INFO - Stats for Health: 49587 runs, 2178 species, 1774 genera
+2026-02-09 13:26:36,483 - INFO - Metadata exists for Health, fetching missing species data...
+2026-02-09 13:26:38,015 - INFO - Downloading 49587 runs for Health...
+2026-02-09 13:27:18,277 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 13:27:18,277 - INFO - Fetching all available phenotypes from API for bulk download...
+2026-02-09 13:27:18,277 - INFO - Fetching all phenotypes...
+2026-02-09 13:27:20,707 - INFO - Found 303 phenotypes
+2026-02-09 13:27:20,720 - INFO - Found 301 phenotypes to download.
+2026-02-09 13:27:20,720 - INFO - Starting execution for 301 phenotypes...
+2026-02-09 13:27:20,720 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 13:27:21,011 - INFO - Stats for Health: 49587 runs, 2178 species, 1774 genera
+2026-02-09 13:27:21,011 - INFO - Metadata exists for Health, fetching missing species data...
+2026-02-09 13:27:21,708 - INFO - Downloading 49587 runs for Health...
+2026-02-09 13:40:37,328 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:40:37,329 - WARNING - Failed to download species for Health
+2026-02-09 13:40:37,829 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:40:38,329 - INFO - Stats for Colorectal Neoplasms: 5542 runs, 1376 species, 1077 genera
+2026-02-09 13:40:38,329 - INFO - Metadata exists for Colorectal Neoplasms, fetching missing species data...
+2026-02-09 13:40:40,595 - INFO - Downloading 5542 runs for Colorectal Neoplasms...
+2026-02-09 13:41:27,908 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:27,908 - WARNING - Failed to download species for Colorectal Neoplasms
+2026-02-09 13:41:28,410 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:29,274 - INFO - Stats for Autism Spectrum Disorder: 424 runs, 726 species, 649 genera
+2026-02-09 13:41:29,650 - INFO - Downloading 424 runs for Autism Spectrum Disorder...
+2026-02-09 13:41:35,593 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:35,593 - WARNING - Failed to download species for Autism Spectrum Disorder
+2026-02-09 13:41:36,096 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:36,598 - INFO - Stats for Parkinson Disease: 2169 runs, 1052 species, 605 genera
+2026-02-09 13:41:37,183 - INFO - Downloading 2169 runs for Parkinson Disease...
+2026-02-09 13:41:55,155 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:55,156 - WARNING - Failed to download species for Parkinson Disease
+2026-02-09 13:41:55,652 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:41:56,158 - INFO - Stats for Crohn Disease: 3751 runs, 1183 species, 595 genera
+2026-02-09 13:41:56,158 - INFO - Metadata exists for Crohn Disease, fetching missing species data...
+2026-02-09 13:41:56,736 - INFO - Downloading 3751 runs for Crohn Disease...
+2026-02-09 13:42:28,014 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:42:28,014 - WARNING - Failed to download species for Crohn Disease
+2026-02-09 13:42:28,512 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:42:29,013 - INFO - Stats for Colitis, Ulcerative: 2010 runs, 1054 species, 589 genera
+2026-02-09 13:42:29,014 - INFO - Metadata exists for Colitis, Ulcerative, fetching missing species data...
+2026-02-09 13:42:29,600 - INFO - Downloading 2010 runs for Colitis, Ulcerative...
+2026-02-09 13:42:44,939 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:42:44,940 - WARNING - Failed to download species for Colitis, Ulcerative
+2026-02-09 13:42:45,442 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:42:45,944 - INFO - Stats for Diarrhea: 1578 runs, 457 species, 570 genera
+2026-02-09 13:42:46,525 - INFO - Downloading 1578 runs for Diarrhea...
+2026-02-09 13:43:01,124 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:01,164 - WARNING - Failed to download species for Diarrhea
+2026-02-09 13:43:01,628 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:02,130 - INFO - Stats for Carcinoma, Renal Cell: 51 runs, 0 species, 540 genera
+2026-02-09 13:43:02,627 - INFO - Downloading 51 runs for Carcinoma, Renal Cell...
+2026-02-09 13:43:03,413 - INFO - No species data available for Carcinoma, Renal Cell
+2026-02-09 13:43:03,691 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:04,193 - INFO - Stats for HIV Infections: 1000 runs, 529 species, 539 genera
+2026-02-09 13:43:04,771 - INFO - Downloading 1000 runs for HIV Infections...
+2026-02-09 13:43:13,668 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:13,668 - WARNING - Failed to download species for HIV Infections
+2026-02-09 13:43:14,169 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:15,014 - INFO - Stats for Prostatic Neoplasms: 499 runs, 888 species, 506 genera
+2026-02-09 13:43:15,368 - INFO - Downloading 499 runs for Prostatic Neoplasms...
+2026-02-09 13:43:20,191 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:20,192 - WARNING - Failed to download species for Prostatic Neoplasms
+2026-02-09 13:43:20,690 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:21,192 - INFO - Stats for COVID-19: 2911 runs, 1272 species, 488 genera
+2026-02-09 13:43:21,775 - INFO - Downloading 2911 runs for COVID-19...
+2026-02-09 13:43:48,217 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:48,218 - WARNING - Failed to download species for COVID-19
+2026-02-09 13:43:48,717 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:49,219 - INFO - Stats for Diabetes Mellitus, Type 2: 1257 runs, 568 species, 465 genera
+2026-02-09 13:43:49,220 - INFO - Metadata exists for Diabetes Mellitus, Type 2, fetching missing species data...
+2026-02-09 13:43:49,793 - INFO - Downloading 1257 runs for Diabetes Mellitus, Type 2...
+2026-02-09 13:43:59,976 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:43:59,976 - WARNING - Failed to download species for Diabetes Mellitus, Type 2
+2026-02-09 13:44:00,476 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:00,981 - INFO - Stats for Peptic Ulcer: 64 runs, 0 species, 459 genera
+2026-02-09 13:44:01,478 - INFO - Downloading 64 runs for Peptic Ulcer...
+2026-02-09 13:44:02,313 - INFO - No species data available for Peptic Ulcer
+2026-02-09 13:44:02,604 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:03,107 - INFO - Stats for Non-alcoholic Fatty Liver Disease: 962 runs, 943 species, 430 genera
+2026-02-09 13:44:03,680 - INFO - Downloading 962 runs for Non-alcoholic Fatty Liver Disease...
+2026-02-09 13:44:11,491 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:11,491 - WARNING - Failed to download species for Non-alcoholic Fatty Liver Disease
+2026-02-09 13:44:12,501 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:12,796 - INFO - Stats for Renal Insufficiency, Chronic: 867 runs, 625 species, 416 genera
+2026-02-09 13:44:13,372 - INFO - Downloading 867 runs for Renal Insufficiency, Chronic...
+2026-02-09 13:44:22,616 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:22,616 - WARNING - Failed to download species for Renal Insufficiency, Chronic
+2026-02-09 13:44:23,116 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:23,619 - INFO - Stats for Leukemia, Myeloid, Acute: 106 runs, 643 species, 411 genera
+2026-02-09 13:44:24,119 - INFO - Downloading 106 runs for Leukemia, Myeloid, Acute...
+2026-02-09 13:44:26,522 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:26,523 - WARNING - Failed to download species for Leukemia, Myeloid, Acute
+2026-02-09 13:44:27,022 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:27,524 - INFO - Stats for Diabetes Mellitus, Type 1: 990 runs, 1052 species, 397 genera
+2026-02-09 13:44:28,102 - INFO - Downloading 990 runs for Diabetes Mellitus, Type 1...
+2026-02-09 13:44:38,568 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:38,568 - WARNING - Failed to download species for Diabetes Mellitus, Type 1
+2026-02-09 13:44:39,064 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:39,570 - INFO - Stats for Arthritis, Rheumatoid: 544 runs, 743 species, 385 genera
+2026-02-09 13:44:40,146 - INFO - Downloading 544 runs for Arthritis, Rheumatoid...
+2026-02-09 13:44:44,575 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:44,575 - WARNING - Failed to download species for Arthritis, Rheumatoid
+2026-02-09 13:44:45,075 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:46,485 - INFO - Stats for IgA Deficiency: 207 runs, 616 species, 380 genera
+2026-02-09 13:44:46,789 - INFO - Downloading 207 runs for IgA Deficiency...
+2026-02-09 13:44:49,769 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:49,770 - WARNING - Failed to download species for IgA Deficiency
+2026-02-09 13:44:50,272 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:50,775 - INFO - Stats for Hand, Foot and Mouth Disease: 44 runs, 0 species, 378 genera
+2026-02-09 13:44:51,270 - INFO - Downloading 44 runs for Hand, Foot and Mouth Disease...
+2026-02-09 13:44:52,332 - INFO - No species data available for Hand, Foot and Mouth Disease
+2026-02-09 13:44:52,626 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:44:53,132 - INFO - Stats for Irritable Bowel Syndrome: 913 runs, 499 species, 370 genera
+2026-02-09 13:44:53,711 - INFO - Downloading 913 runs for Irritable Bowel Syndrome...
+2026-02-09 13:45:02,224 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:02,224 - WARNING - Failed to download species for Irritable Bowel Syndrome
+2026-02-09 13:45:02,726 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:03,230 - INFO - Stats for Inflammatory Bowel Diseases: 1300 runs, 606 species, 361 genera
+2026-02-09 13:45:03,230 - INFO - Metadata exists for Inflammatory Bowel Diseases, fetching missing species data...
+2026-02-09 13:45:03,806 - INFO - Downloading 1300 runs for Inflammatory Bowel Diseases...
+2026-02-09 13:45:13,852 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:13,852 - WARNING - Failed to download species for Inflammatory Bowel Diseases
+2026-02-09 13:45:14,352 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:14,851 - INFO - Stats for Respiratory Insufficiency: 171 runs, 0 species, 360 genera
+2026-02-09 13:45:15,352 - INFO - Downloading 171 runs for Respiratory Insufficiency...
+2026-02-09 13:45:18,054 - INFO - No species data available for Respiratory Insufficiency
+2026-02-09 13:45:18,352 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:18,851 - INFO - Stats for Kidney Failure, Chronic: 487 runs, 895 species, 345 genera
+2026-02-09 13:45:19,435 - INFO - Downloading 487 runs for Kidney Failure, Chronic...
+2026-02-09 13:45:23,156 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:23,156 - WARNING - Failed to download species for Kidney Failure, Chronic
+2026-02-09 13:45:23,672 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:24,154 - INFO - Stats for Cystic Fibrosis: 849 runs, 952 species, 344 genera
+2026-02-09 13:45:24,735 - INFO - Downloading 849 runs for Cystic Fibrosis...
+2026-02-09 13:45:31,235 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:31,235 - WARNING - Failed to download species for Cystic Fibrosis
+2026-02-09 13:45:32,581 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:32,882 - INFO - Stats for Schizophrenia: 420 runs, 799 species, 339 genera
+2026-02-09 13:45:33,487 - INFO - Downloading 420 runs for Schizophrenia...
+2026-02-09 13:45:37,756 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:37,756 - WARNING - Failed to download species for Schizophrenia
+2026-02-09 13:45:38,054 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:38,560 - INFO - Stats for Enterocolitis, Necrotizing: 136 runs, 0 species, 339 genera
+2026-02-09 13:45:39,061 - INFO - Downloading 136 runs for Enterocolitis, Necrotizing...
+2026-02-09 13:45:41,156 - INFO - No species data available for Enterocolitis, Necrotizing
+2026-02-09 13:45:41,454 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:41,962 - INFO - Stats for Obesity: 629 runs, 740 species, 329 genera
+2026-02-09 13:45:41,962 - INFO - Metadata exists for Obesity, fetching missing species data...
+2026-02-09 13:45:44,180 - INFO - Downloading 629 runs for Obesity...
+2026-02-09 13:45:49,465 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:49,465 - WARNING - Failed to download species for Obesity
+2026-02-09 13:45:49,969 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:50,471 - INFO - Stats for Gastroenteritis: 498 runs, 0 species, 327 genera
+2026-02-09 13:45:51,047 - INFO - Downloading 498 runs for Gastroenteritis...
+2026-02-09 13:45:55,633 - INFO - No species data available for Gastroenteritis
+2026-02-09 13:45:55,938 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:45:56,442 - INFO - Stats for Diabetes, Gestational: 1123 runs, 713 species, 318 genera
+2026-02-09 13:45:57,021 - INFO - Downloading 1123 runs for Diabetes, Gestational...
+2026-02-09 13:46:07,403 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:07,403 - WARNING - Failed to download species for Diabetes, Gestational
+2026-02-09 13:46:07,691 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:08,193 - INFO - Stats for Multiple Sclerosis: 1415 runs, 442 species, 317 genera
+2026-02-09 13:46:08,771 - INFO - Downloading 1415 runs for Multiple Sclerosis...
+2026-02-09 13:46:19,652 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:19,652 - WARNING - Failed to download species for Multiple Sclerosis
+2026-02-09 13:46:20,155 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:20,657 - INFO - Stats for Psoriasis: 187 runs, 798 species, 314 genera
+2026-02-09 13:46:21,154 - INFO - Downloading 187 runs for Psoriasis...
+2026-02-09 13:46:24,916 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:24,916 - WARNING - Failed to download species for Psoriasis
+2026-02-09 13:46:25,419 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:26,278 - INFO - Stats for Breast Neoplasms: 888 runs, 0 species, 311 genera
+2026-02-09 13:46:26,646 - INFO - Downloading 888 runs for Breast Neoplasms...
+2026-02-09 13:46:33,350 - INFO - No species data available for Breast Neoplasms
+2026-02-09 13:46:33,634 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:34,140 - INFO - Stats for Carcinoma, Hepatocellular: 174 runs, 765 species, 310 genera
+2026-02-09 13:46:34,641 - INFO - Downloading 174 runs for Carcinoma, Hepatocellular...
+2026-02-09 13:46:37,401 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:37,401 - WARNING - Failed to download species for Carcinoma, Hepatocellular
+2026-02-09 13:46:37,687 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:38,188 - INFO - Stats for Peutz-Jeghers Syndrome: 331 runs, 678 species, 302 genera
+2026-02-09 13:46:38,763 - INFO - Downloading 331 runs for Peutz-Jeghers Syndrome...
+2026-02-09 13:46:42,674 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:42,674 - WARNING - Failed to download species for Peutz-Jeghers Syndrome
+2026-02-09 13:46:43,174 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:43,675 - INFO - Stats for Celiac Disease: 107 runs, 449 species, 297 genera
+2026-02-09 13:46:44,173 - INFO - Downloading 107 runs for Celiac Disease...
+2026-02-09 13:46:46,527 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:46,527 - WARNING - Failed to download species for Celiac Disease
+2026-02-09 13:46:47,024 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:47,527 - INFO - Stats for Dermatitis, Atopic: 609 runs, 540 species, 296 genera
+2026-02-09 13:46:48,118 - INFO - Downloading 609 runs for Dermatitis, Atopic...
+2026-02-09 13:46:54,032 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:54,033 - WARNING - Failed to download species for Dermatitis, Atopic
+2026-02-09 13:46:55,777 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:46:56,064 - INFO - Stats for Clostridium Infections: 336 runs, 807 species, 294 genera
+2026-02-09 13:46:56,633 - INFO - Downloading 336 runs for Clostridium Infections...
+2026-02-09 13:47:00,869 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:00,870 - WARNING - Failed to download species for Clostridium Infections
+2026-02-09 13:47:01,368 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:01,869 - INFO - Stats for Spondylitis, Ankylosing: 138 runs, 656 species, 294 genera
+2026-02-09 13:47:02,374 - INFO - Downloading 138 runs for Spondylitis, Ankylosing...
+2026-02-09 13:47:05,306 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:05,306 - WARNING - Failed to download species for Spondylitis, Ankylosing
+2026-02-09 13:47:05,809 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:06,311 - INFO - Stats for Hypertension: 110 runs, 797 species, 293 genera
+2026-02-09 13:47:06,808 - INFO - Downloading 110 runs for Hypertension...
+2026-02-09 13:47:08,886 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:08,886 - WARNING - Failed to download species for Hypertension
+2026-02-09 13:47:09,386 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:09,890 - INFO - Stats for Amyotrophic Lateral Sclerosis: 50 runs, 637 species, 293 genera
+2026-02-09 13:47:10,886 - INFO - Downloading 50 runs for Amyotrophic Lateral Sclerosis...
+2026-02-09 13:47:12,103 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:12,104 - WARNING - Failed to download species for Amyotrophic Lateral Sclerosis
+2026-02-09 13:47:12,386 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:12,885 - INFO - Stats for Glomerulonephritis, IGA: 216 runs, 0 species, 290 genera
+2026-02-09 13:47:13,460 - INFO - Downloading 216 runs for Glomerulonephritis, IGA...
+2026-02-09 13:47:15,255 - INFO - No species data available for Glomerulonephritis, IGA
+2026-02-09 13:47:17,569 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:17,851 - INFO - Stats for Depressive Disorder, Major: 234 runs, 723 species, 289 genera
+2026-02-09 13:47:18,431 - INFO - Downloading 234 runs for Depressive Disorder, Major...
+2026-02-09 13:47:21,136 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:21,136 - WARNING - Failed to download species for Depressive Disorder, Major
+2026-02-09 13:47:21,639 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:22,960 - INFO - Stats for Asthma: 314 runs, 472 species, 289 genera
+2026-02-09 13:47:23,322 - INFO - Downloading 314 runs for Asthma...
+2026-02-09 13:47:26,201 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:26,201 - WARNING - Failed to download species for Asthma
+2026-02-09 13:47:26,697 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:27,200 - INFO - Stats for Malaria: 117 runs, 548 species, 288 genera
+2026-02-09 13:47:28,510 - INFO - Downloading 117 runs for Malaria...
+2026-02-09 13:47:30,403 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:30,403 - WARNING - Failed to download species for Malaria
+2026-02-09 13:47:30,903 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:31,758 - INFO - Stats for Alzheimer Disease: 583 runs, 0 species, 280 genera
+2026-02-09 13:47:32,118 - INFO - Downloading 583 runs for Alzheimer Disease...
+2026-02-09 13:47:37,027 - INFO - No species data available for Alzheimer Disease
+2026-02-09 13:47:37,312 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:37,812 - INFO - Stats for Metabolic Syndrome: 277 runs, 0 species, 279 genera
+2026-02-09 13:47:38,388 - INFO - Downloading 277 runs for Metabolic Syndrome...
+2026-02-09 13:47:40,685 - INFO - No species data available for Metabolic Syndrome
+2026-02-09 13:47:40,971 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:41,472 - INFO - Stats for Lupus Erythematosus, Systemic: 297 runs, 179 species, 275 genera
+2026-02-09 13:47:42,044 - INFO - Downloading 297 runs for Lupus Erythematosus, Systemic...
+2026-02-09 13:47:44,639 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:44,639 - WARNING - Failed to download species for Lupus Erythematosus, Systemic
+2026-02-09 13:47:45,138 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:45,642 - INFO - Stats for Fatigue Syndrome, Chronic: 302 runs, 754 species, 274 genera
+2026-02-09 13:47:46,216 - INFO - Downloading 302 runs for Fatigue Syndrome, Chronic...
+2026-02-09 13:47:50,211 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:50,211 - WARNING - Failed to download species for Fatigue Syndrome, Chronic
+2026-02-09 13:47:50,497 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:50,997 - INFO - Stats for Osteoporosis: 144 runs, 552 species, 274 genera
+2026-02-09 13:47:51,498 - INFO - Downloading 144 runs for Osteoporosis...
+2026-02-09 13:47:54,756 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:54,756 - WARNING - Failed to download species for Osteoporosis
+2026-02-09 13:47:55,257 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:55,756 - INFO - Stats for Hepatolenticular Degeneration: 92 runs, 0 species, 272 genera
+2026-02-09 13:47:56,256 - INFO - Downloading 92 runs for Hepatolenticular Degeneration...
+2026-02-09 13:47:57,894 - INFO - No species data available for Hepatolenticular Degeneration
+2026-02-09 13:47:58,179 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:47:58,682 - INFO - Stats for Hypertension, Pregnancy-Induced: 129 runs, 0 species, 268 genera
+2026-02-09 13:47:59,182 - INFO - Downloading 129 runs for Hypertension, Pregnancy-Induced...
+2026-02-09 13:48:02,055 - INFO - No species data available for Hypertension, Pregnancy-Induced
+2026-02-09 13:48:02,338 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:02,842 - INFO - Stats for Influenza, Human: 59 runs, 0 species, 264 genera
+2026-02-09 13:48:03,694 - INFO - Downloading 59 runs for Influenza, Human...
+2026-02-09 13:48:04,656 - INFO - No species data available for Influenza, Human
+2026-02-09 13:48:05,818 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:06,103 - INFO - Stats for Lymphoma, Large B-Cell, Diffuse: 168 runs, 606 species, 263 genera
+2026-02-09 13:48:06,955 - INFO - Downloading 168 runs for Lymphoma, Large B-Cell, Diffuse...
+2026-02-09 13:48:09,916 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:09,917 - WARNING - Failed to download species for Lymphoma, Large B-Cell, Diffuse
+2026-02-09 13:48:10,416 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:10,917 - INFO - Stats for Multiple System Atrophy: 32 runs, 503 species, 263 genera
+2026-02-09 13:48:11,416 - INFO - Downloading 32 runs for Multiple System Atrophy...
+2026-02-09 13:48:12,423 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:12,424 - WARNING - Failed to download species for Multiple System Atrophy
+2026-02-09 13:48:12,922 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:13,422 - INFO - Stats for Cholelithiasis: 42 runs, 667 species, 259 genera
+2026-02-09 13:48:13,923 - INFO - Downloading 42 runs for Cholelithiasis...
+2026-02-09 13:48:14,960 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:14,961 - WARNING - Failed to download species for Cholelithiasis
+2026-02-09 13:48:15,462 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:16,315 - INFO - Stats for Moyamoya Disease: 60 runs, 0 species, 259 genera
+2026-02-09 13:48:16,599 - INFO - Downloading 60 runs for Moyamoya Disease...
+2026-02-09 13:48:17,699 - INFO - No species data available for Moyamoya Disease
+2026-02-09 13:48:17,982 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:18,484 - INFO - Stats for Myasthenia Gravis: 157 runs, 572 species, 256 genera
+2026-02-09 13:48:18,983 - INFO - Downloading 157 runs for Myasthenia Gravis...
+2026-02-09 13:48:21,701 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:21,702 - WARNING - Failed to download species for Myasthenia Gravis
+2026-02-09 13:48:22,201 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:22,701 - INFO - Stats for Coronary Disease: 48 runs, 476 species, 255 genera
+2026-02-09 13:48:23,201 - INFO - Downloading 48 runs for Coronary Disease...
+2026-02-09 13:48:24,625 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:24,625 - WARNING - Failed to download species for Coronary Disease
+2026-02-09 13:48:25,128 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:25,629 - INFO - Stats for Polycystic Ovary Syndrome: 474 runs, 522 species, 254 genera
+2026-02-09 13:48:26,207 - INFO - Downloading 474 runs for Polycystic Ovary Syndrome...
+2026-02-09 13:48:30,472 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:30,473 - WARNING - Failed to download species for Polycystic Ovary Syndrome
+2026-02-09 13:48:30,753 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:31,256 - INFO - Stats for Lung Neoplasms: 168 runs, 0 species, 251 genera
+2026-02-09 13:48:31,759 - INFO - Downloading 168 runs for Lung Neoplasms...
+2026-02-09 13:48:34,544 - INFO - No species data available for Lung Neoplasms
+2026-02-09 13:48:34,826 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:35,326 - INFO - Stats for Spondylarthritis: 56 runs, 0 species, 250 genera
+2026-02-09 13:48:35,826 - INFO - Downloading 56 runs for Spondylarthritis...
+2026-02-09 13:48:36,652 - INFO - No species data available for Spondylarthritis
+2026-02-09 13:48:37,417 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:37,701 - INFO - Stats for Alcoholism: 309 runs, 578 species, 248 genera
+2026-02-09 13:48:38,277 - INFO - Downloading 309 runs for Alcoholism...
+2026-02-09 13:48:41,108 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:41,109 - WARNING - Failed to download species for Alcoholism
+2026-02-09 13:48:41,609 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:42,114 - INFO - Stats for Malnutrition: 1828 runs, 0 species, 248 genera
+2026-02-09 13:48:42,691 - INFO - Downloading 1828 runs for Malnutrition...
+2026-02-09 13:48:56,596 - INFO - No species data available for Malnutrition
+2026-02-09 13:48:56,877 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:48:57,379 - INFO - Stats for Diabetic Retinopathy: 188 runs, 0 species, 248 genera
+2026-02-09 13:48:57,882 - INFO - Downloading 188 runs for Diabetic Retinopathy...
+2026-02-09 13:48:59,577 - INFO - No species data available for Diabetic Retinopathy
+2026-02-09 13:48:59,857 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:00,359 - INFO - Stats for Neuroblastoma: 95 runs, 647 species, 247 genera
+2026-02-09 13:49:00,859 - INFO - Downloading 95 runs for Neuroblastoma...
+2026-02-09 13:49:02,172 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:02,172 - WARNING - Failed to download species for Neuroblastoma
+2026-02-09 13:49:02,675 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:03,174 - INFO - Stats for Sepsis: 392 runs, 0 species, 246 genera
+2026-02-09 13:49:03,747 - INFO - Downloading 392 runs for Sepsis...
+2026-02-09 13:49:06,562 - INFO - No species data available for Sepsis
+2026-02-09 13:49:06,843 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:07,346 - INFO - Stats for Cerebral Infarction: 110 runs, 0 species, 246 genera
+2026-02-09 13:49:08,360 - INFO - Downloading 110 runs for Cerebral Infarction...
+2026-02-09 13:49:17,444 - INFO - No species data available for Cerebral Infarction
+2026-02-09 13:49:17,719 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:18,224 - INFO - Stats for Osteoporosis, Postmenopausal: 423 runs, 625 species, 244 genera
+2026-02-09 13:49:19,703 - INFO - Downloading 423 runs for Osteoporosis, Postmenopausal...
+2026-02-09 13:49:29,514 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:29,515 - WARNING - Failed to download species for Osteoporosis, Postmenopausal
+2026-02-09 13:49:30,011 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:30,517 - INFO - Stats for Purpura, Thrombocytopenic, Idiopathic: 74 runs, 430 species, 244 genera
+2026-02-09 13:49:31,016 - INFO - Downloading 74 runs for Purpura, Thrombocytopenic, Idiopathic...
+2026-02-09 13:49:33,539 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:33,539 - WARNING - Failed to download species for Purpura, Thrombocytopenic, Idiopathic
+2026-02-09 13:49:34,040 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:34,545 - INFO - Stats for Macular Degeneration: 59 runs, 384 species, 244 genera
+2026-02-09 13:49:35,044 - INFO - Downloading 59 runs for Macular Degeneration...
+2026-02-09 13:49:36,899 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:36,899 - WARNING - Failed to download species for Macular Degeneration
+2026-02-09 13:49:37,178 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:37,679 - INFO - Stats for Fibromyalgia: 94 runs, 693 species, 239 genera
+2026-02-09 13:49:38,176 - INFO - Downloading 94 runs for Fibromyalgia...
+2026-02-09 13:49:40,742 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:40,743 - WARNING - Failed to download species for Fibromyalgia
+2026-02-09 13:49:41,019 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:41,521 - INFO - Stats for Dwarfism: 76 runs, 495 species, 237 genera
+2026-02-09 13:49:42,025 - INFO - Downloading 76 runs for Dwarfism...
+2026-02-09 13:49:43,481 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:43,482 - WARNING - Failed to download species for Dwarfism
+2026-02-09 13:49:44,762 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:45,892 - INFO - Stats for Uterine Cervical Neoplasms: 41 runs, 609 species, 236 genera
+2026-02-09 13:49:47,058 - INFO - Downloading 41 runs for Uterine Cervical Neoplasms...
+2026-02-09 13:49:49,637 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:49,638 - WARNING - Failed to download species for Uterine Cervical Neoplasms
+2026-02-09 13:49:50,773 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:51,074 - INFO - Stats for Colorectal Neoplasms, Hereditary Nonpolyposis: 18 runs, 590 species, 234 genera
+2026-02-09 13:49:53,877 - INFO - Downloading 18 runs for Colorectal Neoplasms, Hereditary Nonpolyposis...
+2026-02-09 13:49:56,500 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:56,500 - WARNING - Failed to download species for Colorectal Neoplasms, Hereditary Nonpolyposis
+2026-02-09 13:49:56,801 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:49:57,303 - INFO - Stats for Intestinal Polyps: 102 runs, 597 species, 232 genera
+2026-02-09 13:49:59,830 - INFO - Downloading 102 runs for Intestinal Polyps...
+2026-02-09 13:50:06,963 - WARNING - Request failed (attempt 1): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 0.5s...
+2026-02-09 13:50:14,373 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:14,373 - WARNING - Failed to download species for Intestinal Polyps
+2026-02-09 13:50:16,037 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:18,790 - INFO - Stats for Hepatitis C: 104 runs, 0 species, 232 genera
+2026-02-09 13:50:20,069 - INFO - Downloading 104 runs for Hepatitis C...
+2026-02-09 13:50:25,088 - INFO - No species data available for Hepatitis C
+2026-02-09 13:50:26,853 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:27,174 - INFO - Stats for Spinal Cord Injuries: 86 runs, 0 species, 230 genera
+2026-02-09 13:50:27,672 - INFO - Downloading 86 runs for Spinal Cord Injuries...
+2026-02-09 13:50:29,845 - INFO - No species data available for Spinal Cord Injuries
+2026-02-09 13:50:30,161 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:32,872 - INFO - Stats for Healthy Aging: 231 runs, 0 species, 230 genera
+2026-02-09 13:50:33,263 - INFO - Downloading 231 runs for Healthy Aging...
+2026-02-09 13:50:36,979 - INFO - No species data available for Healthy Aging
+2026-02-09 13:50:38,436 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:40,229 - INFO - Stats for Axial Spondyloarthritis: 48 runs, 0 species, 228 genera
+2026-02-09 13:50:44,878 - INFO - Downloading 48 runs for Axial Spondyloarthritis...
+2026-02-09 13:50:45,455 - INFO - No species data available for Axial Spondyloarthritis
+2026-02-09 13:50:45,750 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:46,252 - INFO - Stats for Pituitary Neoplasms: 54 runs, 566 species, 225 genera
+2026-02-09 13:50:46,751 - INFO - Downloading 54 runs for Pituitary Neoplasms...
+2026-02-09 13:50:47,843 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:47,843 - WARNING - Failed to download species for Pituitary Neoplasms
+2026-02-09 13:50:48,344 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:48,847 - INFO - Stats for Psychotic Disorders: 35 runs, 430 species, 225 genera
+2026-02-09 13:50:49,344 - INFO - Downloading 35 runs for Psychotic Disorders...
+2026-02-09 13:50:50,368 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:50,369 - WARNING - Failed to download species for Psychotic Disorders
+2026-02-09 13:50:50,867 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:51,369 - INFO - Stats for Depression: 133 runs, 0 species, 223 genera
+2026-02-09 13:50:51,871 - INFO - Downloading 133 runs for Depression...
+2026-02-09 13:50:53,876 - INFO - No species data available for Depression
+2026-02-09 13:50:54,170 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:54,671 - INFO - Stats for Growth Disorders: 215 runs, 0 species, 220 genera
+2026-02-09 13:50:55,246 - INFO - Downloading 215 runs for Growth Disorders...
+2026-02-09 13:50:58,402 - INFO - No species data available for Growth Disorders
+2026-02-09 13:50:58,735 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:50:59,239 - INFO - Stats for Strongyloides stercoralis: 56 runs, 0 species, 217 genera
+2026-02-09 13:50:59,738 - INFO - Downloading 56 runs for Strongyloides stercoralis...
+2026-02-09 13:51:01,435 - INFO - No species data available for Strongyloides stercoralis
+2026-02-09 13:51:01,728 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:02,231 - INFO - Stats for Gastrointestinal Diseases: 174 runs, 0 species, 217 genera
+2026-02-09 13:51:02,730 - INFO - Downloading 174 runs for Gastrointestinal Diseases...
+2026-02-09 13:51:04,185 - INFO - No species data available for Gastrointestinal Diseases
+2026-02-09 13:51:04,480 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:04,980 - INFO - Stats for Craniopharyngioma: 113 runs, 570 species, 216 genera
+2026-02-09 13:51:05,481 - INFO - Downloading 113 runs for Craniopharyngioma...
+2026-02-09 13:51:08,208 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:08,208 - WARNING - Failed to download species for Craniopharyngioma
+2026-02-09 13:51:08,708 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:09,212 - INFO - Stats for Liver Cirrhosis: 837 runs, 0 species, 216 genera
+2026-02-09 13:51:09,213 - INFO - Skipping Liver Cirrhosis - already completed
+2026-02-09 13:51:09,710 - INFO - Stats for Ischemic Stroke: 288 runs, 0 species, 210 genera
+2026-02-09 13:51:10,292 - INFO - Downloading 288 runs for Ischemic Stroke...
+2026-02-09 13:51:12,399 - INFO - No species data available for Ischemic Stroke
+2026-02-09 13:51:12,694 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:13,195 - INFO - Stats for Fatty Liver, Alcoholic: 21 runs, 0 species, 209 genera
+2026-02-09 13:51:13,693 - INFO - Downloading 21 runs for Fatty Liver, Alcoholic...
+2026-02-09 13:51:14,369 - INFO - No species data available for Fatty Liver, Alcoholic
+2026-02-09 13:51:14,696 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:15,196 - INFO - Stats for Constipation: 221 runs, 378 species, 204 genera
+2026-02-09 13:51:15,766 - INFO - Downloading 221 runs for Constipation...
+2026-02-09 13:51:18,162 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:18,163 - WARNING - Failed to download species for Constipation
+2026-02-09 13:51:18,662 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:19,163 - INFO - Stats for Hemangioma, Cavernous: 296 runs, 543 species, 203 genera
+2026-02-09 13:51:19,737 - INFO - Downloading 296 runs for Hemangioma, Cavernous...
+2026-02-09 13:51:22,154 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:22,154 - WARNING - Failed to download species for Hemangioma, Cavernous
+2026-02-09 13:51:22,654 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:23,157 - INFO - Stats for Prader-Willi Syndrome: 122 runs, 0 species, 203 genera
+2026-02-09 13:51:23,658 - INFO - Downloading 122 runs for Prader-Willi Syndrome...
+2026-02-09 13:51:25,892 - INFO - No species data available for Prader-Willi Syndrome
+2026-02-09 13:51:26,187 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:26,687 - INFO - Stats for Hematologic Neoplasms: 29 runs, 0 species, 202 genera
+2026-02-09 13:51:27,189 - INFO - Downloading 29 runs for Hematologic Neoplasms...
+2026-02-09 13:51:27,891 - INFO - No species data available for Hematologic Neoplasms
+2026-02-09 13:51:28,185 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:28,687 - INFO - Stats for Caliciviridae Infections: 75 runs, 376 species, 201 genera
+2026-02-09 13:51:29,189 - INFO - Downloading 75 runs for Caliciviridae Infections...
+2026-02-09 13:51:30,745 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:30,746 - WARNING - Failed to download species for Caliciviridae Infections
+2026-02-09 13:51:31,246 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:31,750 - INFO - Stats for Anti-N-Methyl-D-Aspartate Receptor Encephalitis: 58 runs, 0 species, 201 genera
+2026-02-09 13:51:32,249 - INFO - Downloading 58 runs for Anti-N-Methyl-D-Aspartate Receptor Encephalitis...
+2026-02-09 13:51:33,388 - INFO - No species data available for Anti-N-Methyl-D-Aspartate Receptor Encephalitis
+2026-02-09 13:51:33,684 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:35,444 - INFO - Stats for Helminthiasis: 68 runs, 0 species, 201 genera
+2026-02-09 13:51:35,721 - INFO - Downloading 68 runs for Helminthiasis...
+2026-02-09 13:51:36,857 - INFO - No species data available for Helminthiasis
+2026-02-09 13:51:37,142 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:37,646 - INFO - Stats for Cholangiocarcinoma: 41 runs, 535 species, 198 genera
+2026-02-09 13:51:38,141 - INFO - Downloading 41 runs for Cholangiocarcinoma...
+2026-02-09 13:51:39,183 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:39,184 - WARNING - Failed to download species for Cholangiocarcinoma
+2026-02-09 13:51:39,694 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:40,184 - INFO - Stats for Escherichia coli Infections: 48 runs, 506 species, 197 genera
+2026-02-09 13:51:40,682 - INFO - Downloading 48 runs for Escherichia coli Infections...
+2026-02-09 13:51:41,772 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:41,772 - WARNING - Failed to download species for Escherichia coli Infections
+2026-02-09 13:51:42,262 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:42,768 - INFO - Stats for Tuberculosis: 223 runs, 0 species, 197 genera
+2026-02-09 13:51:43,343 - INFO - Downloading 223 runs for Tuberculosis...
+2026-02-09 13:51:45,134 - INFO - No species data available for Tuberculosis
+2026-02-09 13:51:45,471 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:45,962 - INFO - Stats for Liver Diseases: 256 runs, 0 species, 196 genera
+2026-02-09 13:51:46,531 - INFO - Downloading 256 runs for Liver Diseases...
+2026-02-09 13:51:48,620 - INFO - No species data available for Liver Diseases
+2026-02-09 13:51:48,907 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:49,406 - INFO - Stats for Pneumonia, Mycoplasma: 81 runs, 0 species, 196 genera
+2026-02-09 13:51:49,896 - INFO - Downloading 81 runs for Pneumonia, Mycoplasma...
+2026-02-09 13:51:51,110 - INFO - No species data available for Pneumonia, Mycoplasma
+2026-02-09 13:51:51,388 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:51,889 - INFO - Stats for Cognitive Dysfunction: 153 runs, 0 species, 194 genera
+2026-02-09 13:51:52,395 - INFO - Downloading 153 runs for Cognitive Dysfunction...
+2026-02-09 13:51:54,824 - INFO - No species data available for Cognitive Dysfunction
+2026-02-09 13:51:55,113 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:55,602 - INFO - Stats for Hepatitis B, Chronic: 81 runs, 0 species, 192 genera
+2026-02-09 13:51:56,109 - INFO - Downloading 81 runs for Hepatitis B, Chronic...
+2026-02-09 13:51:57,027 - INFO - No species data available for Hepatitis B, Chronic
+2026-02-09 13:51:57,315 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:51:57,805 - INFO - Stats for Diabetes Mellitus: 99 runs, 0 species, 192 genera
+2026-02-09 13:51:58,304 - INFO - Downloading 99 runs for Diabetes Mellitus...
+2026-02-09 13:51:59,576 - INFO - No species data available for Diabetes Mellitus
+2026-02-09 13:51:59,851 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:00,366 - INFO - Stats for Anorexia: 50 runs, 526 species, 190 genera
+2026-02-09 13:52:00,863 - INFO - Downloading 50 runs for Anorexia...
+2026-02-09 13:52:01,923 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:01,924 - WARNING - Failed to download species for Anorexia
+2026-02-09 13:52:02,421 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:02,913 - INFO - Stats for Anorexia Nervosa: 465 runs, 0 species, 189 genera
+2026-02-09 13:52:03,493 - INFO - Downloading 465 runs for Anorexia Nervosa...
+2026-02-09 13:52:07,436 - INFO - No species data available for Anorexia Nervosa
+2026-02-09 13:52:07,713 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:08,228 - INFO - Stats for Pre-Eclampsia: 118 runs, 318 species, 186 genera
+2026-02-09 13:52:08,715 - INFO - Downloading 118 runs for Pre-Eclampsia...
+2026-02-09 13:52:11,156 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:11,157 - WARNING - Failed to download species for Pre-Eclampsia
+2026-02-09 13:52:12,004 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:12,295 - INFO - Stats for Churg-Strauss Syndrome: 36 runs, 0 species, 182 genera
+2026-02-09 13:52:12,781 - INFO - Downloading 36 runs for Churg-Strauss Syndrome...
+2026-02-09 13:52:13,582 - INFO - No species data available for Churg-Strauss Syndrome
+2026-02-09 13:52:13,868 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:14,374 - INFO - Stats for Stroke, Lacunar: 70 runs, 0 species, 179 genera
+2026-02-09 13:52:14,861 - INFO - Downloading 70 runs for Stroke, Lacunar...
+2026-02-09 13:52:15,712 - INFO - No species data available for Stroke, Lacunar
+2026-02-09 13:52:15,999 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:16,501 - INFO - Stats for Cushing Syndrome: 87 runs, 0 species, 179 genera
+2026-02-09 13:52:16,988 - INFO - Downloading 87 runs for Cushing Syndrome...
+2026-02-09 13:52:17,917 - INFO - No species data available for Cushing Syndrome
+2026-02-09 13:52:18,193 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:18,706 - INFO - Stats for Infant, Premature: 856 runs, 20 species, 177 genera
+2026-02-09 13:52:19,275 - INFO - Downloading 856 runs for Infant, Premature...
+2026-02-09 13:52:25,509 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:25,510 - WARNING - Failed to download species for Infant, Premature
+2026-02-09 13:52:26,831 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:27,110 - INFO - Stats for Ovarian Neoplasms: 80 runs, 0 species, 177 genera
+2026-02-09 13:52:27,614 - INFO - Downloading 80 runs for Ovarian Neoplasms...
+2026-02-09 13:52:29,334 - INFO - No species data available for Ovarian Neoplasms
+2026-02-09 13:52:29,964 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:31,072 - INFO - Stats for Pancreatic Neoplasms: 155 runs, 440 species, 174 genera
+2026-02-09 13:52:31,353 - INFO - Downloading 155 runs for Pancreatic Neoplasms...
+2026-02-09 13:52:34,320 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:34,321 - WARNING - Failed to download species for Pancreatic Neoplasms
+2026-02-09 13:52:34,832 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:35,322 - INFO - Stats for Respiratory Syncytial Virus Infections: 58 runs, 0 species, 174 genera
+2026-02-09 13:52:35,823 - INFO - Downloading 58 runs for Respiratory Syncytial Virus Infections...
+2026-02-09 13:52:36,693 - INFO - No species data available for Respiratory Syncytial Virus Infections
+2026-02-09 13:52:36,980 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:38,740 - INFO - Stats for Narcolepsy: 35 runs, 0 species, 174 genera
+2026-02-09 13:52:39,018 - INFO - Downloading 35 runs for Narcolepsy...
+2026-02-09 13:52:39,746 - INFO - No species data available for Narcolepsy
+2026-02-09 13:52:40,034 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:40,525 - INFO - Stats for Dissection, Ascending Aorta: 20 runs, 0 species, 172 genera
+2026-02-09 13:52:41,024 - INFO - Downloading 20 runs for Dissection, Ascending Aorta...
+2026-02-09 13:52:41,704 - INFO - No species data available for Dissection, Ascending Aorta
+2026-02-09 13:52:42,035 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:43,591 - INFO - Stats for Attention Deficit Disorder with Hyperactivity: 87 runs, 0 species, 169 genera
+2026-02-09 13:52:43,871 - INFO - Downloading 87 runs for Attention Deficit Disorder with Hyperactivity...
+2026-02-09 13:52:45,130 - INFO - No species data available for Attention Deficit Disorder with Hyperactivity
+2026-02-09 13:52:45,407 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:45,921 - INFO - Stats for Retinal Artery Occlusion: 29 runs, 408 species, 168 genera
+2026-02-09 13:52:46,419 - INFO - Downloading 29 runs for Retinal Artery Occlusion...
+2026-02-09 13:52:47,420 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:47,421 - WARNING - Failed to download species for Retinal Artery Occlusion
+2026-02-09 13:52:47,914 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:48,410 - INFO - Stats for Urolithiasis: 5 runs, 402 species, 163 genera
+2026-02-09 13:52:48,913 - INFO - Downloading 5 runs for Urolithiasis...
+2026-02-09 13:52:50,181 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:50,181 - WARNING - Failed to download species for Urolithiasis
+2026-02-09 13:52:50,670 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:51,171 - INFO - Stats for Typhoid Fever: 36 runs, 382 species, 163 genera
+2026-02-09 13:52:51,682 - INFO - Downloading 36 runs for Typhoid Fever...
+2026-02-09 13:52:52,685 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:52,686 - WARNING - Failed to download species for Typhoid Fever
+2026-02-09 13:52:53,188 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:53,681 - INFO - Stats for Liver Cirrhosis, Alcoholic: 17 runs, 0 species, 161 genera
+2026-02-09 13:52:54,176 - INFO - Downloading 17 runs for Liver Cirrhosis, Alcoholic...
+2026-02-09 13:52:54,844 - INFO - No species data available for Liver Cirrhosis, Alcoholic
+2026-02-09 13:52:55,188 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:55,677 - INFO - Stats for Central Serous Chorioretinopathy: 19 runs, 370 species, 160 genera
+2026-02-09 13:52:56,179 - INFO - Downloading 19 runs for Central Serous Chorioretinopathy...
+2026-02-09 13:52:57,188 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:57,188 - WARNING - Failed to download species for Central Serous Chorioretinopathy
+2026-02-09 13:52:57,675 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:52:58,182 - INFO - Stats for Rett Syndrome: 42 runs, 0 species, 159 genera
+2026-02-09 13:52:59,039 - INFO - Downloading 42 runs for Rett Syndrome...
+2026-02-09 13:52:59,848 - INFO - No species data available for Rett Syndrome
+2026-02-09 13:53:00,138 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:00,629 - INFO - Stats for Multiple Chemical Sensitivity: 30 runs, 394 species, 157 genera
+2026-02-09 13:53:01,133 - INFO - Downloading 30 runs for Multiple Chemical Sensitivity...
+2026-02-09 13:53:02,151 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:02,151 - WARNING - Failed to download species for Multiple Chemical Sensitivity
+2026-02-09 13:53:02,641 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:03,155 - INFO - Stats for Gastroesophageal Reflux: 40 runs, 366 species, 156 genera
+2026-02-09 13:53:03,655 - INFO - Downloading 40 runs for Gastroesophageal Reflux...
+2026-02-09 13:53:04,944 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:04,945 - WARNING - Failed to download species for Gastroesophageal Reflux
+2026-02-09 13:53:05,457 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:05,958 - INFO - Stats for Kidney Calculi: 147 runs, 371 species, 155 genera
+2026-02-09 13:53:06,448 - INFO - Downloading 147 runs for Kidney Calculi...
+2026-02-09 13:53:09,380 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:09,381 - WARNING - Failed to download species for Kidney Calculi
+2026-02-09 13:53:09,871 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:10,370 - INFO - Stats for Dysautonomia, Familial: 46 runs, 0 species, 155 genera
+2026-02-09 13:53:10,882 - INFO - Downloading 46 runs for Dysautonomia, Familial...
+2026-02-09 13:53:11,655 - INFO - No species data available for Dysautonomia, Familial
+2026-02-09 13:53:11,932 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:12,434 - INFO - Stats for Emergence Delirium: 20 runs, 0 species, 154 genera
+2026-02-09 13:53:12,945 - INFO - Downloading 20 runs for Emergence Delirium...
+2026-02-09 13:53:13,617 - INFO - No species data available for Emergence Delirium
+2026-02-09 13:53:13,935 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:14,438 - INFO - Stats for Acne Vulgaris: 31 runs, 0 species, 154 genera
+2026-02-09 13:53:14,946 - INFO - Downloading 31 runs for Acne Vulgaris...
+2026-02-09 13:53:15,673 - INFO - No species data available for Acne Vulgaris
+2026-02-09 13:53:15,950 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:16,467 - INFO - Stats for Hepatic Encephalopathy: 192 runs, 346 species, 153 genera
+2026-02-09 13:53:16,961 - INFO - Downloading 192 runs for Hepatic Encephalopathy...
+2026-02-09 13:53:18,926 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:18,927 - WARNING - Failed to download species for Hepatic Encephalopathy
+2026-02-09 13:53:19,434 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:19,926 - INFO - Stats for Graves Ophthalmopathy: 30 runs, 0 species, 152 genera
+2026-02-09 13:53:20,422 - INFO - Downloading 30 runs for Graves Ophthalmopathy...
+2026-02-09 13:53:21,144 - INFO - No species data available for Graves Ophthalmopathy
+2026-02-09 13:53:21,434 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:21,924 - INFO - Stats for Hidradenitis Suppurativa: 86 runs, 0 species, 151 genera
+2026-02-09 13:53:22,428 - INFO - Downloading 86 runs for Hidradenitis Suppurativa...
+2026-02-09 13:53:23,649 - INFO - No species data available for Hidradenitis Suppurativa
+2026-02-09 13:53:23,934 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:24,440 - INFO - Stats for Esophagitis: 11 runs, 0 species, 147 genera
+2026-02-09 13:53:24,928 - INFO - Downloading 11 runs for Esophagitis...
+2026-02-09 13:53:25,558 - INFO - No species data available for Esophagitis
+2026-02-09 13:53:25,938 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:26,441 - INFO - Stats for Biliary Atresia: 117 runs, 323 species, 145 genera
+2026-02-09 13:53:26,928 - INFO - Downloading 117 runs for Biliary Atresia...
+2026-02-09 13:53:29,363 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:29,364 - WARNING - Failed to download species for Biliary Atresia
+2026-02-09 13:53:29,873 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:30,379 - INFO - Stats for Urinary Tract Infections: 124 runs, 0 species, 145 genera
+2026-02-09 13:53:30,865 - INFO - Downloading 124 runs for Urinary Tract Infections...
+2026-02-09 13:53:33,083 - INFO - No species data available for Urinary Tract Infections
+2026-02-09 13:53:33,369 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:33,865 - INFO - Stats for Atrial Fibrillation: 172 runs, 0 species, 144 genera
+2026-02-09 13:53:34,375 - INFO - Downloading 172 runs for Atrial Fibrillation...
+2026-02-09 13:53:35,742 - INFO - No species data available for Atrial Fibrillation
+2026-02-09 13:53:38,624 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:38,905 - INFO - Stats for Rhinitis, Allergic: 95 runs, 0 species, 144 genera
+2026-02-09 13:53:39,750 - INFO - Downloading 95 runs for Rhinitis, Allergic...
+2026-02-09 13:53:40,757 - INFO - No species data available for Rhinitis, Allergic
+2026-02-09 13:53:41,035 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:41,887 - INFO - Stats for Biliary Tract Neoplasms: 51 runs, 0 species, 143 genera
+2026-02-09 13:53:42,168 - INFO - Downloading 51 runs for Biliary Tract Neoplasms...
+2026-02-09 13:53:42,955 - INFO - No species data available for Biliary Tract Neoplasms
+2026-02-09 13:53:43,231 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:43,733 - INFO - Stats for Helicobacter Infections: 93 runs, 0 species, 142 genera
+2026-02-09 13:53:44,236 - INFO - Downloading 93 runs for Helicobacter Infections...
+2026-02-09 13:53:45,803 - INFO - No species data available for Helicobacter Infections
+2026-02-09 13:53:46,082 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:46,584 - INFO - Stats for Head and Neck Neoplasms: 20 runs, 306 species, 141 genera
+2026-02-09 13:53:47,081 - INFO - Downloading 20 runs for Head and Neck Neoplasms...
+2026-02-09 13:53:48,653 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:48,653 - WARNING - Failed to download species for Head and Neck Neoplasms
+2026-02-09 13:53:49,150 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:49,653 - INFO - Stats for Mental Disorders: 60 runs, 0 species, 140 genera
+2026-02-09 13:53:50,155 - INFO - Downloading 60 runs for Mental Disorders...
+2026-02-09 13:53:51,255 - INFO - No species data available for Mental Disorders
+2026-02-09 13:53:51,534 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:52,382 - INFO - Stats for Arthritis, Juvenile: 85 runs, 0 species, 139 genera
+2026-02-09 13:53:52,663 - INFO - Downloading 85 runs for Arthritis, Juvenile...
+2026-02-09 13:53:53,584 - INFO - No species data available for Arthritis, Juvenile
+2026-02-09 13:53:53,862 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:54,363 - INFO - Stats for Depression, Postpartum: 56 runs, 0 species, 138 genera
+2026-02-09 13:53:54,864 - INFO - Downloading 56 runs for Depression, Postpartum...
+2026-02-09 13:53:55,663 - INFO - No species data available for Depression, Postpartum
+2026-02-09 13:53:56,285 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:56,566 - INFO - Stats for Chronic Urticaria: 74 runs, 0 species, 137 genera
+2026-02-09 13:53:57,064 - INFO - Downloading 74 runs for Chronic Urticaria...
+2026-02-09 13:53:57,941 - INFO - No species data available for Chronic Urticaria
+2026-02-09 13:53:58,219 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:53:58,723 - INFO - Stats for Mastitis: 49 runs, 0 species, 137 genera
+2026-02-09 13:53:59,222 - INFO - Downloading 49 runs for Mastitis...
+2026-02-09 13:54:00,014 - INFO - No species data available for Mastitis
+2026-02-09 13:54:00,291 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:00,794 - INFO - Stats for Prediabetic State: 66 runs, 233 species, 136 genera
+2026-02-09 13:54:01,295 - INFO - Downloading 66 runs for Prediabetic State...
+2026-02-09 13:54:02,688 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:02,689 - WARNING - Failed to download species for Prediabetic State
+2026-02-09 13:54:03,533 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:03,815 - INFO - Stats for Appendicitis: 12 runs, 0 species, 136 genera
+2026-02-09 13:54:04,312 - INFO - Downloading 12 runs for Appendicitis...
+2026-02-09 13:54:04,949 - INFO - No species data available for Appendicitis
+2026-02-09 13:54:07,046 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:07,330 - INFO - Stats for C535932: 30 runs, 0 species, 135 genera
+2026-02-09 13:54:07,828 - INFO - Downloading 30 runs for C535932...
+2026-02-09 13:54:08,814 - INFO - No species data available for C535932
+2026-02-09 13:54:09,094 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:09,593 - INFO - Stats for Schistosomiasis haematobia: 24 runs, 0 species, 131 genera
+2026-02-09 13:54:10,092 - INFO - Downloading 24 runs for Schistosomiasis haematobia...
+2026-02-09 13:54:11,051 - INFO - No species data available for Schistosomiasis haematobia
+2026-02-09 13:54:11,330 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:11,832 - INFO - Stats for Gallstones: 79 runs, 0 species, 131 genera
+2026-02-09 13:54:12,331 - INFO - Downloading 79 runs for Gallstones...
+2026-02-09 13:54:13,490 - INFO - No species data available for Gallstones
+2026-02-09 13:54:13,769 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:14,268 - INFO - Stats for Tuberculosis, Gastrointestinal: 12 runs, 0 species, 129 genera
+2026-02-09 13:54:14,769 - INFO - Downloading 12 runs for Tuberculosis, Gastrointestinal...
+2026-02-09 13:54:15,480 - INFO - No species data available for Tuberculosis, Gastrointestinal
+2026-02-09 13:54:16,119 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:16,402 - INFO - Stats for C535456: 22 runs, 0 species, 129 genera
+2026-02-09 13:54:16,898 - INFO - Downloading 22 runs for C535456...
+2026-02-09 13:54:17,579 - INFO - No species data available for C535456
+2026-02-09 13:54:18,718 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:19,000 - INFO - Stats for Campylobacter Infections: 26 runs, 292 species, 128 genera
+2026-02-09 13:54:19,498 - INFO - Downloading 26 runs for Campylobacter Infections...
+2026-02-09 13:54:20,997 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:20,998 - WARNING - Failed to download species for Campylobacter Infections
+2026-02-09 13:54:21,277 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:21,780 - INFO - Stats for Neuromyelitis Optica: 124 runs, 0 species, 127 genera
+2026-02-09 13:54:22,277 - INFO - Downloading 124 runs for Neuromyelitis Optica...
+2026-02-09 13:54:24,748 - INFO - No species data available for Neuromyelitis Optica
+2026-02-09 13:54:25,028 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:25,527 - INFO - Stats for Hypercholesterolemia: 37 runs, 0 species, 124 genera
+2026-02-09 13:54:26,028 - INFO - Downloading 37 runs for Hypercholesterolemia...
+2026-02-09 13:54:27,038 - INFO - No species data available for Hypercholesterolemia
+2026-02-09 13:54:27,317 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:27,820 - INFO - Stats for Alopecia Areata: 15 runs, 0 species, 123 genera
+2026-02-09 13:54:28,318 - INFO - Downloading 15 runs for Alopecia Areata...
+2026-02-09 13:54:28,959 - INFO - No species data available for Alopecia Areata
+2026-02-09 13:54:29,317 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:29,821 - INFO - Stats for Scleritis: 16 runs, 0 species, 122 genera
+2026-02-09 13:54:30,319 - INFO - Downloading 16 runs for Scleritis...
+2026-02-09 13:54:30,967 - INFO - No species data available for Scleritis
+2026-02-09 13:54:31,317 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:31,820 - INFO - Stats for Cholestasis: 69 runs, 0 species, 122 genera
+2026-02-09 13:54:32,317 - INFO - Downloading 69 runs for Cholestasis...
+2026-02-09 13:54:33,438 - INFO - No species data available for Cholestasis
+2026-02-09 13:54:33,717 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:34,217 - INFO - Stats for Premenstrual Syndrome: 27 runs, 0 species, 121 genera
+2026-02-09 13:54:34,716 - INFO - Downloading 27 runs for Premenstrual Syndrome...
+2026-02-09 13:54:36,211 - INFO - No species data available for Premenstrual Syndrome
+2026-02-09 13:54:36,491 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:36,990 - INFO - Stats for Endometriosis: 28 runs, 0 species, 121 genera
+2026-02-09 13:54:37,490 - INFO - Downloading 28 runs for Endometriosis...
+2026-02-09 13:54:38,186 - INFO - No species data available for Endometriosis
+2026-02-09 13:54:38,491 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:39,919 - INFO - Stats for Endometrial Neoplasms: 56 runs, 0 species, 119 genera
+2026-02-09 13:54:40,210 - INFO - Downloading 56 runs for Endometrial Neoplasms...
+2026-02-09 13:54:41,941 - INFO - No species data available for Endometrial Neoplasms
+2026-02-09 13:54:42,231 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:42,732 - INFO - Stats for Sjogren's Syndrome: 37 runs, 245 species, 118 genera
+2026-02-09 13:54:43,232 - INFO - Downloading 37 runs for Sjogren's Syndrome...
+2026-02-09 13:54:44,543 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:44,543 - WARNING - Failed to download species for Sjogren's Syndrome
+2026-02-09 13:54:45,044 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:45,543 - INFO - Stats for Digestive System Diseases: 30 runs, 0 species, 117 genera
+2026-02-09 13:54:46,043 - INFO - Downloading 30 runs for Digestive System Diseases...
+2026-02-09 13:54:46,760 - INFO - No species data available for Digestive System Diseases
+2026-02-09 13:54:47,050 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:47,551 - INFO - Stats for Meningioma: 18 runs, 0 species, 115 genera
+2026-02-09 13:54:48,050 - INFO - Downloading 18 runs for Meningioma...
+2026-02-09 13:54:48,708 - INFO - No species data available for Meningioma
+2026-02-09 13:54:49,051 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:49,550 - INFO - Stats for Glioma: 57 runs, 0 species, 115 genera
+2026-02-09 13:54:50,051 - INFO - Downloading 57 runs for Glioma...
+2026-02-09 13:54:50,858 - INFO - No species data available for Glioma
+2026-02-09 13:54:51,149 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:51,651 - INFO - Stats for Tic Disorders: 21 runs, 0 species, 114 genera
+2026-02-09 13:54:52,148 - INFO - Downloading 21 runs for Tic Disorders...
+2026-02-09 13:54:52,821 - INFO - No species data available for Tic Disorders
+2026-02-09 13:54:53,149 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:53,652 - INFO - Stats for Pediatric Obesity: 54 runs, 0 species, 113 genera
+2026-02-09 13:54:54,149 - INFO - Downloading 54 runs for Pediatric Obesity...
+2026-02-09 13:54:54,969 - INFO - No species data available for Pediatric Obesity
+2026-02-09 13:54:55,260 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:55,760 - INFO - Stats for Mucocutaneous Lymph Node Syndrome: 60 runs, 0 species, 113 genera
+2026-02-09 13:54:56,259 - INFO - Downloading 60 runs for Mucocutaneous Lymph Node Syndrome...
+2026-02-09 13:54:57,091 - INFO - No species data available for Mucocutaneous Lymph Node Syndrome
+2026-02-09 13:54:57,382 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:57,886 - INFO - Stats for Milk Hypersensitivity: 86 runs, 179 species, 112 genera
+2026-02-09 13:54:58,381 - INFO - Downloading 86 runs for Milk Hypersensitivity...
+2026-02-09 13:54:59,891 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:54:59,891 - WARNING - Failed to download species for Milk Hypersensitivity
+2026-02-09 13:55:00,389 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:00,892 - INFO - Stats for D0062620: 77 runs, 0 species, 111 genera
+2026-02-09 13:55:01,393 - INFO - Downloading 77 runs for D0062620...
+2026-02-09 13:55:02,567 - INFO - No species data available for D0062620
+2026-02-09 13:55:02,856 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:04,188 - INFO - Stats for Dyspepsia: 14 runs, 0 species, 107 genera
+2026-02-09 13:55:04,478 - INFO - Downloading 14 runs for Dyspepsia...
+2026-02-09 13:55:05,124 - INFO - No species data available for Dyspepsia
+2026-02-09 13:55:05,480 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:06,806 - INFO - Stats for Substance-Related Disorders: 36 runs, 0 species, 105 genera
+2026-02-09 13:55:07,095 - INFO - Downloading 36 runs for Substance-Related Disorders...
+2026-02-09 13:55:07,832 - INFO - No species data available for Substance-Related Disorders
+2026-02-09 13:55:08,122 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:08,625 - INFO - Stats for Health Facility Planning: 1 runs, 221 species, 104 genera
+2026-02-09 13:55:09,650 - INFO - Downloading 1 runs for Health Facility Planning...
+2026-02-09 13:55:10,693 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:10,694 - WARNING - Failed to download species for Health Facility Planning
+2026-02-09 13:55:11,194 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:11,696 - INFO - Stats for Polyendocrinopathies, Autoimmune: 15 runs, 0 species, 104 genera
+2026-02-09 13:55:12,192 - INFO - Downloading 15 runs for Polyendocrinopathies, Autoimmune...
+2026-02-09 13:55:12,839 - INFO - No species data available for Polyendocrinopathies, Autoimmune
+2026-02-09 13:55:13,194 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:14,190 - INFO - Stats for Flatulence: 57 runs, 0 species, 103 genera
+2026-02-09 13:55:14,483 - INFO - Downloading 57 runs for Flatulence...
+2026-02-09 13:55:15,572 - INFO - No species data available for Flatulence
+2026-02-09 13:55:15,864 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:16,365 - INFO - Stats for Feeding and Eating Disorders: 35 runs, 0 species, 99 genera
+2026-02-09 13:55:17,693 - INFO - Downloading 35 runs for Feeding and Eating Disorders...
+2026-02-09 13:55:18,505 - INFO - No species data available for Feeding and Eating Disorders
+2026-02-09 13:55:18,793 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:19,294 - INFO - Stats for Kidney Diseases: 34 runs, 0 species, 98 genera
+2026-02-09 13:55:19,797 - INFO - Downloading 34 runs for Kidney Diseases...
+2026-02-09 13:55:20,804 - INFO - No species data available for Kidney Diseases
+2026-02-09 13:55:21,095 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:21,597 - INFO - Stats for Health Facilities: 1 runs, 198 species, 97 genera
+2026-02-09 13:55:22,094 - INFO - Downloading 1 runs for Health Facilities...
+2026-02-09 13:55:23,095 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:23,096 - WARNING - Failed to download species for Health Facilities
+2026-02-09 13:55:23,595 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:24,095 - INFO - Stats for Schistosomiasis japonica: 11 runs, 0 species, 97 genera
+2026-02-09 13:55:24,593 - INFO - Downloading 11 runs for Schistosomiasis japonica...
+2026-02-09 13:55:25,238 - INFO - No species data available for Schistosomiasis japonica
+2026-02-09 13:55:25,596 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:26,099 - INFO - Stats for Blind Loop Syndrome: 25 runs, 0 species, 96 genera
+2026-02-09 13:55:26,594 - INFO - Downloading 25 runs for Blind Loop Syndrome...
+2026-02-09 13:55:28,241 - INFO - No species data available for Blind Loop Syndrome
+2026-02-09 13:55:28,529 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:29,034 - INFO - Stats for Esophageal Neoplasms: 15 runs, 0 species, 96 genera
+2026-02-09 13:55:29,533 - INFO - Downloading 15 runs for Esophageal Neoplasms...
+2026-02-09 13:55:30,545 - INFO - No species data available for Esophageal Neoplasms
+2026-02-09 13:55:30,835 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:31,336 - INFO - Stats for Nervous System Diseases: 18 runs, 0 species, 96 genera
+2026-02-09 13:55:31,835 - INFO - Downloading 18 runs for Nervous System Diseases...
+2026-02-09 13:55:32,790 - INFO - No species data available for Nervous System Diseases
+2026-02-09 13:55:33,081 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:33,946 - INFO - Stats for Hepatitis, Autoimmune: 52 runs, 0 species, 95 genera
+2026-02-09 13:55:34,239 - INFO - Downloading 52 runs for Hepatitis, Autoimmune...
+2026-02-09 13:55:35,446 - INFO - No species data available for Hepatitis, Autoimmune
+2026-02-09 13:55:35,736 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:36,239 - INFO - Stats for Dry Eye Syndromes: 4 runs, 207 species, 94 genera
+2026-02-09 13:55:36,738 - INFO - Downloading 4 runs for Dry Eye Syndromes...
+2026-02-09 13:55:37,735 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:37,736 - WARNING - Failed to download species for Dry Eye Syndromes
+2026-02-09 13:55:38,237 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:39,649 - INFO - Stats for Health Education: 1 runs, 181 species, 94 genera
+2026-02-09 13:55:39,938 - INFO - Downloading 1 runs for Health Education...
+2026-02-09 13:55:40,935 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:40,935 - WARNING - Failed to download species for Health Education
+2026-02-09 13:55:41,441 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:41,949 - INFO - Stats for Health Facility Merger: 1 runs, 178 species, 94 genera
+2026-02-09 13:55:42,436 - INFO - Downloading 1 runs for Health Facility Merger...
+2026-02-09 13:55:43,447 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:43,448 - WARNING - Failed to download species for Health Facility Merger
+2026-02-09 13:55:43,941 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:44,440 - INFO - Stats for Meibomian Gland Dysfunction: 3 runs, 195 species, 93 genera
+2026-02-09 13:55:44,948 - INFO - Downloading 3 runs for Meibomian Gland Dysfunction...
+2026-02-09 13:55:45,935 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:45,935 - WARNING - Failed to download species for Meibomian Gland Dysfunction
+2026-02-09 13:55:46,447 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:46,948 - INFO - Stats for Premature Birth: 144 runs, 0 species, 93 genera
+2026-02-09 13:55:47,437 - INFO - Downloading 144 runs for Premature Birth...
+2026-02-09 13:55:49,795 - INFO - No species data available for Premature Birth
+2026-02-09 13:55:50,092 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:50,588 - INFO - Stats for Brain Neoplasms: 12 runs, 0 species, 92 genera
+2026-02-09 13:55:51,083 - INFO - Downloading 12 runs for Brain Neoplasms...
+2026-02-09 13:55:51,732 - INFO - No species data available for Brain Neoplasms
+2026-02-09 13:55:52,091 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:52,582 - INFO - Stats for Health Care Coalitions: 1 runs, 189 species, 91 genera
+2026-02-09 13:55:53,094 - INFO - Downloading 1 runs for Health Care Coalitions...
+2026-02-09 13:55:54,080 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:54,081 - WARNING - Failed to download species for Health Care Coalitions
+2026-02-09 13:55:54,593 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:55,095 - INFO - Stats for Electrophoresis, Gel, Two-Dimensional: 1 runs, 168 species, 91 genera
+2026-02-09 13:55:55,581 - INFO - Downloading 1 runs for Electrophoresis, Gel, Two-Dimensional...
+2026-02-09 13:55:56,593 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:56,593 - WARNING - Failed to download species for Electrophoresis, Gel, Two-Dimensional
+2026-02-09 13:55:57,081 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:57,594 - INFO - Stats for Pancreatitis, Chronic: 11 runs, 0 species, 91 genera
+2026-02-09 13:55:58,094 - INFO - Downloading 11 runs for Pancreatitis, Chronic...
+2026-02-09 13:55:58,719 - INFO - No species data available for Pancreatitis, Chronic
+2026-02-09 13:55:59,081 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:55:59,590 - INFO - Stats for Medicare: 1 runs, 174 species, 89 genera
+2026-02-09 13:56:00,081 - INFO - Downloading 1 runs for Medicare...
+2026-02-09 13:56:01,097 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:01,098 - WARNING - Failed to download species for Medicare
+2026-02-09 13:56:01,583 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:02,084 - INFO - Stats for Hypertriglyceridemia: 8 runs, 0 species, 89 genera
+2026-02-09 13:56:02,595 - INFO - Downloading 8 runs for Hypertriglyceridemia...
+2026-02-09 13:56:03,209 - INFO - No species data available for Hypertriglyceridemia
+2026-02-09 13:56:03,581 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:04,092 - INFO - Stats for Health Facility Environment: 1 runs, 181 species, 87 genera
+2026-02-09 13:56:04,594 - INFO - Downloading 1 runs for Health Facility Environment...
+2026-02-09 13:56:05,592 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:05,592 - WARNING - Failed to download species for Health Facility Environment
+2026-02-09 13:56:06,084 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:06,584 - INFO - Stats for D006263: 1 runs, 171 species, 84 genera
+2026-02-09 13:56:07,096 - INFO - Downloading 1 runs for D006263...
+2026-02-09 13:56:08,091 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:08,092 - WARNING - Failed to download species for D006263
+2026-02-09 13:56:09,426 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:09,720 - INFO - Stats for Hepatitis, Alcoholic: 17 runs, 0 species, 84 genera
+2026-02-09 13:56:10,226 - INFO - Downloading 17 runs for Hepatitis, Alcoholic...
+2026-02-09 13:56:11,163 - INFO - No species data available for Hepatitis, Alcoholic
+2026-02-09 13:56:11,459 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:11,953 - INFO - Stats for Health Education, Dental: 1 runs, 166 species, 83 genera
+2026-02-09 13:56:12,462 - INFO - Downloading 1 runs for Health Education, Dental...
+2026-02-09 13:56:13,456 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:13,457 - WARNING - Failed to download species for Health Education, Dental
+2026-02-09 13:56:14,794 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:15,083 - INFO - Stats for Epilepsy: 21 runs, 0 species, 83 genera
+2026-02-09 13:56:15,583 - INFO - Downloading 21 runs for Epilepsy...
+2026-02-09 13:56:16,260 - INFO - No species data available for Epilepsy
+2026-02-09 13:56:16,580 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:17,086 - INFO - Stats for Health Facility Size: 1 runs, 162 species, 82 genera
+2026-02-09 13:56:17,593 - INFO - Downloading 1 runs for Health Facility Size...
+2026-02-09 13:56:18,582 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:18,583 - WARNING - Failed to download species for Health Facility Size
+2026-02-09 13:56:19,092 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:19,960 - INFO - Stats for Menopause: 50 runs, 0 species, 81 genera
+2026-02-09 13:56:20,259 - INFO - Downloading 50 runs for Menopause...
+2026-02-09 13:56:21,309 - INFO - No species data available for Menopause
+2026-02-09 13:56:21,606 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:22,097 - INFO - Stats for Infant, Very Low Birth Weight: 132 runs, 0 species, 80 genera
+2026-02-09 13:56:22,608 - INFO - Downloading 132 runs for Infant, Very Low Birth Weight...
+2026-02-09 13:56:24,927 - INFO - No species data available for Infant, Very Low Birth Weight
+2026-02-09 13:56:25,225 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:25,714 - INFO - Stats for Health Facility Administrators: 1 runs, 165 species, 79 genera
+2026-02-09 13:56:26,222 - INFO - Downloading 1 runs for Health Facility Administrators...
+2026-02-09 13:56:27,608 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:27,608 - WARNING - Failed to download species for Health Facility Administrators
+2026-02-09 13:56:28,470 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:28,770 - INFO - Stats for Health Benefit Plans, Employee: 1 runs, 174 species, 77 genera
+2026-02-09 13:56:29,257 - INFO - Downloading 1 runs for Health Benefit Plans, Employee...
+2026-02-09 13:56:31,042 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:31,043 - WARNING - Failed to download species for Health Benefit Plans, Employee
+2026-02-09 13:56:31,334 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:31,834 - INFO - Stats for Lichen Sclerosus et Atrophicus: 29 runs, 0 species, 77 genera
+2026-02-09 13:56:32,342 - INFO - Downloading 29 runs for Lichen Sclerosus et Atrophicus...
+2026-02-09 13:56:33,044 - INFO - No species data available for Lichen Sclerosus et Atrophicus
+2026-02-09 13:56:33,331 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:33,832 - INFO - Stats for Health Facility Closure: 1 runs, 161 species, 76 genera
+2026-02-09 13:56:34,342 - INFO - Downloading 1 runs for Health Facility Closure...
+2026-02-09 13:56:36,655 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:36,656 - WARNING - Failed to download species for Health Facility Closure
+2026-02-09 13:56:36,956 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:37,467 - INFO - Stats for Pituitary ACTH Hypersecretion: 27 runs, 178 species, 75 genera
+2026-02-09 13:56:37,968 - INFO - Downloading 27 runs for Pituitary ACTH Hypersecretion...
+2026-02-09 13:56:39,893 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:39,894 - WARNING - Failed to download species for Pituitary ACTH Hypersecretion
+2026-02-09 13:56:40,194 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:40,698 - INFO - Stats for Sleep Apnea, Obstructive: 37 runs, 0 species, 75 genera
+2026-02-09 13:56:41,204 - INFO - Downloading 37 runs for Sleep Apnea, Obstructive...
+2026-02-09 13:56:41,940 - INFO - No species data available for Sleep Apnea, Obstructive
+2026-02-09 13:56:42,237 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:42,748 - INFO - Stats for Health Facilities, Proprietary: 1 runs, 148 species, 73 genera
+2026-02-09 13:56:43,251 - INFO - Downloading 1 runs for Health Facilities, Proprietary...
+2026-02-09 13:56:44,238 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:44,239 - WARNING - Failed to download species for Health Facilities, Proprietary
+2026-02-09 13:56:44,750 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:45,246 - INFO - Stats for Nephrotic Syndrome: 26 runs, 0 species, 73 genera
+2026-02-09 13:56:45,739 - INFO - Downloading 26 runs for Nephrotic Syndrome...
+2026-02-09 13:56:46,444 - INFO - No species data available for Nephrotic Syndrome
+2026-02-09 13:56:46,744 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:47,243 - INFO - Stats for Adenomatous Polyposis Coli: 165 runs, 0 species, 71 genera
+2026-02-09 13:56:47,757 - INFO - Downloading 165 runs for Adenomatous Polyposis Coli...
+2026-02-09 13:56:50,966 - INFO - No species data available for Adenomatous Polyposis Coli
+2026-02-09 13:56:51,276 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:51,767 - INFO - Stats for Food Hypersensitivity: 21 runs, 0 species, 71 genera
+2026-02-09 13:56:52,271 - INFO - Downloading 21 runs for Food Hypersensitivity...
+2026-02-09 13:56:52,947 - INFO - No species data available for Food Hypersensitivity
+2026-02-09 13:56:53,276 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:53,766 - INFO - Stats for Health Facility Moving: 1 runs, 145 species, 70 genera
+2026-02-09 13:56:54,272 - INFO - Downloading 1 runs for Health Facility Moving...
+2026-02-09 13:56:55,264 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:55,265 - WARNING - Failed to download species for Health Facility Moving
+2026-02-09 13:56:55,764 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:56,277 - INFO - Stats for Polyradiculoneuropathy, Chronic Inflammatory Demyelinating: 6 runs, 0 species, 70 genera
+2026-02-09 13:56:56,777 - INFO - Downloading 6 runs for Polyradiculoneuropathy, Chronic Inflammatory Demyelinating...
+2026-02-09 13:56:57,378 - INFO - No species data available for Polyradiculoneuropathy, Chronic Inflammatory Demyelinating
+2026-02-09 13:56:57,771 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:56:58,279 - INFO - Stats for Amebiasis: 11 runs, 0 species, 67 genera
+2026-02-09 13:56:58,768 - INFO - Downloading 11 runs for Amebiasis...
+2026-02-09 13:56:59,397 - INFO - No species data available for Amebiasis
+2026-02-09 13:56:59,773 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:00,280 - INFO - Stats for Dermatomyositis: 37 runs, 0 species, 65 genera
+2026-02-09 13:57:00,767 - INFO - Downloading 37 runs for Dermatomyositis...
+2026-02-09 13:57:01,507 - INFO - No species data available for Dermatomyositis
+2026-02-09 13:57:01,816 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:02,321 - INFO - Stats for Short Bowel Syndrome: 70 runs, 0 species, 59 genera
+2026-02-09 13:57:02,818 - INFO - Downloading 70 runs for Short Bowel Syndrome...
+2026-02-09 13:57:03,970 - INFO - No species data available for Short Bowel Syndrome
+2026-02-09 13:57:04,281 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:04,775 - INFO - Stats for Health Fairs: 1 runs, 115 species, 56 genera
+2026-02-09 13:57:05,269 - INFO - Downloading 1 runs for Health Fairs...
+2026-02-09 13:57:06,268 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:06,269 - WARNING - Failed to download species for Health Fairs
+2026-02-09 13:57:06,773 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:07,285 - INFO - Stats for Overweight: 8 runs, 0 species, 56 genera
+2026-02-09 13:57:07,769 - INFO - Downloading 8 runs for Overweight...
+2026-02-09 13:57:08,398 - INFO - No species data available for Overweight
+2026-02-09 13:57:08,775 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:09,270 - INFO - Stats for Growth Hormone-Secreting Pituitary Adenoma: 28 runs, 0 species, 55 genera
+2026-02-09 13:57:10,287 - INFO - Downloading 28 runs for Growth Hormone-Secreting Pituitary Adenoma...
+2026-02-09 13:57:10,804 - INFO - No species data available for Growth Hormone-Secreting Pituitary Adenoma
+2026-02-09 13:57:11,114 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:11,604 - INFO - Stats for Leukemia, Lymphocytic, Chronic, B-Cell: 84 runs, 0 species, 54 genera
+2026-02-09 13:57:12,108 - INFO - Downloading 84 runs for Leukemia, Lymphocytic, Chronic, B-Cell...
+2026-02-09 13:57:13,353 - INFO - No species data available for Leukemia, Lymphocytic, Chronic, B-Cell
+2026-02-09 13:57:13,651 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:14,707 - INFO - Stats for Autoimmune Diseases of the Nervous System: 16 runs, 0 species, 53 genera
+2026-02-09 13:57:15,005 - INFO - Downloading 16 runs for Autoimmune Diseases of the Nervous System...
+2026-02-09 13:57:16,798 - INFO - No species data available for Autoimmune Diseases of the Nervous System
+2026-02-09 13:57:17,103 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:17,597 - INFO - Stats for Infant, Low Birth Weight: 12 runs, 0 species, 49 genera
+2026-02-09 13:57:19,006 - INFO - Downloading 12 runs for Infant, Low Birth Weight...
+2026-02-09 13:57:19,439 - INFO - No species data available for Infant, Low Birth Weight
+2026-02-09 13:57:19,811 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:20,320 - INFO - Stats for Eczema: 14 runs, 104 species, 45 genera
+2026-02-09 13:57:20,819 - INFO - Downloading 14 runs for Eczema...
+2026-02-09 13:57:21,817 - WARNING - Invalid JSON response from getAssociatedSpeciesByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:21,818 - WARNING - Failed to download species for Eczema
+2026-02-09 13:57:22,318 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:22,808 - INFO - Stats for Epidermolysis Bullosa Dystrophica: 17 runs, 0 species, 38 genera
+2026-02-09 13:57:23,316 - INFO - Downloading 17 runs for Epidermolysis Bullosa Dystrophica...
+2026-02-09 13:57:24,269 - INFO - No species data available for Epidermolysis Bullosa Dystrophica
+2026-02-09 13:57:24,579 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:25,069 - INFO - Stats for Hepatitis, Viral, Human: 36 runs, 0 species, 38 genera
+2026-02-09 13:57:25,568 - INFO - Downloading 36 runs for Hepatitis, Viral, Human...
+2026-02-09 13:57:26,605 - INFO - No species data available for Hepatitis, Viral, Human
+2026-02-09 13:57:27,439 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:27,748 - INFO - Stats for Hypothyroidism: 57 runs, 0 species, 38 genera
+2026-02-09 13:57:28,251 - INFO - Downloading 57 runs for Hypothyroidism...
+2026-02-09 13:57:30,169 - INFO - No species data available for Hypothyroidism
+2026-02-09 13:57:30,477 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:30,976 - INFO - Stats for Severe Acute Malnutrition: 87 runs, 0 species, 35 genera
+2026-02-09 13:57:31,468 - INFO - Downloading 87 runs for Severe Acute Malnutrition...
+2026-02-09 13:57:32,725 - INFO - No species data available for Severe Acute Malnutrition
+2026-02-09 13:57:33,035 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:33,525 - INFO - Stats for Liver Diseases, Alcoholic: 11 runs, 0 species, 32 genera
+2026-02-09 13:57:34,029 - INFO - Downloading 11 runs for Liver Diseases, Alcoholic...
+2026-02-09 13:57:34,667 - INFO - No species data available for Liver Diseases, Alcoholic
+2026-02-09 13:57:35,037 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:35,526 - INFO - Stats for Nasopharyngeal Carcinoma: 40 runs, 0 species, 30 genera
+2026-02-09 13:57:37,348 - INFO - Downloading 40 runs for Nasopharyngeal Carcinoma...
+2026-02-09 13:57:37,925 - INFO - No species data available for Nasopharyngeal Carcinoma
+2026-02-09 13:57:38,238 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:38,733 - INFO - Stats for Metaplasia: 20 runs, 0 species, 26 genera
+2026-02-09 13:57:39,236 - INFO - Downloading 20 runs for Metaplasia...
+2026-02-09 13:57:39,900 - INFO - No species data available for Metaplasia
+2026-02-09 13:57:40,227 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:40,742 - INFO - Stats for Latent Tuberculosis: 21 runs, 0 species, 20 genera
+2026-02-09 13:57:41,228 - INFO - Downloading 21 runs for Latent Tuberculosis...
+2026-02-09 13:57:41,911 - INFO - No species data available for Latent Tuberculosis
+2026-02-09 13:57:42,240 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:42,729 - INFO - Stats for Creutzfeldt-Jakob Syndrome: 30 runs, 0 species, 20 genera
+2026-02-09 13:57:43,630 - INFO - Downloading 30 runs for Creutzfeldt-Jakob Syndrome...
+2026-02-09 13:57:44,530 - INFO - No species data available for Creutzfeldt-Jakob Syndrome
+2026-02-09 13:57:45,221 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:45,534 - INFO - Stats for Sotos Syndrome: 20 runs, 0 species, 15 genera
+2026-02-09 13:57:46,036 - INFO - Downloading 20 runs for Sotos Syndrome...
+2026-02-09 13:57:46,696 - INFO - No species data available for Sotos Syndrome
+2026-02-09 13:57:47,022 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:47,539 - INFO - Stats for Graves Disease: 157 runs, 0 species, 15 genera
+2026-02-09 13:57:48,025 - INFO - Downloading 157 runs for Graves Disease...
+2026-02-09 13:57:50,834 - INFO - No species data available for Graves Disease
+2026-02-09 13:57:51,147 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:51,758 - INFO - Stats for Sleep Initiation and Maintenance Disorders: 64 runs, 0 species, 13 genera
+2026-02-09 13:57:52,148 - INFO - Downloading 64 runs for Sleep Initiation and Maintenance Disorders...
+2026-02-09 13:57:53,312 - INFO - No species data available for Sleep Initiation and Maintenance Disorders
+2026-02-09 13:57:53,622 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:54,128 - INFO - Stats for Glycogen Storage Disease: 9 runs, 0 species, 12 genera
+2026-02-09 13:57:54,613 - INFO - Downloading 9 runs for Glycogen Storage Disease...
+2026-02-09 13:57:55,234 - INFO - No species data available for Glycogen Storage Disease
+2026-02-09 13:57:55,624 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:56,120 - INFO - Stats for Rectal Neoplasms: 18 runs, 0 species, 10 genera
+2026-02-09 13:57:56,615 - INFO - Downloading 18 runs for Rectal Neoplasms...
+2026-02-09 13:57:57,281 - INFO - No species data available for Rectal Neoplasms
+2026-02-09 13:57:57,625 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:57:58,129 - INFO - Stats for Behcet Syndrome: 38 runs, 0 species, 10 genera
+2026-02-09 13:57:58,615 - INFO - Downloading 38 runs for Behcet Syndrome...
+2026-02-09 13:58:00,350 - INFO - No species data available for Behcet Syndrome
+2026-02-09 13:58:00,663 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:01,152 - INFO - Stats for Tuberculosis, Pulmonary: 69 runs, 0 species, 5 genera
+2026-02-09 13:58:01,664 - INFO - Downloading 69 runs for Tuberculosis, Pulmonary...
+2026-02-09 13:58:02,799 - INFO - No species data available for Tuberculosis, Pulmonary
+2026-02-09 13:58:03,111 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:03,602 - INFO - Stats for Rubinstein-Taybi Syndrome: 46 runs, 0 species, 5 genera
+2026-02-09 13:58:04,102 - INFO - Downloading 46 runs for Rubinstein-Taybi Syndrome...
+2026-02-09 13:58:05,188 - INFO - No species data available for Rubinstein-Taybi Syndrome
+2026-02-09 13:58:05,488 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:06,003 - INFO - Stats for Cholangitis, Sclerosing: 47 runs, 0 species, 4 genera
+2026-02-09 13:58:06,502 - INFO - Downloading 47 runs for Cholangitis, Sclerosing...
+2026-02-09 13:58:07,567 - INFO - No species data available for Cholangitis, Sclerosing
+2026-02-09 13:58:07,880 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:08,963 - INFO - Stats for Stroke: 677 runs, 0 species, 4 genera
+2026-02-09 13:58:09,343 - INFO - Downloading 677 runs for Stroke...
+2026-02-09 13:58:17,670 - INFO - No species data available for Stroke
+2026-02-09 13:58:17,982 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:18,487 - INFO - Stats for Multiple Sclerosis, Relapsing-Remitting: 98 runs, 0 species, 3 genera
+2026-02-09 13:58:18,972 - INFO - Downloading 98 runs for Multiple Sclerosis, Relapsing-Remitting...
+2026-02-09 13:58:21,394 - INFO - No species data available for Multiple Sclerosis, Relapsing-Remitting
+2026-02-09 13:58:21,696 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:22,210 - INFO - Stats for Stomach Neoplasms: 72 runs, 0 species, 2 genera
+2026-02-09 13:58:22,708 - INFO - Downloading 72 runs for Stomach Neoplasms...
+2026-02-09 13:58:23,867 - INFO - No species data available for Stomach Neoplasms
+2026-02-09 13:58:24,170 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:24,681 - INFO - Stats for Hyperglycemia: 66 runs, 0 species, 2 genera
+2026-02-09 13:58:25,181 - INFO - Downloading 66 runs for Hyperglycemia...
+2026-02-09 13:58:26,311 - INFO - No species data available for Hyperglycemia
+2026-02-09 13:58:26,618 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:27,121 - INFO - Stats for Arthritis, Psoriatic: 16 runs, 0 species, 1 genera
+2026-02-09 13:58:27,625 - INFO - Downloading 16 runs for Arthritis, Psoriatic...
+2026-02-09 13:58:29,838 - INFO - No species data available for Arthritis, Psoriatic
+2026-02-09 13:58:30,138 - WARNING - Invalid JSON response from getAssociatedGeneraByMeshID/: Expecting value: line 1 column 1 (char 0)
+2026-02-09 13:58:31,197 - INFO - Stats for Thyroiditis, Autoimmune: 26 runs, 0 species, 0 genera
+2026-02-09 13:58:33,085 - INFO - Downloading 26 runs for Thyroiditis, Autoimmune...
+2026-02-09 13:58:33,891 - INFO - No species data available for Thyroiditis, Autoimmune
+2026-02-09 13:58:34,202 - INFO - Stats for Shock, Septic: 177 runs, 0 species, 0 genera
+2026-02-09 13:58:34,694 - INFO - Downloading 177 runs for Shock, Septic...
+2026-02-09 13:58:37,036 - INFO - No species data available for Shock, Septic
+2026-02-09 13:58:37,346 - INFO - Stats for Colitis, Collagenous: 36 runs, 0 species, 0 genera
+2026-02-09 13:58:37,839 - INFO - Downloading 36 runs for Colitis, Collagenous...
+2026-02-09 13:58:38,880 - INFO - No species data available for Colitis, Collagenous
+2026-02-09 13:58:39,196 - INFO - Stats for Colitis, Lymphocytic: 10 runs, 0 species, 0 genera
+2026-02-09 13:58:39,685 - INFO - Downloading 10 runs for Colitis, Lymphocytic...
+2026-02-09 13:58:40,316 - INFO - No species data available for Colitis, Lymphocytic
+2026-02-09 13:58:40,696 - INFO - Stats for Thrombocythemia, Essential: 54 runs, 0 species, 0 genera
+2026-02-09 13:58:42,064 - INFO - Downloading 54 runs for Thrombocythemia, Essential...
+2026-02-09 13:58:42,976 - INFO - No species data available for Thrombocythemia, Essential
+2026-02-09 13:58:43,285 - INFO - Stats for Glucose Intolerance: 30 runs, 0 species, 0 genera
+2026-02-09 13:58:43,779 - INFO - Downloading 30 runs for Glucose Intolerance...
+2026-02-09 13:58:44,803 - INFO - No species data available for Glucose Intolerance
+2026-02-09 13:58:45,106 - INFO - Stats for IgA Vasculitis: 34 runs, 0 species, 0 genera
+2026-02-09 13:58:45,613 - INFO - Downloading 34 runs for IgA Vasculitis...
+2026-02-09 13:58:46,635 - INFO - No species data available for IgA Vasculitis
+2026-02-09 13:58:46,950 - INFO - Stats for Sarcopenia: 32 runs, 0 species, 0 genera
+2026-02-09 13:58:48,277 - INFO - Downloading 32 runs for Sarcopenia...
+2026-02-09 13:58:48,762 - INFO - No species data available for Sarcopenia
+2026-02-09 13:58:49,056 - INFO - Stats for Acute Coronary Syndrome: 29 runs, 0 species, 0 genera
+2026-02-09 13:58:49,553 - INFO - Downloading 29 runs for Acute Coronary Syndrome...
+2026-02-09 13:58:50,262 - INFO - No species data available for Acute Coronary Syndrome
+2026-02-09 13:58:50,558 - INFO - Stats for Puberty, Precocious: 27 runs, 0 species, 0 genera
+2026-02-09 13:58:51,053 - INFO - Downloading 27 runs for Puberty, Precocious...
+2026-02-09 13:58:51,752 - INFO - No species data available for Puberty, Precocious
+2026-02-09 13:58:52,058 - INFO - Stats for Neuralgia, Postherpetic: 27 runs, 0 species, 0 genera
+2026-02-09 13:58:52,556 - INFO - Downloading 27 runs for Neuralgia, Postherpetic...
+2026-02-09 13:58:53,250 - INFO - No species data available for Neuralgia, Postherpetic
+2026-02-09 13:58:53,558 - INFO - Stats for Respiratory Tract Infections: 83 runs, 0 species, 0 genera
+2026-02-09 13:58:54,058 - INFO - Downloading 83 runs for Respiratory Tract Infections...
+2026-02-09 13:58:54,982 - INFO - No species data available for Respiratory Tract Infections
+2026-02-09 13:58:55,261 - INFO - Stats for Retinal Vein Occlusion: 25 runs, 0 species, 0 genera
+2026-02-09 13:58:55,759 - INFO - Downloading 25 runs for Retinal Vein Occlusion...
+2026-02-09 13:58:56,444 - INFO - No species data available for Retinal Vein Occlusion
+2026-02-09 13:58:56,763 - INFO - Stats for Uremia: 20 runs, 0 species, 0 genera
+2026-02-09 13:58:57,259 - INFO - Downloading 20 runs for Uremia...
+2026-02-09 13:58:57,930 - INFO - No species data available for Uremia
+2026-02-09 13:58:58,264 - INFO - Stats for Lymphoma, T-Cell, Cutaneous: 37 runs, 0 species, 0 genera
+2026-02-09 13:58:59,108 - INFO - Downloading 37 runs for Lymphoma, T-Cell, Cutaneous...
+2026-02-09 13:58:59,901 - INFO - No species data available for Lymphoma, T-Cell, Cutaneous
+2026-02-09 13:59:01,482 - INFO - Stats for Colitis, Ischemic: 4 runs, 0 species, 0 genera
+2026-02-09 13:59:01,762 - INFO - Downloading 4 runs for Colitis, Ischemic...
+2026-02-09 13:59:02,691 - INFO - No species data available for Colitis, Ischemic
+2026-02-09 13:59:02,974 - INFO - Stats for Williams Syndrome: 46 runs, 0 species, 0 genera
+2026-02-09 13:59:03,814 - INFO - Downloading 46 runs for Williams Syndrome...
+2026-02-09 13:59:04,626 - INFO - No species data available for Williams Syndrome
+2026-02-09 13:59:04,910 - INFO - Stats for Aortic Aneurysm, Abdominal: 30 runs, 0 species, 0 genera
+2026-02-09 13:59:05,402 - INFO - Downloading 30 runs for Aortic Aneurysm, Abdominal...
+2026-02-09 13:59:06,387 - INFO - No species data available for Aortic Aneurysm, Abdominal
+2026-02-09 13:59:06,666 - INFO - Stats for Abdominal Pain: 71 runs, 0 species, 0 genera
+2026-02-09 13:59:07,167 - INFO - Downloading 71 runs for Abdominal Pain...
+2026-02-09 13:59:08,571 - INFO - No species data available for Abdominal Pain
+2026-02-09 13:59:08,849 - INFO - Stats for Urinary Calculi: 83 runs, 0 species, 0 genera
+2026-02-09 13:59:09,348 - INFO - Downloading 83 runs for Urinary Calculi...
+2026-02-09 13:59:10,530 - INFO - No species data available for Urinary Calculi
+2026-02-09 13:59:10,808 - INFO - Stats for Complex Regional Pain Syndromes: 103 runs, 0 species, 0 genera
+2026-02-09 13:59:11,308 - INFO - Downloading 103 runs for Complex Regional Pain Syndromes...
+2026-02-09 13:59:13,337 - INFO - No species data available for Complex Regional Pain Syndromes
+2026-02-09 13:59:13,615 - INFO - Stats for Epilepsy, Benign Neonatal: 31 runs, 0 species, 0 genera
+2026-02-09 13:59:14,114 - INFO - Downloading 31 runs for Epilepsy, Benign Neonatal...
+2026-02-09 13:59:15,105 - INFO - No species data available for Epilepsy, Benign Neonatal
+2026-02-09 13:59:15,383 - INFO - Stats for Liver Neoplasms: 21 runs, 0 species, 0 genera
+2026-02-09 13:59:15,886 - INFO - Downloading 21 runs for Liver Neoplasms...
+2026-02-09 13:59:18,122 - INFO - No species data available for Liver Neoplasms
+2026-02-09 13:59:18,402 - INFO - Stats for Colonic Polyps: 5 runs, 0 species, 0 genera
+2026-02-09 13:59:18,898 - INFO - Downloading 5 runs for Colonic Polyps...
+2026-02-09 13:59:19,486 - INFO - No species data available for Colonic Polyps
+2026-02-09 13:59:19,904 - INFO - Stats for Bronchiolitis, Viral: 46 runs, 0 species, 0 genera
+2026-02-09 13:59:20,750 - INFO - Downloading 46 runs for Bronchiolitis, Viral...
+2026-02-09 13:59:21,564 - INFO - No species data available for Bronchiolitis, Viral
+2026-02-09 13:59:21,847 - INFO - Stats for Burns: 10 runs, 0 species, 0 genera
+2026-02-09 13:59:22,342 - INFO - Downloading 10 runs for Burns...
+2026-02-09 13:59:22,968 - INFO - No species data available for Burns
+2026-02-09 13:59:23,347 - INFO - Stats for Intracranial Aneurysm: 148 runs, 0 species, 0 genera
+2026-02-09 13:59:25,126 - INFO - Downloading 148 runs for Intracranial Aneurysm...
+2026-02-09 13:59:27,344 - INFO - No species data available for Intracranial Aneurysm
+2026-02-09 13:59:27,623 - INFO - Stats for Cerebral Hemorrhage: 31 runs, 0 species, 0 genera
+2026-02-09 13:59:28,121 - INFO - Downloading 31 runs for Cerebral Hemorrhage...
+2026-02-09 13:59:29,111 - INFO - No species data available for Cerebral Hemorrhage
+2026-02-09 13:59:29,390 - INFO - Stats for Cholestasis, Intrahepatic: 40 runs, 0 species, 0 genera
+2026-02-09 13:59:29,891 - INFO - Downloading 40 runs for Cholestasis, Intrahepatic...
+2026-02-09 13:59:30,913 - INFO - No species data available for Cholestasis, Intrahepatic
+2026-02-09 13:59:31,195 - INFO - Stats for Cicatrix: 40 runs, 0 species, 0 genera
+2026-02-09 13:59:31,693 - INFO - Downloading 40 runs for Cicatrix...
+2026-02-09 13:59:32,700 - INFO - No species data available for Cicatrix
+2026-02-09 13:59:33,797 - INFO - Stats for Coronary Artery Disease: 66 runs, 0 species, 0 genera
+2026-02-09 13:59:34,074 - INFO - Downloading 66 runs for Coronary Artery Disease...
+2026-02-09 13:59:35,195 - INFO - No species data available for Coronary Artery Disease
+2026-02-09 13:59:35,473 - INFO - Stats for Polycythemia Vera: 19 runs, 0 species, 0 genera
+2026-02-09 13:59:35,973 - INFO - Downloading 19 runs for Polycythemia Vera...
+2026-02-09 13:59:36,915 - INFO - No species data available for Polycythemia Vera
+2026-02-09 13:59:38,109 - INFO - Stats for Diabetic Nephropathies: 58 runs, 0 species, 0 genera
+2026-02-09 13:59:38,733 - INFO - Downloading 58 runs for Diabetic Nephropathies...
+2026-02-09 13:59:39,606 - INFO - No species data available for Diabetic Nephropathies
+2026-02-09 13:59:39,888 - INFO - Stats for Diverticulitis: 117 runs, 0 species, 0 genera
+2026-02-09 13:59:40,733 - INFO - Downloading 117 runs for Diverticulitis...
+2026-02-09 13:59:42,725 - INFO - No species data available for Diverticulitis
+2026-02-09 13:59:43,351 - INFO - Stats for Bipolar Disorder: 72 runs, 0 species, 0 genera
+2026-02-09 13:59:43,631 - INFO - Downloading 72 runs for Bipolar Disorder...
+2026-02-09 13:59:44,755 - INFO - No species data available for Bipolar Disorder
+2026-02-09 13:59:45,038 - INFO - Stats for Abortion, Spontaneous: 41 runs, 0 species, 0 genera
+2026-02-09 13:59:45,535 - INFO - Downloading 41 runs for Abortion, Spontaneous...
+2026-02-09 13:59:46,633 - INFO - No species data available for Abortion, Spontaneous
+2026-02-09 13:59:46,916 - INFO - Stats for Drug Resistant Epilepsy: 14 runs, 0 species, 0 genera
+2026-02-09 13:59:47,410 - INFO - Downloading 14 runs for Drug Resistant Epilepsy...
+2026-02-09 13:59:48,327 - INFO - No species data available for Drug Resistant Epilepsy
+2026-02-09 13:59:48,605 - INFO - Stats for ST Elevation Myocardial Infarction: 88 runs, 0 species, 0 genera
+2026-02-09 13:59:49,107 - INFO - Downloading 88 runs for ST Elevation Myocardial Infarction...
+2026-02-09 13:59:50,666 - INFO - No species data available for ST Elevation Myocardial Infarction
+2026-02-09 13:59:50,947 - INFO - Stats for Bronchiolitis Obliterans Syndrome: 9 runs, 0 species, 0 genera
+2026-02-09 13:59:51,443 - INFO - Downloading 9 runs for Bronchiolitis Obliterans Syndrome...
+2026-02-09 13:59:52,067 - INFO - No species data available for Bronchiolitis Obliterans Syndrome
+2026-02-09 13:59:52,448 - INFO - Stats for Acquired Immunodeficiency Syndrome: 99 runs, 0 species, 0 genera
+2026-02-09 13:59:52,948 - INFO - Downloading 99 runs for Acquired Immunodeficiency Syndrome...
+2026-02-09 13:59:54,234 - INFO - No species data available for Acquired Immunodeficiency Syndrome
+2026-02-09 13:59:55,822 - INFO - Stats for Acromegaly: 11 runs, 0 species, 0 genera
+2026-02-09 13:59:56,099 - INFO - Downloading 11 runs for Acromegaly...
+2026-02-09 13:59:57,640 - INFO - No species data available for Acromegaly
+2026-02-09 13:59:57,918 - INFO - Stats for Myelodysplastic Syndromes: 15 runs, 0 species, 0 genera
+2026-02-09 13:59:59,012 - INFO - Downloading 15 runs for Myelodysplastic Syndromes...
+2026-02-09 13:59:59,437 - INFO - No species data available for Myelodysplastic Syndromes
+2026-02-09 13:59:59,791 - INFO - Stats for Myositis: 19 runs, 0 species, 0 genera
+2026-02-09 14:00:00,292 - INFO - Downloading 19 runs for Myositis...
+2026-02-09 14:00:01,029 - INFO - No species data available for Myositis
+2026-02-09 14:00:01,307 - INFO - Stats for Obsessive-Compulsive Disorder: 47 runs, 0 species, 0 genera
+2026-02-09 14:00:01,805 - INFO - Downloading 47 runs for Obsessive-Compulsive Disorder...
+2026-02-09 14:00:03,135 - INFO - No species data available for Obsessive-Compulsive Disorder
+2026-02-09 14:00:03,416 - INFO - Stats for Osteoarthritis: 40 runs, 0 species, 0 genera
+2026-02-09 14:00:03,912 - INFO - Downloading 40 runs for Osteoarthritis...
+2026-02-09 14:00:04,924 - INFO - No species data available for Osteoarthritis
+2026-02-09 14:00:05,202 - INFO - Stats for Periodontitis: 42 runs, 0 species, 0 genera
+2026-02-09 14:00:05,703 - INFO - Downloading 42 runs for Periodontitis...
+2026-02-09 14:00:06,727 - INFO - No species data available for Periodontitis
+2026-02-09 14:00:07,007 - INFO - Stats for Pneumonia: 28 runs, 0 species, 0 genera
+2026-02-09 14:00:07,506 - INFO - Downloading 28 runs for Pneumonia...
+2026-02-09 14:00:08,471 - INFO - No species data available for Pneumonia
+2026-02-09 14:00:08,752 - INFO - Stats for Leukemia: 21 runs, 0 species, 0 genera
+2026-02-09 14:00:09,249 - INFO - Downloading 21 runs for Leukemia...
+2026-02-09 14:00:10,465 - INFO - No species data available for Leukemia
+2026-02-09 14:00:11,748 - INFO - Stats for Keloid: 35 runs, 0 species, 0 genera
+2026-02-09 14:00:12,025 - INFO - Downloading 35 runs for Keloid...
+2026-02-09 14:00:12,779 - INFO - No species data available for Keloid
+2026-02-09 14:00:13,059 - INFO - Stats for Jaundice, Neonatal: 13 runs, 0 species, 0 genera
+2026-02-09 14:00:13,558 - INFO - Downloading 13 runs for Jaundice, Neonatal...
+2026-02-09 14:00:15,176 - INFO - No species data available for Jaundice, Neonatal
+2026-02-09 14:00:15,454 - INFO - Stats for Gastritis: 10 runs, 0 species, 0 genera
+2026-02-09 14:00:15,953 - INFO - Downloading 10 runs for Gastritis...
+2026-02-09 14:00:16,582 - INFO - No species data available for Gastritis
+2026-02-09 14:00:17,444 - INFO - Stats for Gout: 26 runs, 0 species, 0 genera
+2026-02-09 14:00:17,723 - INFO - Downloading 26 runs for Gout...
+2026-02-09 14:00:19,402 - INFO - No species data available for Gout
+2026-02-09 14:00:19,682 - INFO - Stats for Intestinal Pseudo-Obstruction: 49 runs, 0 species, 0 genera
+2026-02-09 14:00:20,178 - INFO - Downloading 49 runs for Intestinal Pseudo-Obstruction...
+2026-02-09 14:00:21,267 - INFO - No species data available for Intestinal Pseudo-Obstruction
+2026-02-09 14:00:21,316 - INFO - Summary report saved to /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases/summary/download_summary.json
+2026-02-09 14:00:21,521 - INFO - Reports generated successfully
+2026-02-09 14:00:21,564 - INFO - Download completed successfully!

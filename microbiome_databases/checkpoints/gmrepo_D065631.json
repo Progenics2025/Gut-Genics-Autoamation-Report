@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Rhinitis, Allergic",
+  "mesh_id": "D065631",
+  "total_runs": 95,
+  "downloaded_runs": 95,
+  "last_offset": 95,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:41.035808"
+}

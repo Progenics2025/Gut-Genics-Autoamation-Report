@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hepatitis C",
+  "mesh_id": "D006526",
+  "total_runs": 104,
+  "downloaded_runs": 104,
+  "last_offset": 104,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:26.853779"
+}

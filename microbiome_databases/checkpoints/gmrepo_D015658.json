@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "HIV Infections",
+  "mesh_id": "D015658",
+  "total_runs": 1000,
+  "downloaded_runs": 1000,
+  "last_offset": 1000,
+  "completed": true,
+  "timestamp": "2026-02-09T13:43:14.170119"
+}

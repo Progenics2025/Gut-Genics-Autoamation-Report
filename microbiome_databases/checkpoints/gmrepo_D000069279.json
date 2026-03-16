@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Drug Resistant Epilepsy",
+  "mesh_id": "D000069279",
+  "total_runs": 14,
+  "downloaded_runs": 14,
+  "last_offset": 14,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:48.327315"
+}

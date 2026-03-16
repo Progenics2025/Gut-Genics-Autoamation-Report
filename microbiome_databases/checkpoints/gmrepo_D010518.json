@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Periodontitis",
+  "mesh_id": "D010518",
+  "total_runs": 42,
+  "downloaded_runs": 42,
+  "last_offset": 42,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:06.727618"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Biliary Atresia",
+  "mesh_id": "D001656",
+  "total_runs": 117,
+  "downloaded_runs": 117,
+  "last_offset": 117,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:29.873964"
+}

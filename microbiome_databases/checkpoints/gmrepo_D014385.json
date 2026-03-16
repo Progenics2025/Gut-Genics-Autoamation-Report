@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Tuberculosis, Gastrointestinal",
+  "mesh_id": "D014385",
+  "total_runs": 12,
+  "downloaded_runs": 12,
+  "last_offset": 12,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:16.120056"
+}

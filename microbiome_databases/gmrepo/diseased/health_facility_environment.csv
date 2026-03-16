@@ -1,0 +1,2 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR30861085,PRJNA1167935,Health Facility Environment,D006272,Diseased,,Turkey,Middle East,,,,,,

@@ -1,0 +1,12 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR11722141,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,32.0,,,,,
+SRR11706098,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,41.0,,,,,
+SRR11722142,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,19.0,,,,,
+SRR11711954,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,40.0,,,,,
+SRR14630865,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,22.0,,,,,
+SRR14630862,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,25.0,,,,,
+SRR14630866,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,26.0,,,,,
+SRR14630867,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,21.0,,,,,
+SRR14630860,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,69.0,,,,,
+SRR14630864,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,34.0,,,,,
+SRR14630861,PRJNA608066,Amebiasis,D000562,Diseased,,India,Asia,11.0,,,,,

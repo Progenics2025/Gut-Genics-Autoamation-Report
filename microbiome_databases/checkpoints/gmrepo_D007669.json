@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Kidney Calculi",
+  "mesh_id": "D007669",
+  "total_runs": 147,
+  "downloaded_runs": 147,
+  "last_offset": 147,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:09.872305"
+}

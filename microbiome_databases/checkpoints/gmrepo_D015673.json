@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Fatigue Syndrome, Chronic",
+  "mesh_id": "D015673",
+  "total_runs": 302,
+  "downloaded_runs": 302,
+  "last_offset": 302,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:50.497512"
+}

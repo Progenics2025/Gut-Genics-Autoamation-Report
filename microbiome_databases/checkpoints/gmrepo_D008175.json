@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Lung Neoplasms",
+  "mesh_id": "D008175",
+  "total_runs": 168,
+  "downloaded_runs": 168,
+  "last_offset": 168,
+  "completed": true,
+  "timestamp": "2026-02-09T13:48:34.826502"
+}

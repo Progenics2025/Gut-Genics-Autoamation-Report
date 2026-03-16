@@ -1,0 +1,6 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR6966645,PRJNA449268,Colonic Polyps,D003111,Diseased,,China,Asia,62.0,,,,,
+SRR6966643,PRJNA449268,Colonic Polyps,D003111,Diseased,,China,Asia,78.0,,,,,
+SRR6966642,PRJNA449268,Colonic Polyps,D003111,Diseased,,China,Asia,80.0,,,,,
+SRR6966640,PRJNA449268,Colonic Polyps,D003111,Diseased,,China,Asia,71.0,,,,,
+SRR6966641,PRJNA449268,Colonic Polyps,D003111,Diseased,,China,Asia,69.0,,,,,

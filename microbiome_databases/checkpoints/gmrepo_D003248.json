@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Constipation",
+  "mesh_id": "D003248",
+  "total_runs": 221,
+  "downloaded_runs": 221,
+  "last_offset": 221,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:18.663316"
+}

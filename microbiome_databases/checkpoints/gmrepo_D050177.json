@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Overweight",
+  "mesh_id": "D050177",
+  "total_runs": 8,
+  "downloaded_runs": 8,
+  "last_offset": 8,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:08.776222"
+}

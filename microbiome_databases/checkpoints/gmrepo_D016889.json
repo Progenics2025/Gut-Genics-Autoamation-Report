@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Endometrial Neoplasms",
+  "mesh_id": "D016889",
+  "total_runs": 56,
+  "downloaded_runs": 56,
+  "last_offset": 56,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:42.232124"
+}

@@ -1,0 +1,5 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR17761851,PRJNA800662,Dry Eye Syndromes,D015352,Diseased,,United States,North America,,,,,,
+SRR17761853,PRJNA800662,Dry Eye Syndromes,D015352,Diseased,,United States,North America,,,,,,
+SRR17761852,PRJNA800662,Dry Eye Syndromes,D015352,Diseased,,United States,North America,,,,,,
+SRR17761850,PRJNA800662,Dry Eye Syndromes,D015352,Diseased,,United States,North America,,,,,,

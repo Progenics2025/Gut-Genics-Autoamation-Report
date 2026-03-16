@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Amyotrophic Lateral Sclerosis",
+  "mesh_id": "D000690",
+  "total_runs": 50,
+  "downloaded_runs": 50,
+  "last_offset": 50,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:12.386605"
+}

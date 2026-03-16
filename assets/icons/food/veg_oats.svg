@@ -1,0 +1,19 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Oats - bowl with oat flakes -->
+    <path fill="#e0c68c" d="M18,36c0-6,8-10,18-10s18,4,18,10c0,8-8,18-18,18S18,44,18,36Z"/>
+    <path fill="#d4a94a" d="M18,36c0-6,8-10,18-10s18,4,18,10"/>
+    <!-- Bowl -->
+    <path fill="#8d6e63" d="M14,36c0-2,2-4,4-4h36c2,0,4,2,4,4,0,10-10,22-22,22S14,46,14,36Z"/>
+    <path fill="#a1887f" d="M14,36c0-2,2-4,4-4h36c2,0,4,2,4,4"/>
+    <!-- Oat flakes on top -->
+    <ellipse cx="28" cy="32" rx="5" ry="3" fill="#f4d58d"/>
+    <ellipse cx="40" cy="30" rx="5" ry="3" fill="#f4d58d"/>
+    <ellipse cx="34" cy="34" rx="5" ry="3" fill="#f4d58d"/>
+    <ellipse cx="24" cy="28" rx="4" ry="2" fill="#f9e6a0"/>
+    <ellipse cx="44" cy="28" rx="4" ry="2" fill="#f9e6a0"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" d="M14,36c0-2,2-4,4-4h36c2,0,4,2,4,4,0,10-10,22-22,22S14,46,14,36Z"/>
+  </g>
+</svg>

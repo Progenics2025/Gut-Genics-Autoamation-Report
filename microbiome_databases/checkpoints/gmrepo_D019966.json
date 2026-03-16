@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Substance-Related Disorders",
+  "mesh_id": "D019966",
+  "total_runs": 36,
+  "downloaded_runs": 36,
+  "last_offset": 36,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:08.123529"
+}

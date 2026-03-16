@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Scleritis",
+  "mesh_id": "D015423",
+  "total_runs": 16,
+  "downloaded_runs": 16,
+  "last_offset": 16,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:31.318390"
+}

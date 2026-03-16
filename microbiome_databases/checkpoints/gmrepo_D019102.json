@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Infant, Very Low Birth Weight",
+  "mesh_id": "D019102",
+  "total_runs": 132,
+  "downloaded_runs": 132,
+  "last_offset": 132,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:25.226257"
+}

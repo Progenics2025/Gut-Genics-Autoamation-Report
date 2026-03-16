@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "IgA Vasculitis",
+  "mesh_id": "D011695",
+  "total_runs": 34,
+  "downloaded_runs": 34,
+  "last_offset": 34,
+  "completed": true,
+  "timestamp": "2026-02-09T13:58:46.635183"
+}

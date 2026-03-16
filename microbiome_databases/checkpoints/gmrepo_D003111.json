@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Colonic Polyps",
+  "mesh_id": "D003111",
+  "total_runs": 5,
+  "downloaded_runs": 5,
+  "last_offset": 5,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:19.486719"
+}

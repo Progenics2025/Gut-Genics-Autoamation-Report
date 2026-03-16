@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Adenomatous Polyposis Coli",
+  "mesh_id": "D011125",
+  "total_runs": 165,
+  "downloaded_runs": 165,
+  "last_offset": 165,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:51.277213"
+}

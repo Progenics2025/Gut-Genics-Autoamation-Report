@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Bronchiolitis, Viral",
+  "mesh_id": "D001990",
+  "total_runs": 46,
+  "downloaded_runs": 46,
+  "last_offset": 46,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:21.564997"
+}

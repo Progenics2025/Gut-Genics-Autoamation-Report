@@ -1,0 +1,13 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR15060230,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060233,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060229,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060241,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060234,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060235,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060237,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060236,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060232,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060240,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060231,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,
+SRR15060238,PRJNA743795,"Tuberculosis, Gastrointestinal",D014385,Diseased,,China,Asia,,,,,,

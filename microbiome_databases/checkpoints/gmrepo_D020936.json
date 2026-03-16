@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Epilepsy, Benign Neonatal",
+  "mesh_id": "D020936",
+  "total_runs": 31,
+  "downloaded_runs": 31,
+  "last_offset": 31,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:15.105977"
+}

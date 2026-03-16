@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Sleep Initiation and Maintenance Disorders",
+  "mesh_id": "D007319",
+  "total_runs": 64,
+  "downloaded_runs": 64,
+  "last_offset": 64,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:53.623439"
+}

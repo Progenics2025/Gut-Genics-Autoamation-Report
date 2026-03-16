@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Peptic Ulcer",
+  "mesh_id": "D010437",
+  "total_runs": 64,
+  "downloaded_runs": 64,
+  "last_offset": 64,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:02.604848"
+}

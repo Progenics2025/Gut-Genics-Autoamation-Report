@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pituitary ACTH Hypersecretion",
+  "mesh_id": "D047748",
+  "total_runs": 27,
+  "downloaded_runs": 27,
+  "last_offset": 27,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:40.195460"
+}

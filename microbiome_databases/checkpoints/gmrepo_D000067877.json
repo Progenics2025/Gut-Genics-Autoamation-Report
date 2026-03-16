@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Autism Spectrum Disorder",
+  "mesh_id": "D000067877",
+  "total_runs": 424,
+  "downloaded_runs": 424,
+  "last_offset": 424,
+  "completed": true,
+  "timestamp": "2026-02-09T13:41:36.096773"
+}

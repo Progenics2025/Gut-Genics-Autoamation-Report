@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pneumonia",
+  "mesh_id": "D011014",
+  "total_runs": 28,
+  "downloaded_runs": 28,
+  "last_offset": 28,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:08.471742"
+}

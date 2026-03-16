@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Urolithiasis",
+  "mesh_id": "D052878",
+  "total_runs": 5,
+  "downloaded_runs": 5,
+  "last_offset": 5,
+  "completed": true,
+  "timestamp": "2026-02-09T13:52:50.671018"
+}

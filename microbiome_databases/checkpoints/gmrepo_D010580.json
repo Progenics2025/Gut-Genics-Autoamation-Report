@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Peutz-Jeghers Syndrome",
+  "mesh_id": "D010580",
+  "total_runs": 331,
+  "downloaded_runs": 331,
+  "last_offset": 331,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:43.174863"
+}

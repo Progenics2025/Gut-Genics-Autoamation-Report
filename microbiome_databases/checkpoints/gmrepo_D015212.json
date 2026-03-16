@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Inflammatory Bowel Diseases",
+  "mesh_id": "D015212",
+  "total_runs": 1300,
+  "downloaded_runs": 1300,
+  "last_offset": 1300,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:14.353011"
+}

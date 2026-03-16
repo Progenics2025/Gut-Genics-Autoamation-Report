@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Health Facility Size",
+  "mesh_id": "D006276",
+  "total_runs": 1,
+  "downloaded_runs": 1,
+  "last_offset": 1,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:19.093511"
+}

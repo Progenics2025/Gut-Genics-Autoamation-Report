@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Cerebral Hemorrhage",
+  "mesh_id": "D002543",
+  "total_runs": 31,
+  "downloaded_runs": 31,
+  "last_offset": 31,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:29.111370"
+}

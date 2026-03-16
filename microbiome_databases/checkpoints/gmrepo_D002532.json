@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Intracranial Aneurysm",
+  "mesh_id": "D002532",
+  "total_runs": 148,
+  "downloaded_runs": 148,
+  "last_offset": 148,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:27.345013"
+}

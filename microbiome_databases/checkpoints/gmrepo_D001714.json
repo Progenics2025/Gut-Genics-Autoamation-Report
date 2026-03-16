@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Bipolar Disorder",
+  "mesh_id": "D001714",
+  "total_runs": 72,
+  "downloaded_runs": 72,
+  "last_offset": 72,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:44.755330"
+}

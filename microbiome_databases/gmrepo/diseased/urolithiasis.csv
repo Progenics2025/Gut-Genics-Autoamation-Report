@@ -1,0 +1,6 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR14710650,PRJNA734379,Urolithiasis,D052878,Diseased,,China,Asia,,,,,,
+SRR14710636,PRJNA734379,Urolithiasis,D052878,Diseased,,China,Asia,,,,,,
+SRR14710638,PRJNA734379,Urolithiasis,D052878,Diseased,,China,Asia,,,,,,
+SRR14710649,PRJNA734379,Urolithiasis,D052878,Diseased,,China,Asia,,,,,,
+SRR14710637,PRJNA734379,Urolithiasis,D052878,Diseased,,China,Asia,,,,,,

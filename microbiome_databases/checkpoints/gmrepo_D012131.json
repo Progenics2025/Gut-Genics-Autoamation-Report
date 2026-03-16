@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Respiratory Insufficiency",
+  "mesh_id": "D012131",
+  "total_runs": 171,
+  "downloaded_runs": 171,
+  "last_offset": 171,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:18.352543"
+}

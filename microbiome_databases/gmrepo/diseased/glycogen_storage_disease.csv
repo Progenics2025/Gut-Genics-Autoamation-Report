@@ -1,0 +1,10 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR11410489,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410471,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410470,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410488,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410477,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410472,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410474,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410473,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,
+SRR11410475,PRJNA614988,Glycogen Storage Disease,D006008,Diseased,,Italy,Europe,,,,,,

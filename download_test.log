@@ -1,0 +1,36 @@
+2026-02-09 12:37:44,635 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:37:44,635 - INFO - Starting download for 1 phenotypes...
+2026-02-09 12:37:44,635 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:37:44,635 - INFO - Downloading data for Liver Cirrhosis (D008103)...
+2026-02-09 12:37:45,854 - INFO - Downloading 837 runs for Liver Cirrhosis...
+Downloading Liver Cirrhosis:   0%|          | 0/837 [00:00<?, ?it/s]Downloading Liver Cirrhosis:  12%|█▏        | 100/837 [00:00<00:05, 142.91it/s]Downloading Liver Cirrhosis:  24%|██▍       | 200/837 [00:01<00:03, 184.57it/s]Downloading Liver Cirrhosis:  36%|███▌      | 300/837 [00:01<00:02, 192.15it/s]Downloading Liver Cirrhosis:  48%|████▊     | 400/837 [00:03<00:03, 115.22it/s]Downloading Liver Cirrhosis:  60%|█████▉    | 500/837 [00:03<00:02, 123.82it/s]Downloading Liver Cirrhosis:  72%|███████▏  | 600/837 [00:04<00:01, 147.26it/s]Downloading Liver Cirrhosis:  84%|████████▎ | 700/837 [00:04<00:00, 161.25it/s]Downloading Liver Cirrhosis:  96%|█████████▌| 800/837 [00:05<00:00, 171.98it/s]Downloading Liver Cirrhosis: 100%|██████████| 837/837 [00:05<00:00, 144.30it/s]Downloading Liver Cirrhosis: 100%|██████████| 837/837 [00:05<00:00, 147.98it/s]
+/home/progenics-bioinfo/GUT Genics Report Automation/microbiome_database_downloader.py:360: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return pd.concat(all_runs, ignore_index=True)
+2026-02-09 12:37:53,118 - WARNING - Request failed (attempt 1): Expecting value: line 1 column 1 (char 0). Retrying in 0.5s...
+2026-02-09 12:37:53,898 - WARNING - Request failed (attempt 2): Expecting value: line 1 column 1 (char 0). Retrying in 1.0s...
+2026-02-09 12:37:55,173 - WARNING - Request failed (attempt 3): Expecting value: line 1 column 1 (char 0). Retrying in 2.0s...
+2026-02-09 12:37:57,174 - ERROR - Failed to fetch getAssociatedSpeciesByMeshID/ after 3 attempts
+2026-02-09 12:37:57,454 - WARNING - Request failed (attempt 1): Expecting value: line 1 column 1 (char 0). Retrying in 0.5s...
+2026-02-09 12:37:58,234 - WARNING - Request failed (attempt 2): Expecting value: line 1 column 1 (char 0). Retrying in 1.0s...
+2026-02-09 12:38:00,319 - WARNING - Request failed (attempt 3): Expecting value: line 1 column 1 (char 0). Retrying in 2.0s...
+2026-02-09 12:38:02,319 - ERROR - Failed to fetch getAssociatedGeneraByMeshID/ after 3 attempts
+2026-02-09 12:38:02,321 - INFO - Summary report saved to /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases/summary/download_summary.json
+2026-02-09 12:38:02,327 - INFO - Reports generated successfully
+2026-02-09 12:38:02,328 - INFO - Download completed successfully!
+
+============================================================
+DOWNLOAD STATISTICS
+============================================================
+
+Total Samples: 837
+  Healthy: 0
+  Diseased: 837
+
+By Region:
+  North America: 768
+  Asia: 69
+
+By Disease:
+  Liver Cirrhosis: 837
+
+============================================================

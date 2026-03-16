@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Cholelithiasis",
+  "mesh_id": "D002769",
+  "total_runs": 42,
+  "downloaded_runs": 42,
+  "last_offset": 42,
+  "completed": true,
+  "timestamp": "2026-02-09T13:48:15.462726"
+}

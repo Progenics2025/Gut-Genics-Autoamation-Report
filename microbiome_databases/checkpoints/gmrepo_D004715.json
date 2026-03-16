@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Endometriosis",
+  "mesh_id": "D004715",
+  "total_runs": 28,
+  "downloaded_runs": 28,
+  "last_offset": 28,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:38.492892"
+}

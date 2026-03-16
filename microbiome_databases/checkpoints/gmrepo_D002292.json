@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Carcinoma, Renal Cell",
+  "mesh_id": "D002292",
+  "total_runs": 51,
+  "downloaded_runs": 51,
+  "last_offset": 51,
+  "completed": true,
+  "timestamp": "2026-02-09T13:43:03.691980"
+}

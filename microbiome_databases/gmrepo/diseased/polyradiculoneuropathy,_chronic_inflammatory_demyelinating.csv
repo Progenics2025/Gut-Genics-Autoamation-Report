@@ -1,0 +1,7 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+ERR4832981,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,59.0,,,,,
+ERR4832987,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,65.0,,,,,
+ERR4832970,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,60.0,,,,,
+ERR4833031,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,66.0,,,,,
+ERR4833003,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,65.0,,,,,
+ERR4833027,PRJEB41297,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",D020277,Diseased,,Germany,Europe,28.0,,,,,

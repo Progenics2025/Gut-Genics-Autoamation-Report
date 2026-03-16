@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Polyendocrinopathies, Autoimmune",
+  "mesh_id": "D016884",
+  "total_runs": 15,
+  "downloaded_runs": 15,
+  "last_offset": 15,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:13.194858"
+}

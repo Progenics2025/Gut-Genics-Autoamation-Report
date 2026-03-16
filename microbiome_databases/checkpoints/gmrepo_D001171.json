@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Arthritis, Juvenile",
+  "mesh_id": "D001171",
+  "total_runs": 85,
+  "downloaded_runs": 85,
+  "last_offset": 85,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:53.863032"
+}

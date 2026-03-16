@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Nephrotic Syndrome",
+  "mesh_id": "D009404",
+  "total_runs": 26,
+  "downloaded_runs": 26,
+  "last_offset": 26,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:46.745386"
+}

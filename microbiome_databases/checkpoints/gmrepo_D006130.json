@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Growth Disorders",
+  "mesh_id": "D006130",
+  "total_runs": 215,
+  "downloaded_runs": 215,
+  "last_offset": 215,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:58.735871"
+}

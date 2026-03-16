@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Diarrhea",
+  "mesh_id": "D003967",
+  "total_runs": 1578,
+  "downloaded_runs": 1578,
+  "last_offset": 1578,
+  "completed": true,
+  "timestamp": "2026-02-09T13:43:01.628667"
+}

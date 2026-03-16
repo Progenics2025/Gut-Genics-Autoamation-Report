@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Metabolic Syndrome",
+  "mesh_id": "D024821",
+  "total_runs": 277,
+  "downloaded_runs": 277,
+  "last_offset": 277,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:40.971507"
+}

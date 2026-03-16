@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Epidermolysis Bullosa Dystrophica",
+  "mesh_id": "D016108",
+  "total_runs": 17,
+  "downloaded_runs": 17,
+  "last_offset": 17,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:24.580148"
+}

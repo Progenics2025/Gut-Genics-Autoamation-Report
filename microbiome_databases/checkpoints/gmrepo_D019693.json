@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hepatitis, Autoimmune",
+  "mesh_id": "D019693",
+  "total_runs": 52,
+  "downloaded_runs": 52,
+  "last_offset": 52,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:35.736989"
+}

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Feature Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #5568d3;
+        }
+
+        #console {
+            background: #1e1e1e;
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            max-height: 300px;
+            overflow-y: auto;
+            margin-top: 20px;
+        }
+
+        .personalized-diet-summary {
+            margin-top: 30px;
+        }
+
+        .diet-summary-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        .diet-recommendations-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .recommendation-card {
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .recommendation-card h4 {
+            margin-top: 0;
+        }
+
+        .recommendation-card ul {
+            margin: 10px 0;
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="test-section">
+        <h1>🧪 Diet Personalization Feature Test</h1>
+        <p>This page tests ONLY the diet personalization feature.</p>
+
+        <input type="file" id="excelUpload" accept=".xlsx,.xls,.csv" style="display: none;">
+        <button onclick="document.getElementById('excelUpload').click()">📁 Upload Test File (TEST_DIET.csv)</button>
+
+        <div id="console"></div>
+    </div>
+
+    <!-- Diet Display Section -->
+    <div class="personalized-diet-summary" id="personalizedDietSection" style="display: none;">
+        <div class="diet-summary-header">
+            <h3 style="margin: 0 0 10px 0; font-size: 24px;" id="dietPlanTitle">Personalized Gut Restoration Plan</h3>
+            <p style="margin: 0; opacity: 0.95; font-size: 15px;" id="dietPlanObjective">Your customized nutrition
+                protocol based on microbiome analysis.</p>
+        </div>
+
+        <div class="diet-recommendations-grid">
+            <div class="recommendation-card" style="background: #e8f5e9; border-left: 5px solid #4caf50;">
+                <h4 style="color: #2e7d32;">✅ Foods to Increase</h4>
+                <ul id="foodsToIncrease">
+                    <li>Loading...</li>
+                </ul>
+            </div>
+
+            <div class="recommendation-card" style="background: #fff3e0; border-left: 5px solid #ff9800;">
+                <h4 style="color: #e65100;">⚠️ Foods to Limit/Avoid</h4>
+                <ul id="foodsToLimit">
+                    <li>Loading...</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="recommendation-card"
+            style="background: #f3e5f5; border-left: 5px solid #9c27b0; margin-bottom: 30px;">
+            <h4 style="color: #6a1b9a;">💊 Recommended Supplements</h4>
+            <ul id="supplementsList">
+                <li>Loading...</li>
+            </ul>
+        </div>
+
+        <div class="recommendation-card"
+            style="background: #e0f2f1; border-left: 5px solid #009688; margin-bottom: 30px;">
+            <h4 style="color: #00695c;">🍽️ Sample Daily Meal Plan</h4>
+            <div id="mealPlanList">
+                Loading...
+            </div>
+        </div>
+
+        <div class="recommendation-card" style="background: #e3f2fd; border-left: 5px solid #2196f3;">
+            <h4 style="color: #1565c0;">🧘 Lifestyle Recommendations</h4>
+            <ul id="lifestyleList">
+                <li>Loading...</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const consoleDiv = document.getElementById('console');
+
+        function log(message, type = 'info') {
+            const timestamp = new Date().toLocaleTimeString();
+            const color = type === 'error' ? '#ff5555' : type === 'success' ? '#50fa7b' : '#00ff00';
+            consoleDiv.innerHTML += `<div style="color: ${color}">[${timestamp}] ${message}</div>`;
+            consoleDiv.scrollTop = consoleDiv.scrollHeight;
+            console.log(message);
+        }
+
+        // Excel Upload Handler
+        document.getElementById('excelUpload').addEventListener('change', function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            log(`📁 File selected: ${file.name}`);
+            const reader = new FileReader();
+
+            reader.onload = function (e) {
+                try {
+                    log('📖 Reading file...');
+                    const data = new Uint8Array(e.target.result);
+                    const workbook = XLSX.read(data, { type: 'array' });
+
+                    log(`✅ Workbook loaded. Sheets: ${workbook.SheetNames.join(', ')}`);
+
+                    const sheetName = workbook.SheetNames[0];
+                    const worksheet = workbook.Sheets[sheetName];
+                    const jsonData = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
+
+                    log(`📊 Rows found: ${jsonData.length}`);
+
+                    // Create dataMap
+                    const dataMap = {};
+                    jsonData.forEach((row, index) => {
+                        if (index === 0) return; // Skip header
+                        let key = row[0];
+                        let value = row[1];
+                        if (key && value !== undefined) {
+                            if (typeof key === 'string') key = key.replace(/^\uFEFF/, '').trim();
+                            if (typeof value === 'string') value = value.trim();
+                            dataMap[key] = value;
+                        }
+                    });
+
+                    log(`🗂️ DataMap created with ${Object.keys(dataMap).length} keys`);
+
+                    // Check for PartH fields
+                    const partHKeys = Object.keys(dataMap).filter(k => k.startsWith('PartH'));
+                    log(`🍽️ PartH fields found: ${partHKeys.length}`);
+
+                    if (partHKeys.length > 0) {
+                        log(`🍽️ PartH fields: ${partHKeys.join(', ')}`, 'success');
+                        partHKeys.forEach(key => {
+                            log(`  - ${key}: "${dataMap[key].substring(0, 50)}..."`, 'success');
+                        });
+                    } else {
+                        log('⚠️ No PartH fields found!', 'error');
+                    }
+
+                    // Update diet section
+                    updatePersonalizedDiet(dataMap);
+
+                } catch (error) {
+                    log(`❌ Error: ${error.message}`, 'error');
+                    console.error(error);
+                }
+            };
+
+            reader.readAsArrayBuffer(file);
+        });
+
+        // Update Diet Function
+        function updatePersonalizedDiet(dataMap) {
+            log('🍽️ updatePersonalizedDiet() called');
+
+            if (!dataMap) {
+                log('⚠️ No dataMap provided', 'error');
+                return;
+            }
+
+            const hasCustomDiet = dataMap['PartH_Diet_Title'] || dataMap['PartH_Foods_Increase'];
+            log(`🔍 Has custom diet data: ${hasCustomDiet}`);
+
+            if (!hasCustomDiet) {
+                log('ℹ️ No custom diet data found, skipping update');
+                return;
+            }
+
+            const section = document.getElementById('personalizedDietSection');
+            if (section) {
+                section.style.display = 'block';
+                log('✅ Personalized section made visible', 'success');
+            }
+
+            // Update Title
+            if (dataMap['PartH_Diet_Title']) {
+                document.getElementById('dietPlanTitle').textContent = dataMap['PartH_Diet_Title'];
+                log(`✅ Title updated: ${dataMap['PartH_Diet_Title']}`, 'success');
+            }
+
+            // Update Objective
+            if (dataMap['PartH_Diet_Objective']) {
+                document.getElementById('dietPlanObjective').textContent = dataMap['PartH_Diet_Objective'];
+                log('✅ Objective updated', 'success');
+            }
+
+            // Foods to Increase
+            if (dataMap['PartH_Foods_Increase']) {
+                const foods = dataMap['PartH_Foods_Increase'].split('|');
+                document.getElementById('foodsToIncrease').innerHTML =
+                    foods.map(f => `<li>${f.trim()}</li>`).join('');
+                log(`✅ Foods to increase: ${foods.length} items`, 'success');
+            }
+
+            // Foods to Limit
+            if (dataMap['PartH_Foods_Limit']) {
+                const foods = dataMap['PartH_Foods_Limit'].split('|');
+                document.getElementById('foodsToLimit').innerHTML =
+                    foods.map(f => `<li>${f.trim()}</li>`).join('');
+                log(`✅ Foods to limit: ${foods.length} items`, 'success');
+            }
+
+            // Supplements
+            if (dataMap['PartH_Supplements']) {
+                const supps = dataMap['PartH_Supplements'].split('|');
+                document.getElementById('supplementsList').innerHTML =
+                    supps.map(s => `<li>${s.trim()}</li>`).join('');
+                log(`✅ Supplements: ${supps.length} items`, 'success');
+            }
+
+            // Meal Plan
+            if (dataMap['PartH_Meal_Plan']) {
+                const meals = dataMap['PartH_Meal_Plan'].split('|');
+                document.getElementById('mealPlanList').innerHTML = meals.map(meal => {
+                    const parts = meal.trim().split(':');
+                    if (parts.length === 2) {
+                        return `<p style="margin: 8px 0;"><strong style="color: #00796b;">${parts[0]}:</strong> ${parts[1]}</p>`;
+                    }
+                    return `<p style="margin: 8px 0;">${meal.trim()}</p>`;
+                }).join('');
+                log(`✅ Meal plan: ${meals.length} meals`, 'success');
+            }
+
+            // Lifestyle
+            if (dataMap['PartH_Lifestyle']) {
+                const lifestyle = dataMap['PartH_Lifestyle'].split('|');
+                document.getElementById('lifestyleList').innerHTML =
+                    lifestyle.map(i => `<li>${i.trim()}</li>`).join('');
+                log(`✅ Lifestyle: ${lifestyle.length} items`, 'success');
+            }
+
+            log('🎉 All updates completed successfully!', 'success');
+        }
+
+        log('✅ Test page loaded. Upload TEST_DIET.csv to test!', 'success');
+    </script>
+</body>
+
+</html>

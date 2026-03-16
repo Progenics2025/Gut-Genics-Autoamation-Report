@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Purpura, Thrombocytopenic, Idiopathic",
+  "mesh_id": "D016553",
+  "total_runs": 74,
+  "downloaded_runs": 74,
+  "last_offset": 74,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:34.041347"
+}

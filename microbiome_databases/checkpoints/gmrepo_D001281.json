@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Atrial Fibrillation",
+  "mesh_id": "D001281",
+  "total_runs": 172,
+  "downloaded_runs": 172,
+  "last_offset": 172,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:38.624736"
+}

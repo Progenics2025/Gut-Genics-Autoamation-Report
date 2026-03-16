@@ -1,0 +1,14 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Bucket -->
+    <path fill="#EF4444" d="M20 30l4 32h24l4-32H20z"/>
+    <path fill="#FCA5A5" d="M20 30h32v4H20z"/>
+    <!-- Fried Chicken pieces sticking out -->
+    <path fill="#D97706" d="M25 15c-3 0-5 3-5 7s2 10 7 10 8-5 8-10-3-7-10-7z"/>
+    <path fill="#D97706" d="M47 18c3 0 5 3 5 7s-2 10-7 10-8-5-8-10 3-7 10-7z"/>
+    <path fill="#F59E0B" d="M36 10c4 0 7 4 7 10s-3 12-10 12-10-5-10-12 3-10 13-10z"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" d="M20 30l4 32h24l4-32H20zM20 30h32v4H20zM25 15c-3 0-5 3-5 7s2 10 7 10 8-5 8-10-3-7-10-7zm22 3c3 0 5 3 5 7s-2 10-7 10-8-5-8-10 3-7 10-7z"/>
+  </g>
+</svg>

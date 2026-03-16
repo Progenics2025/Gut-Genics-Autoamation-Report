@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Health Facility Moving",
+  "mesh_id": "D006274",
+  "total_runs": 1,
+  "downloaded_runs": 1,
+  "last_offset": 1,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:55.764602"
+}

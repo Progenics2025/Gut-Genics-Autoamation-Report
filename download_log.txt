@@ -1,0 +1,30 @@
+2026-02-09 12:36:57,697 - INFO - Created directory structure at /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:57,697 - INFO - Starting download for 8 phenotypes...
+2026-02-09 12:36:57,697 - INFO - Output directory: /home/progenics-bioinfo/GUT Genics Report Automation/microbiome_databases
+2026-02-09 12:36:57,697 - INFO - Downloading data for Health (D006262)...
+2026-02-09 12:36:59,501 - WARNING - No runs found for Health (D006262)
+2026-02-09 12:36:59,502 - WARNING - No data found for Health
+2026-02-09 12:36:59,503 - INFO - Downloading data for Inflammatory Bowel Disease (D015212)...
+2026-02-09 12:36:59,864 - WARNING - No runs found for Inflammatory Bowel Disease (D015212)
+2026-02-09 12:36:59,865 - WARNING - No data found for Inflammatory Bowel Disease
+2026-02-09 12:36:59,865 - INFO - Downloading data for Crohn's Disease (D003424)...
+2026-02-09 12:37:00,377 - WARNING - No runs found for Crohn's Disease (D003424)
+2026-02-09 12:37:00,377 - WARNING - No data found for Crohn's Disease
+2026-02-09 12:37:00,377 - INFO - Downloading data for Ulcerative Colitis (D003093)...
+2026-02-09 12:37:00,864 - WARNING - No runs found for Ulcerative Colitis (D003093)
+2026-02-09 12:37:00,864 - WARNING - No data found for Ulcerative Colitis
+2026-02-09 12:37:00,864 - INFO - Downloading data for Type 2 Diabetes (D003924)...
+2026-02-09 12:37:01,365 - WARNING - No runs found for Type 2 Diabetes (D003924)
+2026-02-09 12:37:01,365 - WARNING - No data found for Type 2 Diabetes
+2026-02-09 12:37:01,366 - INFO - Downloading data for Obesity (D009765)...
+2026-02-09 12:37:01,869 - WARNING - No runs found for Obesity (D009765)
+2026-02-09 12:37:01,869 - WARNING - No data found for Obesity
+2026-02-09 12:37:01,870 - INFO - Downloading data for Colorectal Cancer (D015179)...
+2026-02-09 12:37:02,370 - WARNING - No runs found for Colorectal Cancer (D015179)
+2026-02-09 12:37:02,370 - WARNING - No data found for Colorectal Cancer
+2026-02-09 12:37:02,370 - INFO - Downloading data for Liver Cirrhosis (D008103)...
+2026-02-09 12:37:02,868 - WARNING - No runs found for Liver Cirrhosis (D008103)
+2026-02-09 12:37:02,869 - WARNING - No data found for Liver Cirrhosis
+2026-02-09 12:37:02,869 - WARNING - No samples to generate reports from
+2026-02-09 12:37:02,869 - INFO - Download completed successfully!
+No samples downloaded yet.

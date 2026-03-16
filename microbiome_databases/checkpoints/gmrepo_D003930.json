@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Diabetic Retinopathy",
+  "mesh_id": "D003930",
+  "total_runs": 188,
+  "downloaded_runs": 188,
+  "last_offset": 188,
+  "completed": true,
+  "timestamp": "2026-02-09T13:48:59.857996"
+}

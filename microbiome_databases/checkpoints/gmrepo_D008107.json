@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Liver Diseases",
+  "mesh_id": "D008107",
+  "total_runs": 256,
+  "downloaded_runs": 256,
+  "last_offset": 256,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:48.907898"
+}

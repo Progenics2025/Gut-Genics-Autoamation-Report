@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Liver Cirrhosis",
+  "mesh_id": "D008103",
+  "total_runs": 837,
+  "downloaded_runs": 837,
+  "last_offset": 837,
+  "completed": true,
+  "timestamp": "2026-02-09T12:38:02.320311"
+}

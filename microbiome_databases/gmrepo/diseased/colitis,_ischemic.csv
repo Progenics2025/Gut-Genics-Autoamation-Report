@@ -1,0 +1,5 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR21721059,PRJNA884507,"Colitis, Ischemic",D017091,Diseased,,South Korea,Asia,,,,,,
+SRR21721042,PRJNA884507,"Colitis, Ischemic",D017091,Diseased,,South Korea,Asia,,,,,,
+SRR21721041,PRJNA884507,"Colitis, Ischemic",D017091,Diseased,,South Korea,Asia,,,,,,
+SRR21721043,PRJNA884507,"Colitis, Ischemic",D017091,Diseased,,South Korea,Asia,,,,,,

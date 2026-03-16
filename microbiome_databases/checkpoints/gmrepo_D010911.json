@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pituitary Neoplasms",
+  "mesh_id": "D010911",
+  "total_runs": 54,
+  "downloaded_runs": 54,
+  "last_offset": 54,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:48.345015"
+}

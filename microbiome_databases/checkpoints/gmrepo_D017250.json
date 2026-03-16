@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Caliciviridae Infections",
+  "mesh_id": "D017250",
+  "total_runs": 75,
+  "downloaded_runs": 75,
+  "last_offset": 75,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:31.246724"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Jaundice, Neonatal",
+  "mesh_id": "D007567",
+  "total_runs": 13,
+  "downloaded_runs": 13,
+  "last_offset": 13,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:15.176355"
+}

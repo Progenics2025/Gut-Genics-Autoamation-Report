@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Diabetes, Gestational",
+  "mesh_id": "D016640",
+  "total_runs": 1123,
+  "downloaded_runs": 1123,
+  "last_offset": 1123,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:07.692102"
+}

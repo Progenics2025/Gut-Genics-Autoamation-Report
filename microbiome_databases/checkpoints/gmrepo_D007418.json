@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Intestinal Pseudo-Obstruction",
+  "mesh_id": "D007418",
+  "total_runs": 49,
+  "downloaded_runs": 49,
+  "last_offset": 49,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:21.267219"
+}

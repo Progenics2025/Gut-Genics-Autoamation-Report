@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Escherichia coli Infections",
+  "mesh_id": "D004927",
+  "total_runs": 48,
+  "downloaded_runs": 48,
+  "last_offset": 48,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:42.263341"
+}

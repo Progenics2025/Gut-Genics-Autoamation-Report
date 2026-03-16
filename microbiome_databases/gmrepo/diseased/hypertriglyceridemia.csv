@@ -1,0 +1,9 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR24079612,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079608,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079614,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079615,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079607,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079610,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079609,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,
+SRR24079613,PRJNA950569,Hypertriglyceridemia,D015228,Diseased,,China,Asia,,,,,,

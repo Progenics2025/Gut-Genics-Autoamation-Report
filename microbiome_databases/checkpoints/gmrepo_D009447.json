@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Neuroblastoma",
+  "mesh_id": "D009447",
+  "total_runs": 95,
+  "downloaded_runs": 95,
+  "last_offset": 95,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:02.675845"
+}

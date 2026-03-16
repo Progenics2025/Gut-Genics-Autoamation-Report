@@ -1,0 +1,57 @@
+Type,Identifier,Value,Element,Element ID,Section,Description
+Data Field,sample-id,,input,,Unknown Section,Sample/Report ID
+Data Field,patient-name,Mr. K. Srinivasa Prasad,span,,Unknown Section,Patient name
+Data Field,patient-age,46 Years,span,,Unknown Section,Patient age
+Data Field,patient-gender,Male,span,,Unknown Section,Patient gender
+Data Field,report-date,18/06/2025,span,,Unknown Section,Report generation date
+Data Field,PatientName,Sai phanendra kaza,span,,Unknown Section,Patient full name
+Data Field,Ratio_FB_Value,0.233,strong,,7. Microbiome Ratios,Firmicutes/Bacteroidetes ratio value
+Data Field,Ratio_PA_Value,0.988,strong,,7. Microbiome Ratios,Proteobacteria/Actinobacteria ratio value
+Data Field,Ratio_PB_Value,0.457,strong,,7. Microbiome Ratios,Prevotella/Bacteroides ratio value
+Data Field,PartE_Dysbiosis_Index,--,p,dysbiosisIndexValue,Part E - Clinical Analysis,Clinical dysbiosis index score
+Data Field,PartE_Shannon_Index,--,p,shannonIndexValue,Part E - Clinical Analysis,Clinical Shannon diversity value
+Data Field,PartE_Table_Richness,--,td,tableRichnessVal,Part E - Clinical Analysis,Bacterial richness (OTU count)
+Data Field,PartE_Table_PathogenLoad,--,td,tablePathogenVal,Part E - Clinical Analysis,Pathogenic load percentage
+Data Field,PartE_Table_SCFA,--,td,tableSCFAVal,Part E - Clinical Analysis,Short-chain fatty acid producer abundance
+Data Field,PartE_Table_Ratio,--,td,tableRatioVal,Part E - Clinical Analysis,Beneficial/Pathogenic bacteria ratio
+Chart,familyDistributionChart,Chart.js (Canvas),Chart.js,familyDistributionChart,3. Family Distribution,Family-level bacterial distribution
+Chart,healthyComparisonChart,Chart.js (Canvas),Chart.js,healthyComparisonChart,4. Your Gut Microbes with Healthy Microbes Baseline,Gut microbes vs healthy baseline
+Chart,beneficialHarmfulChart,Chart.js (Canvas),Chart.js,beneficialHarmfulChart,5. Key Beneficial and Harmful Microbes,Beneficial vs harmful bacteria ratio
+Chart,ratioFBChart,Chart.js (Canvas),Chart.js,ratioFBChart,7. Microbiome Ratios,Firmicutes/Bacteroidetes ratio
+Chart,ratioPAChart,Chart.js (Canvas),Chart.js,ratioPAChart,7. Microbiome Ratios,Proteobacteria/Actinobacteria ratio
+Chart,ratioPBChart,Chart.js (Canvas),Chart.js,ratioPBChart,7. Microbiome Ratios,Prevotella/Bacteroides ratio
+Chart,acetateChart,Chart.js (Canvas),Chart.js,acetateChart,1. Short Chain Fatty Acids (SCFA),Acetate production levels
+Chart,propionateChart,Chart.js (Canvas),Chart.js,propionateChart,1. Short Chain Fatty Acids (SCFA),Propionate production levels
+Chart,butyrateChart,Chart.js (Canvas),Chart.js,butyrateChart,1. Short Chain Fatty Acids (SCFA),Butyrate production levels
+Chart,vitaminB1Chart,Chart.js (Canvas),Chart.js,vitaminB1Chart,2. Vitamin Biosynthesis,Vitamin B1 (Thiamine) production
+Chart,vitaminB2Chart,Chart.js (Canvas),Chart.js,vitaminB2Chart,2. Vitamin Biosynthesis,Vitamin B2 (Riboflavin) production
+Chart,vitaminB3Chart,Chart.js (Canvas),Chart.js,vitaminB3Chart,2. Vitamin Biosynthesis,Vitamin B3 (Niacin) production
+Chart,vitaminB5Chart,Chart.js (Canvas),Chart.js,vitaminB5Chart,2. Vitamin Biosynthesis,Vitamin B5 (Pantothenic acid) production
+Chart,vitaminB6Chart,Chart.js (Canvas),Chart.js,vitaminB6Chart,2. Vitamin Biosynthesis,Vitamin B6 (Pyridoxine) production
+Chart,vitaminB7Chart,Chart.js (Canvas),Chart.js,vitaminB7Chart,2. Vitamin Biosynthesis,Vitamin B7 (Biotin) production
+Chart,vitaminB9Chart,Chart.js (Canvas),Chart.js,vitaminB9Chart,2. Vitamin Biosynthesis,Vitamin B9 (Folate) production
+Chart,vitaminB12Chart,Chart.js (Canvas),Chart.js,vitaminB12Chart,2. Vitamin Biosynthesis,Vitamin B12 (Cobalamin) production
+Chart,vitaminCChart,Chart.js (Canvas),Chart.js,vitaminCChart,2. Vitamin Biosynthesis,Vitamin C production
+Chart,vitaminK2Chart,Chart.js (Canvas),Chart.js,vitaminK2Chart,2. Vitamin Biosynthesis,Vitamin K2 production
+Chart,diseaseRiskChart,Chart.js (Canvas),Chart.js,diseaseRiskChart,Food Intolerance Test (Microbiome-Based),Disease risk assessment profile
+Chart,foodIntoleranceChart,Chart.js (Canvas),Chart.js,foodIntoleranceChart,Food Intolerance Test (Microbiome-Based),Food intolerance profile
+Chart,amrDistributionChart,Chart.js (Canvas),Chart.js,amrDistributionChart,"Potential Pathogens with Antimicrobial
+                    Resistance (AMR) Genes",Antimicrobial resistance gene distribution
+Chart,dysbiosisIndexChart,Chart.js (Canvas),Chart.js,dysbiosisIndexChart,Part E - Clinical Analysis,Dysbiosis index over time
+Chart,infectionResistanceChart,Chart.js (Canvas),Chart.js,infectionResistanceChart,Part E - Clinical Analysis,Infection resistance capacity
+Chart,amrGeneBurdenChart,Chart.js (Canvas),Chart.js,amrGeneBurdenChart,Part E - Clinical Analysis,AMR gene burden by drug class
+Chart,nutritionIntakeChart,Chart.js (Canvas),Chart.js,nutritionIntakeChart,Unknown Section,Nutritional intake analysis
+Chart,evennessIndexChart,Container,Container,evennessIndexChart,"4. Evenness Index",Evenness Index - Measures how evenly species are distributed in the community
+Chart,rychIndexChart,Container,Container,rychIndexChart,1. RYCH Index,RYCH Index - Microbial diversity indicator
+Chart,shannonIndexChart,Container,Container,shannonIndexChart,2. Shannon Index,Shannon Index - Species diversity and evenness
+Chart,simpsonIndexChart,Container,Container,simpsonIndexChart,3. Simpson Index,Simpson Index - Probability two species are different
+Chart,kingdomDistributionChart,Container,Container,kingdomDistributionChart,2. Kingdom Distribution,Kingdom-level taxonomic distribution
+Chart,taxonomySankeyChart,Container,Container,taxonomySankeyChart,2.1 Taxonomic Flow Distribution,Sankey flow from Kingdom to Genus (Top 40 genera)
+Chart,microbiomeBaselineBoxPlot,Container,Container,microbiomeBaselineBoxPlot,4.1 Microbiome Baseline Distribution,Comparison with healthy baseline
+Chart,keystoneContainer,Container,Container,keystoneContainer,6. Functional Keystone Microbes,Functional keystone microbes
+Chart,gutBrainAxisChart,Container,Container,gutBrainAxisChart,Part C - Gut-Organ Axes,Gut-Brain axis health status
+Chart,gutLungAxisChart,Container,Container,gutLungAxisChart,Part C - Gut-Organ Axes,Gut-Lung axis health status
+Chart,gutLiverAxisChart,Container,Container,gutLiverAxisChart,Part C - Gut-Organ Axes,Gut-Liver axis health status
+Chart,gutMuscleAxisChart,Container,Container,gutMuscleAxisChart,Part C - Gut-Organ Axes,Gut-Muscle axis health status
+Chart,gutJointAxisChart,Container,Container,gutJointAxisChart,Part C - Gut-Organ Axes,Gut-Joint axis health status
+Chart,gutAgingAxisChart,Container,Container,gutAgingAxisChart,Part C - Gut-Organ Axes,Gut-Aging axis health status

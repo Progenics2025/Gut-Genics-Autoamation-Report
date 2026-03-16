@@ -1,0 +1,13 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR11575880,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,62.0,,,,,
+SRR11575885,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,50.0,,,,,
+SRR11575874,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,65.0,,,,,
+SRR11575884,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,50.0,,,,,
+SRR11575886,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,73.0,,,,,
+SRR11575883,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,55.0,,,,,
+SRR11575881,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,64.0,,,,,
+SRR11575879,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,46.0,,,,,
+SRR11575875,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,51.0,,,,,
+SRR11575878,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,67.0,,,,,
+SRR11575876,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,67.0,,,,,
+SRR11575882,PRJNA626591,Brain Neoplasms,D001932,Diseased,,China,Asia,48.0,,,,,

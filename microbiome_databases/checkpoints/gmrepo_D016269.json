@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Milk Hypersensitivity",
+  "mesh_id": "D016269",
+  "total_runs": 86,
+  "downloaded_runs": 86,
+  "last_offset": 86,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:00.389994"
+}

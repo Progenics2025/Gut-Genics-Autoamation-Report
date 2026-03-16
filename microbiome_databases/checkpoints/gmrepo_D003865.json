@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Depressive Disorder, Major",
+  "mesh_id": "D003865",
+  "total_runs": 234,
+  "downloaded_runs": 234,
+  "last_offset": 234,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:21.639554"
+}

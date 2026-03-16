@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Biliary Tract Neoplasms",
+  "mesh_id": "D001661",
+  "total_runs": 51,
+  "downloaded_runs": 51,
+  "last_offset": 51,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:43.232163"
+}

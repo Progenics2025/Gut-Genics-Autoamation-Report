@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Clostridium Infections",
+  "mesh_id": "D003015",
+  "total_runs": 336,
+  "downloaded_runs": 336,
+  "last_offset": 336,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:01.368868"
+}

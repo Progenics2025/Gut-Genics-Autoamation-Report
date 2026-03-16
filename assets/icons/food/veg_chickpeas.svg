@@ -1,0 +1,21 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Chickpeas - round beige bumpy peas -->
+    <circle cx="28" cy="32" r="10" fill="#f4d58d"/>
+    <circle cx="44" cy="32" r="10" fill="#f4d58d"/>
+    <circle cx="36" cy="48" r="10" fill="#f4d58d"/>
+    <!-- Highlights -->
+    <circle cx="26" cy="30" r="3" fill="#fae6b1"/>
+    <circle cx="42" cy="30" r="3" fill="#fae6b1"/>
+    <circle cx="34" cy="46" r="3" fill="#fae6b1"/>
+    <!-- Nubs -->
+    <path fill="#e6c86e" d="M28,22c0-1,1-2,2-1s0,2-1,2S28,23,28,22Z"/>
+    <path fill="#e6c86e" d="M44,22c0-1,1-2,2-1s0,2-1,2S44,23,44,22Z"/>
+    <path fill="#e6c86e" d="M36,38c0-1,1-2,2-1s0,2-1,2S36,39,36,38Z"/>
+  </g>
+  <g id="line">
+    <circle cx="28" cy="32" r="10" fill="none" stroke="#000" stroke-width="2"/>
+    <circle cx="44" cy="32" r="10" fill="none" stroke="#000" stroke-width="2"/>
+    <circle cx="36" cy="48" r="10" fill="none" stroke="#000" stroke-width="2"/>
+  </g>
+</svg>

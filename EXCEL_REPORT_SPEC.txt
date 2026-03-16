@@ -1,0 +1,63 @@
+Page  | Heading                                  | Data Points                    | Plot Type                     
+--------------------------------------------------------------------------------------------------------------
+1     | Front page                               | Patient detail, design, report |                               
+2     | Gut Microbioje Analysis report           | detailed Infomratio of patient |                               
+2     | Gut Microbioje Analysis report           | Microbiome summary score       |                               
+3     | Key takeaways                            | Pointwise key  findings        |                               
+4     | Microbial Diversity and Balance          | Alpha/Beta diversity matrix (H | Bar plot/ Box pplot           
+4     | Microbial Diversity and Balance          | Kingdom Distribution (only Gra | Bubble plot                   
+5     | Microbial Diversity and Balance          | Your gut microbes with healthy | Bar plot                      
+6     | Microbial Diversity and Balance          | Functional Keystone microbes   | Vertical bar plot with referen
+7     | Microbial Diversity and Balance          | Pathogenics bacteria           | Vertical bar plot with referen
+8     | Microbial Diversity and Balance          | Inference table for Funcitiona | Table ; only bacteria causing 
+9     | Microbial Diversity and Balance          | Ratios (with brief description | Bar plot with health refernce 
+10    | Functional Insights                      | 1. Short chain fatty acids     | Individual Line graph, food im
+10    | Functional Insights                      | a) Acetate                     |                               
+10    | Functional Insights                      | b) Propionate                  |                               
+10    | Functional Insights                      | c) Butyrate                    |                               
+11    | Functional Insights                      | 2. Vitamin Biosynthesis        | Individual Line graph, food im
+11    | Functional Insights                      | a) Vit B1 Thiamine             |                               
+11    | Functional Insights                      | b) Vit B2 Riboflavin           |                               
+12    | Functional Insights                      | c) Vit B3 Niacin               |                               
+12    | Functional Insights                      | d) Vit B5 Pantothenic acid     |                               
+13    | Functional Insights                      | e) Vit B6                      |                               
+13    | Functional Insights                      | f) Vit B7 Biotin               |                               
+14    | Functional Insights                      | g) Vit B9 Folate               |                               
+14    | Functional Insights                      | h) Vit B12 Cobalamine          |                               
+15    | Functional Insights                      | j) Vit K2 menaquinone          |                               
+16    | Gut Microbes Linked Health Risk Assessme | Lolipop chart for diseases     | Lollipop chart                
+17    | Gut Microbes Linked Health Risk Assessme | diseases detected with descrip | low, modetare high : plot     
+18    | Gut Microbes Linked Health Risk Assessme | diseases detected with descrip | low, modetare high : plot     
+19    | Anmicrobiall resistance and Gut microbio | Potential Pathogens with virul | Circos shanky plot, major AMrs
+20    | Gut microbiome Linked Food intolerance   | Table showing the top  food as | Table with food images        
+21    | Gut-Organ axis                           | 1.Gut-Brain axis               | Bar plot/waveplot, networking 
+21    | Gut-Organ axis                           | 2. Gut-Lung axis               | Bar plot/waveplot, networking 
+21    | Gut-Organ axis                           | 3.Gut-Liver axis               | Bar plot/waveplot, networking 
+21    | Gut-Organ axis                           | 4.Gut-Muscle axis              | Bar plot/waveplot, networking 
+21    | Gut-Organ axis                           | 5.Gut-Joint axis               | Bar plot/waveplot, networking 
+21    | Gut-Organ axis                           | 6.Gut - Aging study            | Bar plot/waveplot, networking 
+22    | Biochemical test                         | 1. Food allergy test (Blood)   | Table and description         
+22    | Biochemical test                         | 2. SCFA LC-MS (Stool)          | Table and description         
+22    | Biochemical test                         | 3. Calprotectin stool test for | Table and description         
+22    | Biochemical test                         | 4. H. pylori test (Biochemical | Table and description         
+22    | Biochemical test                         | 5. C. difficale test (Biochemi | Table and description         
+22    | Biochemical test                         | 6.E.coli test (Biochemical and | Table and description         
+22    | Biochemical test                         | 7. Blood biomarkers            | Table and description         
+23    | Gut on restoration                       | 1.Carbohydrates                | List of foods, images         
+23    | Gut on restoration                       | 2.Proteins                     | List of foods, images         
+23    | Gut on restoration                       | 3. Fats                        | List of foods, images         
+24    | Gut on restoration                       | 4. Fibre                       | List of foods, images         
+24    | Gut on restoration                       | 5. Vitamins                    | List of foods, images         
+24    | Gut on restoration                       | 6. supplements                 | List of foods, images         
+25    | Clinicians Note                          | one page brief conclusive repo | pointwise data                
+26    | Diet chart                               | Diet Chart Front page          |                               
+27    | Diet chart                               | Action plan, tips and superfoo |                               
+28    | Diet chart                               | Phase-1                        |                               
+29    | Diet chart                               | Phase-1                        |                               
+30    | Diet chart                               | Phase-2                        |                               
+31    | Diet chart                               | Phase-2                        |                               
+32    | Diet chart                               | Avoid and Take                 |                               
+33    | Diet chart                               | plate image                    |                               
+34    | References                               | Literaure page                 |                               
+35    | Disclaimer                               | Disclaimer and signatures      |                               
+35    | Lastpage                                 | last page with design and prog |                               

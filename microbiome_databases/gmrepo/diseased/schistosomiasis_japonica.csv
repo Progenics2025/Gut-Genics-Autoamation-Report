@@ -1,0 +1,12 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR11552050,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552057,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552054,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552049,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552056,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552055,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552053,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552051,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552047,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552046,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,
+SRR11552048,PRJNA625383,Schistosomiasis japonica,D012554,Diseased,,China,Asia,,,,,,

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Multiple Sclerosis",
+  "mesh_id": "D009103",
+  "total_runs": 1415,
+  "downloaded_runs": 1415,
+  "last_offset": 1415,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:20.155938"
+}

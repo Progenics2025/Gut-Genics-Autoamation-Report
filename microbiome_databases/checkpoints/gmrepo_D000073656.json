@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Healthy Aging",
+  "mesh_id": "D000073656",
+  "total_runs": 231,
+  "downloaded_runs": 231,
+  "last_offset": 231,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:38.436898"
+}

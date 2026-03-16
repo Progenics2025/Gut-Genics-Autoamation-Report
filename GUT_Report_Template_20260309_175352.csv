@@ -1,0 +1,101 @@
+PatientName,Sample Patient,Patient Full Name
+PatientID,P-2024-001,Unique Patient ID
+SampleID,S-123456,Sample Barcode/ID
+ReportDate,2026-03-09,YYYY-MM-DD
+Age,35,Patient Age (Years)
+Gender,Male,Patient Gender (Male/Female)
+phase1_title,Elimination Diet (Week 1-4),Phase title
+phase1_subtitle,Gut Reset Phase: Focus on removing triggers and soothing inflammation.,Phase title
+phase1_monday_breakfast,Rice cereal + almond milk + blueberries,Meal plan content
+phase1_monday_lunch,Grilled chicken + white rice + carrots,Meal plan content
+phase1_monday_snacks,Rice cakes + almond butter,Meal plan content
+phase1_monday_dinner,Baked salmon + sweet potato,Meal plan content
+phase1_tuesday_breakfast,Scrambled eggs + GF toast + banana,Meal plan content
+phase1_tuesday_lunch,Turkey & rice bowl + cucumber,Meal plan content
+phase1_tuesday_snacks,Grapes + almonds,Meal plan content
+phase1_tuesday_dinner,Chicken soup + bone broth,Meal plan content
+phase1_wednesday_breakfast,GF oatmeal + almond milk + strawberries,Meal plan content
+phase1_wednesday_lunch,Poached cod + potatoes + spinach,Meal plan content
+phase1_wednesday_snacks,Rice wafer + coconut oil,Meal plan content
+phase1_wednesday_dinner,Ground turkey + white rice,Meal plan content
+phase1_thursday_breakfast,Rice porridge + bone broth + carrots,Meal plan content
+phase1_thursday_lunch,Grilled chicken + wild rice,Meal plan content
+phase1_thursday_snacks,Blueberries + macadamia nuts,Meal plan content
+phase1_thursday_dinner,Baked halibut + basmati rice,Meal plan content
+phase1_friday_breakfast,Scrambled eggs + rice toast + honeydew,Meal plan content
+phase1_friday_lunch,Turkey meatballs + sweet potato,Meal plan content
+phase1_friday_snacks,Rice crackers + olive oil,Meal plan content
+phase1_friday_dinner,Poached salmon + parsnips,Meal plan content
+phase1_saturday_breakfast,Egg scramble + GF bread + cantaloupe,Meal plan content
+phase1_saturday_lunch,Chicken breast + jasmine rice,Meal plan content
+phase1_saturday_snacks,Grapes + almonds,Meal plan content
+phase1_saturday_dinner,Grass-fed beef + sweet potato,Meal plan content
+phase1_sunday_breakfast,Rice cereal + coconut milk + papaya,Meal plan content
+phase1_sunday_lunch,Roasted chicken + white rice,Meal plan content
+phase1_sunday_snacks,Rice cakes + almond butter,Meal plan content
+phase1_sunday_dinner,Baked cod + quinoa + zucchini,Meal plan content
+phase2_title,Foundation Building (Week 5-16),Phase title
+phase2_subtitle,Gut Restoration & Rebuilding Phase: Reintroducing fibers and diversity while maintaining stability.,Phase title
+phase2_monday_breakfast,Steel-cut oats + berries + almonds,Meal plan content
+phase2_monday_lunch,Grilled chicken + lentil rice,Meal plan content
+phase2_monday_snacks,Greek yogurt + honey,Meal plan content
+phase2_monday_dinner,Baked salmon + quinoa + asparagus,Meal plan content
+phase2_tuesday_breakfast,Chia pudding + coconut milk + mango,Meal plan content
+phase2_tuesday_lunch,Turkey lettuce wraps + avocado,Meal plan content
+phase2_tuesday_snacks,Hummus + cucumber slices,Meal plan content
+phase2_tuesday_dinner,Grass-fed beef + sweet potato + broccoli,Meal plan content
+phase2_wednesday_breakfast,Smoothie bowl + spinach + banana + almond butter,Meal plan content
+phase2_wednesday_lunch,Quinoa salad + grilled vegetables,Meal plan content
+phase2_wednesday_snacks,Apple slices + walnuts,Meal plan content
+phase2_wednesday_dinner,Baked cod + brown rice + green beans,Meal plan content
+phase2_thursday_breakfast,GF toast + avocado + hemp seeds,Meal plan content
+phase2_thursday_lunch,Chicken soup + bone broth + vegetables,Meal plan content
+phase2_thursday_snacks,Trail mix + dried fruit,Meal plan content
+phase2_thursday_dinner,Turkey meatballs + zucchini noodles,Meal plan content
+phase2_friday_breakfast,Overnight oats + chia seeds + berries,Meal plan content
+phase2_friday_lunch,Salmon salad + mixed greens,Meal plan content
+phase2_friday_snacks,Coconut yogurt + granola,Meal plan content
+phase2_friday_dinner,Lean beef + roasted vegetables,Meal plan content
+phase2_saturday_breakfast,Vegetable omelet + herbs,Meal plan content
+phase2_saturday_lunch,Quinoa bowl + roasted chicken,Meal plan content
+phase2_saturday_snacks,Smoothie + protein powder,Meal plan content
+phase2_saturday_dinner,Baked fish + wild rice + cauliflower,Meal plan content
+phase2_sunday_breakfast,Grain-free pancakes + berries,Meal plan content
+phase2_sunday_lunch,Turkey + vegetable soup,Meal plan content
+phase2_sunday_snacks,Nuts + seeds mix,Meal plan content
+phase2_sunday_dinner,Grilled chicken + sweet potato mash,Meal plan content
+phase3_title,Optimization & Maintenance (Ongoing),Phase title
+phase3_subtitle,Gut Maintenance & Optimization Phase: Full dietary diversity with continued gut support.,Phase title
+phase3_monday_breakfast,Kefir smoothie + spinach + berries + protein powder,Meal plan content
+phase3_monday_lunch,Buddha bowl + fermented vegetables,Meal plan content
+phase3_monday_snacks,Kombucha + probiotic snacks,Meal plan content
+phase3_monday_dinner,Wild-caught fish + ancient grains + prebiotics,Meal plan content
+phase3_tuesday_breakfast,Fermented oat porridge + probiotics,Meal plan content
+phase3_tuesday_lunch,Organic salad + fermented dressing,Meal plan content
+phase3_tuesday_snacks,Cultured vegetables + nuts,Meal plan content
+phase3_tuesday_dinner,Grass-fed meat + fermented sides,Meal plan content
+phase3_wednesday_breakfast,Probiotic yogurt + diverse fruits,Meal plan content
+phase3_wednesday_lunch,Variety grain bowl + cultured foods,Meal plan content
+phase3_wednesday_snacks,Fermented fruit + seeds,Meal plan content
+phase3_wednesday_dinner,Sustainable seafood + diverse vegetables,Meal plan content
+phase3_thursday_breakfast,Green smoothie + fermented supplements,Meal plan content
+phase3_thursday_lunch,Mediterranean bowl + olive tapenade,Meal plan content
+phase3_thursday_snacks,Cultured nut cheese + vegetables,Meal plan content
+phase3_thursday_dinner,Organic poultry + seasonal vegetables,Meal plan content
+phase3_friday_breakfast,Ancient grain porridge + probiotics,Meal plan content
+phase3_friday_lunch,Rainbow salad + fermented vinaigrette,Meal plan content
+phase3_friday_snacks,Prebiotic fiber snacks,Meal plan content
+phase3_friday_dinner,Plant-based protein + diverse grains,Meal plan content
+phase3_saturday_breakfast,Fermented breakfast bowl,Meal plan content
+phase3_saturday_lunch,Seasonal vegetable medley,Meal plan content
+phase3_saturday_snacks,Cultured beverages + nuts,Meal plan content
+phase3_saturday_dinner,Weekly variety protein + complex carbs,Meal plan content
+phase3_sunday_breakfast,Probiotic breakfast feast,Meal plan content
+phase3_sunday_lunch,Diverse international cuisine,Meal plan content
+phase3_sunday_snacks,Fermented treats,Meal plan content
+phase3_sunday_dinner,Family-style diverse meal,Meal plan content
+evennessIndexChart_data,[0.79],Auto-generated from Excel data
+rychIndexChart_data,[145],Auto-generated from Excel data
+shannonIndexChart_data,[3.1],Auto-generated from Excel data
+simpsonIndexChart_data,[0.82],Auto-generated from Excel data
+kingdomDistributionChart_data,"[85.0, 5.0, 5.0, 3.0, 2.0]",Auto-generated from Excel data

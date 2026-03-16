@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Breast Neoplasms",
+  "mesh_id": "D001943",
+  "total_runs": 888,
+  "downloaded_runs": 888,
+  "last_offset": 888,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:33.635183"
+}

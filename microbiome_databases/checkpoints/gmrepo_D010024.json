@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Osteoporosis",
+  "mesh_id": "D010024",
+  "total_runs": 144,
+  "downloaded_runs": 144,
+  "last_offset": 144,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:55.258179"
+}

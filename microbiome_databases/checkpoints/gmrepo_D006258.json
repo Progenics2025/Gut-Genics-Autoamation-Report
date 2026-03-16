@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Head and Neck Neoplasms",
+  "mesh_id": "D006258",
+  "total_runs": 20,
+  "downloaded_runs": 20,
+  "last_offset": 20,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:49.151013"
+}

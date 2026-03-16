@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Tuberculosis",
+  "mesh_id": "D014376",
+  "total_runs": 223,
+  "downloaded_runs": 223,
+  "last_offset": 223,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:45.472107"
+}

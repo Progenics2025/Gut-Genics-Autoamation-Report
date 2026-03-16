@@ -1,0 +1,12 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR9001736,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR11193329,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR11193380,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001735,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR11193359,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001680,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001679,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001681,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR11193361,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001683,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,
+SRR9001730,PRJNA540738,"Liver Diseases, Alcoholic",D008108,Diseased,,Germany,Europe,,,,,,

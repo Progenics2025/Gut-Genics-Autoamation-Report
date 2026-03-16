@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Gastroenteritis",
+  "mesh_id": "D005759",
+  "total_runs": 498,
+  "downloaded_runs": 498,
+  "last_offset": 498,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:55.938961"
+}

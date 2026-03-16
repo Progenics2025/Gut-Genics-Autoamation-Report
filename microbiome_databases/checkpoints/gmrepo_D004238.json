@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Diverticulitis",
+  "mesh_id": "D004238",
+  "total_runs": 117,
+  "downloaded_runs": 117,
+  "last_offset": 117,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:42.725627"
+}

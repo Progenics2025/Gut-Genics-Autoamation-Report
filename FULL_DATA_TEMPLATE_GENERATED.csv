@@ -1,0 +1,194 @@
+Field Name,Value,Description/Format
+PatientName,"Sample Patient","Patient Full Name"
+PatientID,"P-2024-001","Unique Patient ID"
+SampleID,"S-123456","Sample Barcode/ID"
+ReportDate,"2026-02-07","YYYY-MM-DD"
+Age,"35","Patient Age (Years)"
+Gender,"Male","Patient Gender (Male/Female)"
+evennessIndexChart_data,"[0.79]","Evenness Index Score (Community Balance 0-1)"
+evennessIndexChart_ref_data,"[0.4, 0.5, 0.6, 0.7, 0.8, 0.9]","Healthy Evenness Reference Range"
+rychIndexChart_data,"[790]","RYCH Index Score (Richness)"
+shannonIndexChart_data,"[2.6662]","Shannon Index Score (Diversity)"
+simpsonIndexChart_data,"[0.7941]","Simpson Index Score (Dominance)"
+kingdomDistributionChart_data,"[99.86, 0.091, 0.039, 0.007, 0.0]","Bubble Chart Data (Bacteria, Eukaryota, Archaea, Virus, Others)"
+familyDistributionChart_data,"[15, 25, 35, 25]",""
+healthyComparisonChart_data,"[21.1, 12.5, 7.4, 3.5, 1.8, 3.9]",""
+beneficialHarmfulChart_data,"[1.2, 0.5, 0.1, 0.0, 0.8]",""
+beneficialHarmfulChart_labels,"['E. coli', 'C. difficile', 'Salmonella', 'Campylobacter', 'S. aureus']",""
+keystoneChart_data,"[42.441, 11.418, 6.475, 5.629, 3.238]",""
+Ratio_FB_Value,"0.233",""
+Ratio_FB_IQR,"0.351 - 2.989",""
+ratioFBChart_data,"[61.89, 10.43]",""
+Ratio_PA_Value,"0.988",""
+Ratio_PA_IQR,"0.374 - 8.936",""
+ratioPAChart_data,"[1.91, 0.45]",""
+Ratio_PB_Value,"0.457",""
+Ratio_PB_IQR,"0.341 - 4.218",""
+ratioPBChart_data,"[13.73, 10.50]",""
+phylumDistributionChart_data,"[40, 30, 20, 10]",""
+acetateChart_data,"[67.7]",""
+propionateChart_data,"[17.1]",""
+butyrateChart_data,"[15.2]",""
+vitaminB1Chart_data,"[100]",""
+vitaminB2Chart_data,"[100]",""
+vitaminB3Chart_data,"[100]",""
+vitaminB5Chart_data,"[100]",""
+vitaminB6Chart_data,"[100]",""
+vitaminB7Chart_data,"[100]",""
+vitaminB9Chart_data,"[100]",""
+vitaminB12Chart_data,"[45, 48, 50, 52]",""
+vitaminCChart_data,"[100]",""
+vitaminK2Chart_data,"[100]",""
+gutBrainAxisChart_data,"[70]",""
+gutLungAxisChart_data,"[65]",""
+gutLiverAxisChart_data,"[80]",""
+gutMuscleAxisChart_data,"[55]",""
+gutJointAxisChart_data,"[90]",""
+gutAgingAxisChart_data,"[75]",""
+diseaseRiskChart_data,"[20, 30, 40, 50, 60, 70, 80, 90, 10, 20]",""
+foodIntoleranceChart_data,"[10, 20, 30, 40, 50]",""
+amrDistributionChart_data,"[5, 10, 15]",""
+dysbiosisIndexChart_data,"[60, 55, 50, 45, 40, 35]",""
+infectionResistanceChart_data,"[70, 75, 80, 85, 90, 95]",""
+amrGeneBurdenChart_data,"[2, 4, 6, 8, 10, 12, 14, 16]",""
+nutritionIntakeChart_data,"[50, 25, 25]",""
+PartE_Table_Richness,"485",""
+PartE_Table_PathogenLoad,"12.5",""
+PartE_Table_SCFA,"25.4",""
+PartE_Table_Ratio,"3.2",""
+PartF_Allergy_Dairy_IgE,"0.15 kU/L",""
+PartF_Allergy_Dairy_IgG,"45 U/mL",""
+PartF_Allergy_Eggs_IgE,"0.01 kU/L",""
+PartF_Allergy_Eggs_IgG,"12 U/mL",""
+PartF_Allergy_Wheat_IgE,"0.05 kU/L",""
+PartF_Allergy_Wheat_IgG,"35 U/mL",""
+PartF_Allergy_Peanuts_IgE,"0.02 kU/L",""
+PartF_Allergy_Peanuts_IgG,"8 U/mL",""
+PartF_Allergy_TreeNuts_IgE,"0.03 kU/L",""
+PartF_Allergy_TreeNuts_IgG,"15 U/mL",""
+PartF_SCFA_Acetate,"55",""
+PartF_SCFA_Propionate,"12",""
+PartF_SCFA_Butyrate,"6",""
+PartF_SCFA_Total,"120",""
+PartF_Calprotectin_Value,"35",""
+PartF_Hpylori_Ag,"Negative",""
+PartF_Hpylori_DNA,"Negative",""
+PartF_Cdiff_Toxin,"Negative",""
+PartF_Cdiff_DNA,"Negative",""
+PartF_Ecoli_Commensal,"Normal",""
+PartF_Ecoli_EAEC,"Negative",""
+PartF_Ecoli_ETEC,"Negative",""
+PartF_Ecoli_STEC,"Negative",""
+PartF_Blood_CRP,"1.2",""
+PartF_Blood_IL6,"4.5",""
+PartF_Blood_LPS,"5.0",""
+PartF_Blood_Glucose,"85",""
+PartF_Blood_HbA1c,"5.2",""
+PartF_Blood_Cholesterol,"180",""
+PartF_Blood_LDL,"110",""
+PartF_Blood_HDL,"60",""
+PartF_Blood_Triglycerides,"120",""
+PartF_Blood_Lymphocytes,"2.5",""
+PartF_Blood_IgA,"150",""
+PartH_Diet_Title,"Personalized Gut Restoration Plan for Low Butyrate & Dysbiosis",""
+PartH_Diet_Objective,"Based on your microbiome analysis showing reduced butyrate production and mild dysbiosis, this protocol focuses on increasing fiber intake from diverse sources.",""
+PartH_Foods_Increase,"High-fiber vegetables (Broccoli, Brussels sprouts)|Fermented foods (Kimchi, Sauerkraut, Kefir)|Resistant starch (Cooked potatoes, Green bananas)|Whole grains (Oats, Barley, Quinoa)",""
+PartH_Foods_Limit,"Refined sugars and processed carbohydrates|Red meat (limit to once per week)|Artificial sweeteners|Ultra-processed foods",""
+PartH_Supplements,"Prebiotic fiber blend (Inulin + FOS) - 5g daily|Probiotic multi-strain (10 billion CFU)|Butyrate supplement - 300mg twice daily",""
+PartH_Meal_Plan,"Breakfast: Overnight oats with berries|Lunch: Mixed green salad with salmon|Dinner: Stir-fried vegetables with tempeh",""
+PartH_Lifestyle,"Eat meals at consistent times|Stay hydrated (2-3 liters water daily)|Practice stress management|Ensure 7-8 hours quality sleep",""
+keystoneChart_labels,"[""Phocaeicola vulgatus"", ""Faecalibacterium prausnitzii"", ""Roseburia intestinalis"", ""Megamonas funiformis"", ""Agathobacter rectalis""]",""
+Coprococcus catus,0.2366,Keystone Species - Range: 0.236620147
+Faecalibacterium prausnitzii,4.7524,Keystone Species - Range: 4.752434555
+Bifidobacterium longum,1.4522,Keystone Species - Range: 1.452247297
+Roseburia intestinalis,0.8154,Keystone Species - Range: 0.815418619
+Phocaeicola vulgatus,0.0000,Keystone Species - Range: 0.0
+Bacteroides stercoris,2.7170,Keystone Species - Range: 2.716965996
+Blautia obeum,0.7808,Keystone Species - Range: 0.780763392
+Phocaeicola dorei,0.0000,Keystone Species - Range: 0.0
+Bacteroides thetaiotaomicron,1.0179,Keystone Species - Range: 1.017859282
+Clostridium scindens,0.0000,Keystone Species - Range: 0.0
+Flavonifractor plautii,0.1563,Keystone Species - Range: 0.156307226
+Veillonella parvula,0.4491,Keystone Species - Range: 0.44907173
+Bacteroides xylanisolvens,0.4832,Keystone Species - Range: 0.483161404
+Bacteroides uniformis,4.6087,Keystone Species - Range: 4.608745988
+Akkermansia muciniphila,2.6193,Keystone Species - Range: 2.619286962
+Blautia wexlerae,0.0000,Keystone Species - Range: 0.0
+Parabacteroides distasonis,0.9009,Keystone Species - Range: 0.900920468
+Bifidobacterium pseudocatenulatum,1.3431,Keystone Species - Range: 1.343138215
+Dorea longicatena,0.5256,Keystone Species - Range: 0.525616325
+Bacteroides fragilis,1.1950,Keystone Species - Range: 1.194952879
+Faecalibacterium duncaniae,0.0000,Keystone Species - Range: 0.0
+Faecalibacterium taiwanense,0.0000,Keystone Species - Range: 0.0
+Clostridium butyricum,0.3051,Keystone Species - Range: 0.305110075
+Intestinimonas butyriciproducens,0.0000,Keystone Species - Range: 0.0
+Dysosmobacter welbionis,0.0000,Keystone Species - Range: 0.0
+Bacteroides ovatus,2.3060,Keystone Species - Range: 2.305964687
+Blautia parvula,0.0000,Keystone Species - Range: 0.0
+Bifidobacterium animalis,0.1751,Keystone Species - Range: 0.175056432
+Agathobaculum massiliense,0.0000,Keystone Species - Range: 0.0
+Anaerobutyricum hallii,0.0000,Keystone Species - Range: 0.0
+Eubacterium ramulus,0.1715,Keystone Species - Range: 0.17148345
+Roseburia faecis,0.3954,Keystone Species - Range: 0.395393366
+Roseburia hominis,0.5811,Keystone Species - Range: 0.58113839
+Bifidobacterium breve,1.4028,Keystone Species - Range: 1.402818209
+Lachnospira eligens,0.0000,Keystone Species - Range: 0.0
+Clostridium beijerinckii,0.1808,Keystone Species - Range: 0.180832502
+Catenibacterium mitsuokai,1.6863,Keystone Species - Range: 1.686339908
+Coprococcus comes,0.4885,Keystone Species - Range: 0.488472617
+Ruminococcus lactaris ,0.3941,Keystone Species - Range: 0.394106063
+Bacteroides cellulosilyticus,1.0304,Keystone Species - Range: 1.030393098
+Phocaeicola coprophilus,0.0000,Keystone Species - Range: 0.0
+Butyrivibrio crossotus,3.0514,Keystone Species - Range: 3.051394203
+Bacteroides faecis,0.8876,Keystone Species - Range: 0.88763746
+Eubacterium rectale,0.0000,Keystone Species - Range: 0.0
+Bifidobacterium catenulatum,1.6956,Keystone Species - Range: 1.695576993
+Bifidobacterium adolescentis,1.6034,Keystone Species - Range: 1.603372662
+Megasphaera elsdeni,0.0000,Keystone Species - Range: 0.0
+Segatella copri (Prevotella copri),0.0000,Keystone Species - Range: 0.0
+coprococcus cactus,0.0000,Keystone Species - Range: 0.0
+Dialister succinatiphilus,3.2172,Keystone Species - Range: 3.217238098
+Bifidobacterium bifidum,0.9952,Keystone Species - Range: 0.995162588
+Ligilactobacillus ruminis,0.0000,Keystone Species - Range: 0.0
+Anaerostipes hadrus,0.2029,Keystone Species - Range: 0.202905704
+Coprococcus eutactus,0.5073,Keystone Species - Range: 0.507256524
+Veillonella rogosae,0.0000,Keystone Species - Range: 0.0
+Chryseobacterium camelliae,0.0000,Keystone Species - Range: 0.0
+Limosilactobacillus reuteri,0.0000,Keystone Species - Range: 0.0
+Lactobacillus gasseri,0.1582,Keystone Species - Range: 0.15819372
+Lacticaseibacillus rhamnosus,0.0000,Keystone Species - Range: 0.0
+Ruminococcus bromii,2.4998,Keystone Species - Range: 2.499754629
+Lactobacillus helveticus,0.0131,Keystone Species - Range: 0.013143103
+Lactobacillus delbrueckii,0.0890,Keystone Species - Range: 0.089018945
+Lacticaseibacillus paracasei,0.0000,Keystone Species - Range: 0.0
+Ligilactobacillus salivarius,0.0000,Keystone Species - Range: 0.0
+Limosilactobacillus fermentum,0.0000,Keystone Species - Range: 0.0
+Lactiplantibacillus mudanjiangensis,0.0000,Keystone Species - Range: 0.0
+Limosilactobacillus mucosae,0.0000,Keystone Species - Range: 0.0
+Leuconostoc,0.0000,Keystone Species - Range: 0.0
+Lactobacillus acidophilus,0.0499,Keystone Species - Range: 0.049873598
+Bacteroides caccae,1.4527,Keystone Species - Range: 1.452740123
+Bacteroides eggerthii,1.6989,Keystone Species - Range: 1.698887407
+Phascolarctobacterium faecium,0.0031,Keystone Species - Range: 0.003060439
+Odoribacter splanchnicus,0.4964,Keystone Species - Range: 0.496423921
+Agathobacter rectalis,0.0000,Keystone Species - Range: 0.0
+Eubacterium ventriosum,0.2866,Keystone Species - Range: 0.28657414
+Agathobaculum butyriciproducens,0.0000,Keystone Species - Range: 0.0
+Fusicatenibacter saccharivorans,0.0000,Keystone Species - Range: 0.0
+Parabacteroides merdae,1.4742,Keystone Species - Range: 1.474185219
+Roseburia rectibacter,0.0000,Keystone Species - Range: 0.0
+Phocaeicola salanitronis,0.0000,Keystone Species - Range: 0.0
+Megasphaera elsdenii,0.6840,Keystone Species - Range: 0.683952623
+Lawsonibacter asaccharolyticus,0.0000,Keystone Species - Range: 0.0
+Dorea formicigenerans,0.2866,Keystone Species - Range: 0.286556261
+Parabacteroides johnsonii,0.6374,Keystone Species - Range: 0.637361839
+Bacteroides salyersiae,0.3856,Keystone Species - Range: 0.385562365
+Parabacteroides goldsteinii,0.1405,Keystone Species - Range: 0.140464479
+Collinsella aerofaciens,0.9898,Keystone Species - Range: 0.989823788
+Butyrivibrio fibrisolvens,0.0139,Keystone Species - Range: 0.01390421
+Christensenella minuta,0.1891,Keystone Species - Range: 0.189102231
+Ruminococcus bicirculans,0.0000,Keystone Species - Range: 0.0
+Streptococcus thermophilus,0.3575,Keystone Species - Range: 0.357470616
+Desulfovibrio piger,0.2463,Keystone Species - Range: 0.24633594
+Methanobrevibacter smithii,1.3236,Keystone Species - Range: 1.323569949
+taxonomySankeyChart_data,"Kingdom,Phylum,Class,Order,Family,Genus,Count|Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Faecalibacterium,15.5|Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Bacteroidaceae,Bacteroides,12.3|Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Roseburia,8.2|Bacteria,Proteobacteria,Gammaproteobacteria,Enterobacteriales,Enterobacteriaceae,Escherichia,4.1|Bacteria,Actinobacteria,Actinobacteria,Bifidobacteriales,Bifidobacteriaceae,Bifidobacterium,3.5|Bacteria,Verrucomicrobia,Verrucomicrobiae,Verrucomicrobiales,Verrucomicrobiaceae,Akkermansia,2.8|Bacteria,Firmicutes,Clostridia,Clostridiales,Ruminococcaceae,Ruminococcus,2.5|Bacteria,Bacteroidetes,Bacteroidia,Bacteroidales,Prevotellaceae,Prevotella,1.9|Bacteria,Firmicutes,Clostridia,Clostridiales,Lachnospiraceae,Blautia,1.7|Bacteria,Fusobacteria,Fusobacteriia,Fusobacteriales,Fusobacteriaceae,Fusobacterium,0.8",Sankey Plot Data

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hepatitis, Alcoholic",
+  "mesh_id": "D006519",
+  "total_runs": 17,
+  "downloaded_runs": 17,
+  "last_offset": 17,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:11.459946"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Dry Eye Syndromes",
+  "mesh_id": "D015352",
+  "total_runs": 4,
+  "downloaded_runs": 4,
+  "last_offset": 4,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:38.239478"
+}

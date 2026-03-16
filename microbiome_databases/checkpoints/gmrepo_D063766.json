@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pediatric Obesity",
+  "mesh_id": "D063766",
+  "total_runs": 54,
+  "downloaded_runs": 54,
+  "last_offset": 54,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:55.260822"
+}

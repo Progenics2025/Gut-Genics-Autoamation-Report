@@ -1,0 +1,13 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+DRR186389,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186374,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186394,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186376,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186373,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186372,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186385,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186379,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186384,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186382,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186381,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,
+DRR186375,PRJDB8606,Appendicitis,D001064,Diseased,,Japan,Asia,,,,,,

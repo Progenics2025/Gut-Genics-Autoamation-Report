@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Prader-Willi Syndrome",
+  "mesh_id": "D011218",
+  "total_runs": 122,
+  "downloaded_runs": 122,
+  "last_offset": 122,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:26.188395"
+}

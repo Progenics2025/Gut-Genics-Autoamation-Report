@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "ST Elevation Myocardial Infarction",
+  "mesh_id": "D000072657",
+  "total_runs": 88,
+  "downloaded_runs": 88,
+  "last_offset": 88,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:50.667056"
+}

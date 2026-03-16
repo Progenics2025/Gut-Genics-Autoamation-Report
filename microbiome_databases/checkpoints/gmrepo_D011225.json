@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pre-Eclampsia",
+  "mesh_id": "D011225",
+  "total_runs": 118,
+  "downloaded_runs": 118,
+  "last_offset": 118,
+  "completed": true,
+  "timestamp": "2026-02-09T13:52:12.004844"
+}

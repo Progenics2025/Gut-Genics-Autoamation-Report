@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Kidney Diseases",
+  "mesh_id": "D007674",
+  "total_runs": 34,
+  "downloaded_runs": 34,
+  "last_offset": 34,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:21.095957"
+}

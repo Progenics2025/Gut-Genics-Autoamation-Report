@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Urinary Tract Infections",
+  "mesh_id": "D014552",
+  "total_runs": 124,
+  "downloaded_runs": 124,
+  "last_offset": 124,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:33.370272"
+}

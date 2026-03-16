@@ -1,0 +1,16 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <circle cx="36" cy="45" r="20" fill="#E5E7EB"/>
+    <g fill="#374151">
+      <circle cx="28" cy="40" r="1.5"/><circle cx="32" cy="38" r="1.5"/><circle cx="36" cy="41" r="1.5"/>
+      <circle cx="40" cy="39" r="1.5"/><circle cx="44" cy="42" r="1.5"/><circle cx="30" cy="45" r="1.5"/>
+      <circle cx="34" cy="47" r="1.5"/><circle cx="38" cy="44" r="1.5"/><circle cx="42" cy="46" r="1.5"/>
+      <circle cx="32" cy="51" r="1.5"/><circle cx="36" cy="49" r="1.5"/><circle cx="40" cy="52" r="1.5"/>
+      <circle cx="25" cy="48" r="1.5"/><circle cx="47" cy="48" r="1.5"/>
+    </g>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" d="M16 45c0 11 9 20 20 20s20-9 20-20"/>
+    <path fill="none" stroke="#9CA3AF" d="M16 45a20 20 0 0 1 40 0"/>
+  </g>
+</svg>

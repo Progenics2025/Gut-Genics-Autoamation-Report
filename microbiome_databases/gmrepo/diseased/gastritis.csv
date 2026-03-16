@@ -1,0 +1,11 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR1176851,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,75.0,,,,,
+SRR1176859,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,51.0,,,,,
+SRR1176864,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,51.0,,,,,
+SRR1176860,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,44.0,,,,,
+SRR1176857,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,49.0,,,,,
+SRR1176874,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,35.0,,,,,
+SRR1176849,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,49.0,,,,,
+SRR1176871,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,36.0,,,,,
+SRR1176877,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,56.0,,,,,
+SRR1176876,PRJNA239281,Gastritis,D005756,Diseased,Gastritis,South Korea,Asia,58.0,,,,,

@@ -1,0 +1,51 @@
+{
+  "original_count": 40,
+  "modern_count": 40,
+  "common": [
+    "acetateChart",
+    "alphaBetaDiversityChart",
+    "amrDistributionChart",
+    "amrGeneBurdenChart",
+    "beneficialHarmfulChart",
+    "butyrateChart",
+    "diseaseRiskChart",
+    "dysbiosisIndexChart",
+    "familyDistributionChart",
+    "foodIntoleranceChart",
+    "gutAgingAxisChart",
+    "gutBrainAxisChart",
+    "gutJointAxisChart",
+    "gutLiverAxisChart",
+    "gutLungAxisChart",
+    "gutMuscleAxisChart",
+    "healthyComparisonChart",
+    "infectionResistanceChart",
+    "keystoneContainer",
+    "kingdomDistributionChart",
+    "microbiomeBaselineBoxPlot",
+    "nutritionIntakeChart",
+    "propionateChart",
+    "ratioFBChart",
+    "ratioPAChart",
+    "ratioPBChart",
+    "rychIndexChart",
+    "shannonIndexChart",
+    "simpsonIndexChart",
+    "vitaminB12Chart",
+    "vitaminB1Chart",
+    "vitaminB2Chart",
+    "vitaminB3Chart",
+    "vitaminB5Chart",
+    "vitaminB6Chart",
+    "vitaminB7Chart",
+    "vitaminB9Chart",
+    "vitaminCChart",
+    "vitaminK2Chart"
+  ],
+  "missing_in_modern": [
+    "taxonomySankeyChart"
+  ],
+  "extra_in_modern": [
+    "phylumDistributionChart"
+  ]
+}

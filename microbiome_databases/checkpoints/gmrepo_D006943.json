@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hyperglycemia",
+  "mesh_id": "D006943",
+  "total_runs": 66,
+  "downloaded_runs": 66,
+  "last_offset": 66,
+  "completed": true,
+  "timestamp": "2026-02-09T13:58:26.618948"
+}

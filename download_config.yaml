@@ -1,0 +1,98 @@
+# Microbiome Database Downloader Configuration
+# =============================================
+
+# Output Settings
+output:
+  directory: "./microbiome_databases"
+  format: "csv"  # Options: csv, json, parquet
+  compress: false
+
+# API Settings
+api:
+  rate_limit: 0.5  # Seconds between requests
+  max_retries: 3
+  timeout: 30
+
+# Download Scope
+scope:
+  # Set to true to download all available phenotypes
+  download_all: false
+  
+  # Include healthy control samples
+  include_healthy: true
+  
+  # Specific diseases to download (if download_all is false)
+  diseases:
+    - "Health"
+    - "Type 2 Diabetes"
+    - "Obesity"
+    - "Inflammatory Bowel Disease"
+    - "Crohn's Disease"
+    - "Ulcerative Colitis"
+    - "Colorectal Cancer"
+    - "Non-Alcoholic Fatty Liver Disease"
+
+# Data Types to Download
+data_types:
+  runs_metadata: true
+  species_abundance: true
+  genera_abundance: true
+  projects_info: true
+
+# Geographic Filters (optional - empty means all regions)
+geography:
+  regions: []
+    # - "Asia"
+    # - "Europe"
+    # - "North America"
+  
+  countries: []
+    # - "USA"
+    # - "China"
+    # - "Japan"
+
+# Database URLs (for reference)
+databases:
+  gmrepo:
+    url: "https://gmrepo.humangut.info"
+    api_base: "https://gmrepo.humangut.info/api/"
+    has_api: true
+    
+  gutmetanet:
+    url: "https://gutmetanet.deepomics.org"
+    has_api: false
+    download_page: "https://gutmetanet.deepomics.org/download"
+    
+  hgma:
+    url: "https://microbiomeatlas.org"
+    has_api: false
+    
+  curatedmetagenomic:
+    url: "https://waldronlab.io/curatedMetagenomicData/"
+    type: "R_package"
+    bioconductor: "curatedMetagenomicData"
+    
+  amdb:
+    url: "http://leb.snu.ac.kr/amdb"
+    has_api: false
+    note: "Animal microbiome database"
+    
+  magdb:
+    url: "https://magdb.nanhulab.ac.cn"
+    has_api: false
+    github: "https://github.com/YeGuoZJU/MAGdbV2"
+    
+  nibn_jmd:
+    url: "https://jmd.nibn.go.jp"
+    has_api: false
+    note: "Japan healthy individual profiles"
+    
+  mbcn:
+    url: "Not publicly available"
+    has_api: false
+    note: "Microbiome Collection Navigator"
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "microbiome_download.log"

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Food Hypersensitivity",
+  "mesh_id": "D005512",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:53.277300"
+}

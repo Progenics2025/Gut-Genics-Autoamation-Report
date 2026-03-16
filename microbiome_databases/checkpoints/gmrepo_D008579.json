@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Meningioma",
+  "mesh_id": "D008579",
+  "total_runs": 18,
+  "downloaded_runs": 18,
+  "last_offset": 18,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:49.051922"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Sepsis",
+  "mesh_id": "D018805",
+  "total_runs": 392,
+  "downloaded_runs": 392,
+  "last_offset": 392,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:06.843787"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Graves Disease",
+  "mesh_id": "D006111",
+  "total_runs": 157,
+  "downloaded_runs": 157,
+  "last_offset": 157,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:51.147894"
+}

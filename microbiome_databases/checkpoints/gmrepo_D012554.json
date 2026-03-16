@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Schistosomiasis japonica",
+  "mesh_id": "D012554",
+  "total_runs": 11,
+  "downloaded_runs": 11,
+  "last_offset": 11,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:25.596706"
+}

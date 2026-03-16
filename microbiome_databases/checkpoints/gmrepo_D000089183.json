@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Axial Spondyloarthritis",
+  "mesh_id": "D000089183",
+  "total_runs": 48,
+  "downloaded_runs": 48,
+  "last_offset": 48,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:45.751234"
+}

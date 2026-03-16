@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Asthma",
+  "mesh_id": "D001249",
+  "total_runs": 314,
+  "downloaded_runs": 314,
+  "last_offset": 314,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:26.697874"
+}

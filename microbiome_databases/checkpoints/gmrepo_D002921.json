@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Cicatrix",
+  "mesh_id": "D002921",
+  "total_runs": 40,
+  "downloaded_runs": 40,
+  "last_offset": 40,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:32.700531"
+}

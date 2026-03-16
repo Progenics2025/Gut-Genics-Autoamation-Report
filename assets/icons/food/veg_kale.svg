@@ -1,0 +1,21 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Kale leaf - curly, dark green, ruffled edges -->
+    <path fill="#2d6a4f" d="M36,12c-8,2-14,10-16,18-1,4-1,8,1,12,3,6,8,10,14,12,2,1,4,1,6,0,6-2,11-6,14-12,2-4,2-8,1-12C53,22,47,14,36,12Z"/>
+    <path fill="#40916c" d="M36,16c-6,2-10,8-12,14-1,3-1,6,1,9,2,5,6,8,10,10,2,0,3,0,5,0,4-2,8-5,10-10,2-3,2-6,1-9C49,24,44,18,36,16Z"/>
+    <!-- Curly edges -->
+    <path fill="#52b788" d="M24,30c-2,1-3,4-2,6,1,2,3,2,4,1s1-3,0-5C25.5,31,24.5,30,24,30Z"/>
+    <path fill="#52b788" d="M48,30c2,1,3,4,2,6-1,2-3,2-4,1s-1-3,0-5C46.5,31,47.5,30,48,30Z"/>
+    <path fill="#52b788" d="M30,20c-1-2,0-4,2-4s3,1,3,3-1,3-3,3C31,22,30.5,21,30,20Z"/>
+    <path fill="#52b788" d="M42,20c1-2,0-4-2-4s-3,1-3,3,1,3,3,3C41,22,41.5,21,42,20Z"/>
+    <!-- Stem -->
+    <path fill="#95d5b2" d="M34,48l2,16,2-16Z"/>
+    <!-- Center vein -->
+    <path fill="none" stroke="#95d5b2" stroke-width="1.5" stroke-linecap="round" d="M36,20v28"/>
+    <path fill="none" stroke="#95d5b2" stroke-width="1" stroke-linecap="round" d="M36,26l-6,6M36,26l6,6M36,32l-5,5M36,32l5,5M36,38l-4,4M36,38l4,4"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M36,12c-8,2-14,10-16,18-1,4-1,8,1,12,3,6,8,10,14,12,2,1,4,1,6,0,6-2,11-6,14-12,2-4,2-8,1-12C53,22,47,14,36,12Z"/>
+    <path fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.5" d="M34,48l2,16,2-16"/>
+  </g>
+</svg>

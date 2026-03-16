@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Kidney Failure, Chronic",
+  "mesh_id": "D007676",
+  "total_runs": 487,
+  "downloaded_runs": 487,
+  "last_offset": 487,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:23.673275"
+}

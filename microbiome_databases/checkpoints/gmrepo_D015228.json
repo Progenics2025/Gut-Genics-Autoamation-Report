@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hypertriglyceridemia",
+  "mesh_id": "D015228",
+  "total_runs": 8,
+  "downloaded_runs": 8,
+  "last_offset": 8,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:03.582291"
+}

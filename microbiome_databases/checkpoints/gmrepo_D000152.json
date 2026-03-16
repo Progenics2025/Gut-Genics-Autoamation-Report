@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Acne Vulgaris",
+  "mesh_id": "D000152",
+  "total_runs": 31,
+  "downloaded_runs": 31,
+  "last_offset": 31,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:15.951422"
+}

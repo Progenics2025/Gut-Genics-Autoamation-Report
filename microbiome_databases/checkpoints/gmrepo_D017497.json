@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hidradenitis Suppurativa",
+  "mesh_id": "D017497",
+  "total_runs": 86,
+  "downloaded_runs": 86,
+  "last_offset": 86,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:23.935051"
+}

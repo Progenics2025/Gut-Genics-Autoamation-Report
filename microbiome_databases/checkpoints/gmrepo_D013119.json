@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Spinal Cord Injuries",
+  "mesh_id": "D013119",
+  "total_runs": 86,
+  "downloaded_runs": 86,
+  "last_offset": 86,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:30.161687"
+}

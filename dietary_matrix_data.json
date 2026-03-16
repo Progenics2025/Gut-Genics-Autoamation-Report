@@ -1,0 +1,124 @@
+{
+  "Meat Products": [
+    {
+      "name": "Chicken",
+      "image": "foods/vitamin-b5/chicken.png"
+    },
+    {
+      "name": "Beef",
+      "image": "foods/vitamin-b12/beef.png"
+    },
+    {
+      "name": "Pork",
+      "image": "foods/vitamin-b12/beef.png"
+    },
+    {
+      "name": "Salmon",
+      "image": "foods/vitamin-e/salmon.png"
+    },
+    {
+      "name": "Trout",
+      "image": "foods/nonveg_fish.png"
+    }
+  ],
+  "Vegetables & Fruits": [
+    {
+      "name": "Spinach",
+      "image": "foods/vitamin-b5/spinach.png"
+    },
+    {
+      "name": "Broccoli",
+      "image": "foods/vitamin-b7/broccoli.png"
+    },
+    {
+      "name": "Carrot",
+      "image": "foods/image/carrot.png"
+    },
+    {
+      "name": "Apple",
+      "image": "foods/image/Apple.png"
+    },
+    {
+      "name": "Mango",
+      "image": "foods/vitamin-e/mango.png"
+    }
+  ],
+  "Milk Products": [
+    {
+      "name": "Milk",
+      "image": "foods/vitamin-b1/milk.png"
+    },
+    {
+      "name": "Cheese",
+      "image": "foods/vitamin-b12/cheese.png"
+    },
+    {
+      "name": "Yogurt",
+      "image": "foods/vitamin-b1/yogurt.png"
+    },
+    {
+      "name": "Butter",
+      "image": "foods/vitamin-d/butter.png"
+    },
+    {
+      "name": "Kefir",
+      "image": "foods/vitamin-b1/milk.png"
+    }
+  ],
+  "Cereals & Pulses": [
+    {
+      "name": "Brown Rice",
+      "image": "foods/vitamin-e/brown_rice.png"
+    },
+    {
+      "name": "Oats",
+      "image": "foods/vitamin-b7/oats.png"
+    },
+    {
+      "name": "Barley",
+      "image": "foods/vitamin-b7/barley.png"
+    },
+    {
+      "name": "Chickpeas",
+      "image": "foods/vitamin-e/chickpeas.png"
+    },
+    {
+      "name": "Quinoa",
+      "image": "foods/image/quino.png"
+    }
+  ],
+  "Avoid": [
+    {
+      "name": "Burger",
+      "image": "foods/image/burger.png"
+    },
+    {
+      "name": "Sausage",
+      "image": "foods/image/sausage.png"
+    },
+    {
+      "name": "Hot Dog",
+      "image": "foods/image/hot_dog.png"
+    },
+    {
+      "name": "Bacon",
+      "image": "foods/image/bacon.png"
+    },
+    {
+      "name": "Pickle",
+      "image": "foods/image/pickle.png"
+    },
+    {
+      "name": "Honey",
+      "image": "foods/image/honey.png"
+    },
+    {
+      "name": "Fried",
+      "image": "foods/vitamin-b7/sweet_potato.png"
+    },
+    {
+      "name": "Sugar",
+      "image": "foods/food_honey.png"
+    }
+  ]
+}

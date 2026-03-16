@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Schistosomiasis haematobia",
+  "mesh_id": "D012553",
+  "total_runs": 24,
+  "downloaded_runs": 24,
+  "last_offset": 24,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:11.330863"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Polycystic Ovary Syndrome",
+  "mesh_id": "D011085",
+  "total_runs": 474,
+  "downloaded_runs": 474,
+  "last_offset": 474,
+  "completed": true,
+  "timestamp": "2026-02-09T13:48:30.753961"
+}

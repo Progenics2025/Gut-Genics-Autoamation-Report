@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hypercholesterolemia",
+  "mesh_id": "D006937",
+  "total_runs": 37,
+  "downloaded_runs": 37,
+  "last_offset": 37,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:27.317655"
+}

@@ -1,0 +1,194 @@
+Field,Value
+PatientName,John Doe
+PatientID,P-123456
+PatientBMI,24.5
+SampleID,S-987654
+CollectionDate,2025-01-15
+ReportDate,2025-02-14
+TotalSpecies,159
+DiversityScore,72
+GeneCount,2.4M
+FunctionalScore,68
+RestorationTitle,Personalized Gut Restoration Plan
+RestorationObjective,Your customized nutrition protocol based on microbiome analysis to restore balance and improve overall health.
+FoodsToIncrease,"Fermented foods (Kimchi, Sauerkraut)
+High-fiber vegetables (Artichokes, Asparagus)
+Polyphenol-rich fruits (Blueberries, Pomegranates)"
+FoodsToLimit,"Processed sugars
+Artificial sweeteners
+Excessive red meat
+Alcohol"
+Supplements,"Probiotic (Lactobacillus rhamnosus GG)
+Prebiotic (Inulin fiber)
+Omega-3 Fatty Acids"
+MealPlan,<strong>Breakfast:</strong> Oatmeal with chia seeds and berries.<br><strong>Lunch:</strong> Quinoa salad with chickpeas and lemon dressing.<br><strong>Dinner:</strong> Grilled salmon with steamed broccoli.
+Lifestyle,"Daily 30-minute walk
+Stress management (Meditation/Yoga)
+Adequate sleep (7-8 hours)"
+alphaBetaDiversityChart_data,[159]
+alphaBetaDiversityChart_ref_data,"[100, 140, 180, 220, 250]"
+rychIndexChart_data,[150]
+rychIndexChart_ref_data,"[80, 120, 160, 200, 240]"
+shannonIndexChart_data,[3.5]
+shannonIndexChart_ref_data,"[2.5, 3.0, 3.8, 4.2, 4.8]"
+simpsonIndexChart_data,[0.8]
+simpsonIndexChart_ref_data,"[0.6, 0.7, 0.85, 0.9, 0.99]"
+kingdomDistributionChart_labels,"['Bacteria', 'Archaea', 'Fungi', 'Viruses', 'Eukaryota']"
+kingdomDistributionChart_data,"[95, 2, 1.5, 1, 0.5]"
+taxonomySankeyData_data,"{""labels"": [""Bacteria"", ""Firmicutes"", ""Bacteroidetes"", ""Faecalibacterium"", ""Bacteroides"", ""Prevotella""], ""nodeColors"": [""#1f77b4"", ""#2ca02c"", ""#d62728"", ""#9467bd"", ""#8c564b"", ""#e377c2""], ""flows"": [{""s"": 0, ""t"": 1, ""v"": 60}, {""s"": 0, ""t"": 2, ""v"": 40}, {""s"": 1, ""t"": 3, ""v"": 25}, {""s"": 2, ""t"": 4, ""v"": 20}, {""s"": 2, ""t"": 5, ""v"": 15}]}"
+phylumDistributionChart_data,"[45, 30, 10, 10, 5]"
+familyDistributionChart_data,"[15, 20, 10, 5, 25, 25]"
+familyDistributionChart_ref_data,"[20, 15, 15, 10, 20, 20]"
+microbiomeBaselineBoxPlot_data,"[10.5, 8.2, 5.5, 4.1, 9.8, 3.2, 2.1, 1.5, 8.5, 0.5]"
+microbiomeBaselineBoxPlot_ref_data,"[12.0, 7.5, 6.0, 5.0, 11.0, 4.0, 3.0, 2.0, 10.0, 0.2]"
+healthyComparisonChart_data,"[75, 60, 85, 70, 65, 80]"
+healthyComparisonChart_ref_data,"[80, 75, 80, 75, 80, 85]"
+beneficialHarmfulChart_data,"[5, 0, 0, 0, 2]"
+beneficialHarmfulChart_ref_data,"[10, 1, 1, 1, 5]"
+ratioFBChart_data,"[45, 55]"
+ratioFBChart_ref_data,"[40, 60]"
+ratioPAChart_data,"[60, 40]"
+ratioPAChart_ref_data,"[30, 70]"
+ratioPBChart_data,"[30, 70]"
+ratioPBChart_ref_data,"[20, 80]"
+acetateChart_data,"[10, 20, 35, 50, 60]"
+propionateChart_data,"[5, 10, 15, 20, 30]"
+butyrateChart_data,"[2, 5, 12, 18, 25]"
+vitaminB1Chart_data,[75]
+vitaminB1Chart_ref_data,"[50, 75]"
+vitaminB2Chart_data,[75]
+vitaminB2Chart_ref_data,"[50, 75]"
+vitaminB3Chart_data,[75]
+vitaminB3Chart_ref_data,"[50, 75]"
+vitaminB5Chart_data,[75]
+vitaminB5Chart_ref_data,"[50, 75]"
+vitaminB6Chart_data,[75]
+vitaminB6Chart_ref_data,"[50, 75]"
+vitaminB7Chart_data,[75]
+vitaminB7Chart_ref_data,"[50, 75]"
+vitaminB9Chart_data,[75]
+vitaminB9Chart_ref_data,"[50, 75]"
+vitaminB12Chart_data,[75]
+vitaminB12Chart_ref_data,"[50, 75]"
+vitaminCChart_data,[75]
+vitaminCChart_ref_data,"[50, 75]"
+vitaminK2Chart_data,[75]
+vitaminK2Chart_ref_data,"[50, 75]"
+functionalKeystoneData_data,"[{""species"": ""Akkermansia muciniphila"", ""value"": 3.5, ""ref"": 4.0}, {""species"": ""Faecalibacterium prausnitzii"", ""value"": 8.2, ""ref"": 10.0}, {""species"": ""Bifidobacterium longum"", ""value"": 2.1, ""ref"": 3.0}, {""species"": ""Roseburia intestinalis"", ""value"": 1.8, ""ref"": 2.5}, {""species"": ""Eubacterium rectale"", ""value"": 9.5, ""ref"": 11.0}, {""species"": ""Ruminococcus bromii"", ""value"": 0.5, ""ref"": 1.0}, {""species"": ""Bacteroides fragilis"", ""value"": 4.5, ""ref"": 5.0}, {""species"": ""Lactobacillus acidophilus"", ""value"": 0.2, ""ref"": 0.5}]"
+gutBrainAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+gutLungAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+gutLiverAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+gutMuscleAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+gutJointAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+gutAgingAxisNodes_data,"[""Metabolite A"", ""Pathway B"", ""Enzyme C"", ""Gene D"", ""Bacteria X""]"
+diseaseRiskChart_data,"[45, 30, 70, 25, 55, 20, 60, 40, 80, 35]"
+foodIntoleranceChart_data,"[60, 40, 40, 40, 20, 20]"
+amrDistributionChart_data,"[30, 20, 15, 15, 10, 10]"
+amrGeneBurdenChart_data,"[5, 3, 2, 2, 1, 1, 0]"
+dysbiosisIndexChart_data,"[8, 7, 6, 5, 4, 3]"
+infectionResistanceChart_data,"[70, 75, 80, 65, 70, 85]"
+infectionResistanceChart_ref_data,"[75, 75, 75, 75, 75, 75]"
+nutritionIntakeChart_data,"[35, 25, 20, 10, 10]"
+kt_balance,Your microbiome shows a moderate balance with significant potential for optimization through target prebiotic fiber intake.
+kt_metabolites,"Metabolite production, particularly butyrate, is within the normal range but can be enhanced to improve gut barrier function."
+kt_dysbiosis,"No significant pathogens detected; however, minor dysbiosis in the Firmicutes/Bacteroidetes ratio suggests a shift towards a more plant-based diet."
+evennessIndexChart_data,[0.75]
+evennessIndexChart_ref_data,"[0.4, 0.5, 0.6, 0.7, 0.8, 0.9]"
+amrGeneTable_data,"[{""gene"": ""tet(W)"", ""antibiotic"": ""Tetracycline"", ""microbes"": ""Bifidobacterium, Roseburia""}, {""gene"": ""erm(B)"", ""antibiotic"": ""Erythromycin"", ""microbes"": ""Enterococcus, Streptococcus""}]"
+inflammationBiomarkersTable_data,"[{""marker"": ""Fecal Calprotectin"", ""value"": ""45 \u00b5g/g"", ""range"": ""<50 \u00b5g/g"", ""status"": ""Normal""}, {""marker"": ""Zonulin"", ""value"": ""110 ng/mL"", ""range"": ""<107 ng/mL"", ""status"": ""Elevated""}]"
+clinicalIndicatorsTable_data,"[{""indicator"": ""Bacterial Richness"", ""range"": ""600-1200"", ""value"": ""850"", ""implication"": ""Indicates high resilience""}, {""indicator"": ""Pathogenic Load"", ""range"": ""<10%"", ""value"": ""2.5%"", ""implication"": ""Low risk of infection""}]"
+foodIntoleranceData_data,"[{""icon"": ""\ud83e\udd5b"", ""food"": ""Lactose"", ""level"": ""High"", ""recommendation"": ""Avoid dairy products or use lactase enzymes.""}, {""icon"": ""\ud83c\udf3e"", ""food"": ""Gluten"", ""level"": ""Low"", ""recommendation"": ""Well tolerated, no action needed.""}]"
+phylumInsights,The dominance of Firmicutes suggests an efficient energy extraction from your diet. Increasing Bacteroidetes through complex carbohydrates is recommended.
+superFoods,"- Jerusalem Artichokes: High in inulin to boost Bifidobacteria
+- Walnuts: Rich in polyunsaturated fats for anti-inflammatory effects
+- Pomegranate: Source of ellagitannins for Akkermansia support"
+pyramidCarbs_data,[45]
+pyramidProtein_data,[25]
+pyramidFibre_data,[15]
+pyramidVitamins_data,[10]
+pyramidFat_data,[5]
+pathogenicBacteriaData_data,"[{""species"": ""Enterococcus faecalis"", ""value"": 1.2, ""ref"": 0.5, ""inference"": ""Slightly elevated, monitor dietary habits.""}, {""species"": ""Clostridium difficile"", ""value"": 0.01, ""ref"": 0.1, ""inference"": ""Within normal limits.""}, {""species"": ""Salmonella sp."", ""value"": 0.0, ""ref"": 0.05, ""inference"": ""Not detected.""}, {""species"": ""Campylobacter sp."", ""value"": 0.02, ""ref"": 0.05, ""inference"": ""Trace amounts found, considered normal.""}, {""species"": ""Klebsiella pneumoniae"", ""value"": 0.1, ""ref"": 0.2, ""inference"": ""Normal abundance.""}]"
+inference_acetate,"Acetate is primarily produced in the colon through the fermentation of dietary fibres by gut
+                        microbiota. It plays a crucial role in regulating gut metabolism, enhancing energy balance,
+                        and modulating gut hormones like GLP-1 and PYY, which influence satiety and glucose control.
+                        Acetate also contributes to the overall microbial community by promoting a favourable
+                        environment for beneficial bacteria."
+inference_propionate,"Propionate is produced by gut microbiota during the fermentation of dietary fibres,
+                        particularly resistant starch and oligosaccharides. It plays a role in regulating glucose
+                        metabolism, reducing lipogenesis, and promoting gut health. Additionally, propionate has
+                        been shown to influence liver function by inhibiting cholesterol synthesis and modulating
+                        gut-brain communication."
+inference_butyrate,"Butyrate is produced in the colon by microbial fermentation of fibre, particularly resistant
+                        starch and inulin. It serves as a primary energy source for colonocytes, supports gut
+                        barrier integrity, reduces inflammation, and enhances mucosal protection. Butyrate also
+                        plays a role in regulating gene expression through histone deacetylase inhibition and has
+                        been linked to gut health, immunity, and metabolic benefits. Low levels of butyrate
+                        production have been observed in individuals with inflammatory bowel diseases (IBD)."
+scfa_alert_title,SCFA Production: Adequate
+scfa_alert_desc,"Your microbiome shows adequate short-chain fatty acid
+                        production supporting colon health."
+inference_vitaminB1,"Vitamin B1
+                    (Thiamine) supports gut microbiome health by promoting beneficial bacteria like Faecalibacterium
+                    prausnitzii and aiding carbohydrate metabolism. It helps improve gut motility, maintain energy
+                    balance, and prevent constipation. Adequate intake is important for maintaining a healthy digestive
+                    system."
+inference_vitaminB2,"Vitamin B2
+                    (Riboflavin) supports energy production and acts as an antioxidant, helping protect the gut lining
+                    from oxidative damage. It promotes a balanced gut microbiome and helps reduce inflammation.
+                    Riboflavin also supports skin health and overall well-being."
+inference_vitaminB3,"Vitamin B3
+                    (Niacin) helps maintain gut microbiota balance and supports overall intestinal health. It can be
+                    produced from tryptophan by gut microbes and contributes to a healthy gut environment. Niacin
+                    supports microbial diversity, reduces inflammation, and enhances short-chain fatty acid (SCFA)
+                    production for gut and systemic health."
+inference_vitaminB5,"Vitamin B5
+                    (Pantothenic acid) is essential for energy metabolism as it forms part of coenzyme A, helping break
+                    down fats and carbohydrates. It is produced by gut bacteria and absorbed in the intestine,
+                    supporting a healthy gut environment. Vitamin B5 also aids adrenal hormone production, reduces
+                    fatigue, and helps maintain intestinal balance."
+inference_vitaminB6,"Vitamin B6
+                    (Pyridoxine) supports amino acid metabolism, neurotransmitter production, and immune function,
+                    playing an important role in gut and overall health. It helps reduce inflammation and maintain a
+                    balanced gut microbiota, which may support mental well-being. Deficiency can lead to anemia, immune
+                    dysfunction, and neurological problems."
+inference_vitaminB7,"Vitamin B7
+                    (Biotin) supports fatty acid and amino acid metabolism and plays a key role in energy production. It
+                    is synthesized by gut bacteria and helps regulate microbial balance, inflammation, and immune
+                    function. Biotin, especially with probiotics, may support gut–brain axis health and improve overall
+                    well-being."
+inference_vitaminB9,"Vitamin B9
+                    (Folate) is essential for DNA synthesis, cell division, and proper methylation processes. It
+                    supports gut microbiota health, as some bacteria produce folate, helping improve microbial diversity
+                    and short-chain fatty acid (SCFA) production. Folate deficiency can lead to anemia, neural tube
+                    defects, and increased health risks due to impaired cell function."
+inference_vitaminB12,"Vitamin B12
+                    (Cobalamin) is essential for metabolic functions, including the methionine cycle, and supports
+                    overall gut and neurological health. Some gut bacteria interact with B12, influencing microbiome
+                    balance and gut–brain communication. Deficiency can lead to neurological disorders and impaired
+                    metabolic function."
+inference_vitaminK2,"Vitamin K, in
+                    the forms K1 (phylloquinone) and K2 (menaquinone), plays an important role in blood clotting, bone
+                    health, and cardiovascular function. Vitamin K2, found in fermented and animal foods, helps regulate
+                    calcium by activating specific proteins. The gut microbiome supports the conversion and absorption
+                    of bioactive Vitamin K2, enhancing its effectiveness."
+phase1_title,Elimination Diet (Week 1-4)
+phase1_subtitle,Gut Reset Phase: Focus on removing triggers and soothing inflammation.
+phase2_title,Foundation Building (Week 5-16)
+phase2_subtitle,Gut Restoration & Rebuilding Phase: Reintroducing fibers and diversity.
+phase3_title,Ongoing Maintenance
+phase3_subtitle,Gut Maintenance & Optimization Phase: Sustainable lifestyle habits.
+plate_carbs_percent,50
+plate_protein_percent,25
+plate_fats_percent,15
+plate_fiber_percent,10
+matrix_meat_title,Meat & Meat Products
+matrix_veg_title,🥬 Vegetables & Fruits
+matrix_milk_title,Milk & Milk Products
+matrix_cereal_title,Cereals & Pulses
+matrix_avoid_title,AVOID
+matrix_meat_json,"[{""name"": ""Chicken"", ""image"": ""foods/vitamin-b12/chicken.png""}, {""name"": ""Fish"", ""image"": ""foods/nonveg_fish.png""}, {""name"": ""Egg"", ""image"": ""foods/vitamin-b12/egg.png""}, {""name"": ""Beef"", ""image"": ""foods/vitamin-b12/beef.png""}, {""name"": ""Shrimp"", ""image"": ""foods/vitamin-e/shrimp.png""}]"
+matrix_veg_json,"[{""name"": ""Tomato"", ""image"": ""foods/vitamin-e/tomato.png""}, {""name"": ""Broccoli"", ""image"": ""foods/vitamin-b7/broccoli.png""}, {""name"": ""Apple"", ""image"": ""foods/image/Apple.png""}, {""name"": ""Spinach"", ""image"": ""foods/vitamin-b7/spinach.png""}, {""name"": ""Carrot"", ""image"": ""foods/image/carrot.png""}]"
+matrix_milk_json,"[{""name"": ""Milk"", ""image"": ""foods/vitamin-b1/milk.png""}, {""name"": ""Cheese"", ""image"": ""foods/vitamin-d/cheese.png""}, {""name"": ""Yogurt"", ""image"": ""foods/vitamin-b1/yogurt.png""}, {""name"": ""Butter"", ""image"": ""foods/vitamin-d/butter.png""}, {""name"": ""Kefir"", ""image"": ""foods/vitamin-b1/milk.png""}]"
+matrix_cereal_json,"[{""name"": ""Oats"", ""image"": ""foods/vitamin-b7/oats.png""}, {""name"": ""Rice"", ""image"": ""foods/vitamin-b3/brown_rice.png""}, {""name"": ""Quinoa"", ""image"": ""foods/image/quino.png""}, {""name"": ""Wheat"", ""image"": ""foods/vitamin-e/whole_wheat_bread.png""}, {""name"": ""Corn"", ""image"": ""foods/veg_corn.png""}]"
+matrix_milk_cereal_json,"[{""name"": ""Milk"", ""image"": ""foods/vitamin-b1/milk.png""}, {""name"": ""Cheese"", ""image"": ""foods/vitamin-d/cheese.png""}, {""name"": ""Yogurt"", ""image"": ""foods/vitamin-b1/yogurt.png""}, {""name"": ""Butter"", ""image"": ""foods/vitamin-d/butter.png""}, {""name"": ""Kefir"", ""image"": ""foods/vitamin-b1/milk.png""}, {""name"": ""Oats"", ""image"": ""foods/vitamin-b7/oats.png""}, {""name"": ""Rice"", ""image"": ""foods/vitamin-b3/brown_rice.png""}, {""name"": ""Quinoa"", ""image"": ""foods/image/quino.png""}, {""name"": ""Wheat"", ""image"": ""foods/vitamin-e/whole_wheat_bread.png""}, {""name"": ""Corn"", ""image"": ""foods/veg_corn.png""}]"
+matrix_avoid_json,"[{""name"": ""Burger"", ""image"": ""foods/image/burger.png""}, {""name"": ""Hot Dog"", ""image"": ""foods/image/hot_dog.png""}, {""name"": ""Fries"", ""image"": ""foods/image/fried.png""}, {""name"": ""Sausage"", ""image"": ""foods/image/sausage.png""}, {""name"": ""Fried"", ""image"": ""foods/image/fried.png""}, {""name"": ""Sugar"", ""image"": ""foods/image/sugar.png""}, {""name"": ""Bacon"", ""image"": ""foods/image/bacon.png""}, {""name"": ""Pickles"", ""image"": ""foods/image/pickle.png""}]"

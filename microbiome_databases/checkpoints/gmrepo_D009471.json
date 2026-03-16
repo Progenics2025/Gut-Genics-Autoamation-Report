@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Neuromyelitis Optica",
+  "mesh_id": "D009471",
+  "total_runs": 124,
+  "downloaded_runs": 124,
+  "last_offset": 124,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:25.028553"
+}

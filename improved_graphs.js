@@ -87,9 +87,9 @@ function createAlphaBetaDiversityChart(canvasId) {
                 {
                     label: 'Your Microbiome',
                     data: [
-                        {x: 3.2, y: 0.75},
-                        {x: 3.5, y: 0.78},
-                        {x: 3.1, y: 0.72}
+                        { x: 3.2, y: 0.75 },
+                        { x: 3.5, y: 0.78 },
+                        { x: 3.1, y: 0.72 }
                     ],
                     backgroundColor: 'rgba(46, 204, 113, 0.7)',
                     borderColor: 'rgb(46, 204, 113)',
@@ -101,9 +101,9 @@ function createAlphaBetaDiversityChart(canvasId) {
                 {
                     label: 'Healthy Reference',
                     data: [
-                        {x: 3.3, y: 0.76},
-                        {x: 3.4, y: 0.74},
-                        {x: 3.2, y: 0.77}
+                        { x: 3.3, y: 0.76 },
+                        { x: 3.4, y: 0.74 },
+                        { x: 3.2, y: 0.77 }
                     ],
                     backgroundColor: 'rgba(52, 152, 219, 0.6)',
                     borderColor: 'rgb(52, 152, 219)',
@@ -115,9 +115,9 @@ function createAlphaBetaDiversityChart(canvasId) {
                 {
                     label: 'Dysbiotic Pattern',
                     data: [
-                        {x: 2.1, y: 0.45},
-                        {x: 1.9, y: 0.42},
-                        {x: 2.2, y: 0.48}
+                        { x: 2.1, y: 0.45 },
+                        { x: 1.9, y: 0.42 },
+                        { x: 2.2, y: 0.48 }
                     ],
                     backgroundColor: 'rgba(231, 76, 60, 0.6)',
                     borderColor: 'rgb(231, 76, 60)',
@@ -136,7 +136,7 @@ function createAlphaBetaDiversityChart(canvasId) {
                     display: true,
                     position: 'top',
                     labels: {
-                        font: {size: 14, weight: 'bold'},
+                        font: { size: 14, weight: 'bold' },
                         padding: 20,
                         usePointStyle: true,
                         pointStyle: 'circle'
@@ -145,16 +145,16 @@ function createAlphaBetaDiversityChart(canvasId) {
                 tooltip: {
                     ...CHART_DEFAULTS.tooltip,
                     callbacks: {
-                        label: function(context) {
+                        label: function (context) {
                             const label = context.dataset.label || '';
                             const x = context.parsed.x.toFixed(2);
                             const y = context.parsed.y.toFixed(3);
                             return `${label}: α=${x}, β=${y}`;
                         },
-                        afterLabel: function(context) {
+                        afterLabel: function (context) {
                             if (context.datasetIndex === 0) {
-                                return context.parsed.x >= 3.0 ? 
-                                    '✓ Healthy diversity level' : 
+                                return context.parsed.x >= 3.0 ?
+                                    '✓ Healthy diversity level' :
                                     '⚠ Consider improving diversity';
                             }
                             return '';
@@ -177,7 +177,7 @@ function createAlphaBetaDiversityChart(canvasId) {
                                 display: true,
                                 content: 'Healthy Range',
                                 position: 'center',
-                                font: {size: 12, weight: 'bold'},
+                                font: { size: 12, weight: 'bold' },
                                 color: '#2ecc71'
                             }
                         },
@@ -194,7 +194,7 @@ function createAlphaBetaDiversityChart(canvasId) {
                                 display: true,
                                 content: 'Dysbiotic Range',
                                 position: 'center',
-                                font: {size: 12, weight: 'bold'},
+                                font: { size: 12, weight: 'bold' },
                                 color: '#e74c3c'
                             }
                         }
@@ -206,13 +206,13 @@ function createAlphaBetaDiversityChart(canvasId) {
                     title: {
                         display: true,
                         text: 'Alpha Diversity (Shannon Index)',
-                        font: {size: 15, weight: 'bold'},
+                        font: { size: 15, weight: 'bold' },
                         color: '#333'
                     },
                     min: 1.5,
                     max: 4,
                     ticks: {
-                        font: {size: 12},
+                        font: { size: 12 },
                         color: '#666'
                     },
                     grid: {
@@ -224,13 +224,13 @@ function createAlphaBetaDiversityChart(canvasId) {
                     title: {
                         display: true,
                         text: 'Beta Diversity (Bray-Curtis)',
-                        font: {size: 15, weight: 'bold'},
+                        font: { size: 15, weight: 'bold' },
                         color: '#333'
                     },
                     min: 0.3,
                     max: 0.9,
                     ticks: {
-                        font: {size: 12},
+                        font: { size: 12 },
                         color: '#666'
                     },
                     grid: {
@@ -241,7 +241,7 @@ function createAlphaBetaDiversityChart(canvasId) {
             },
             animation: {
                 ...CHART_DEFAULTS.animation,
-                onProgress: function(animation) {
+                onProgress: function (animation) {
                     // Optional: Custom animation progress handling
                 }
             }
@@ -298,24 +298,24 @@ function createKingdomDistributionChart(divId) {
         xaxis: {
             title: {
                 text: 'Kingdom Type',
-                font: {size: 14, weight: 'bold'}
+                font: { size: 14, weight: 'bold' }
             },
-            tickfont: {size: 12},
+            tickfont: { size: 12 },
             gridcolor: 'rgba(0, 0, 0, 0.05)',
             showline: false
         },
         yaxis: {
             title: {
                 text: 'Relative Abundance (%)',
-                font: {size: 14, weight: 'bold'}
+                font: { size: 14, weight: 'bold' }
             },
-            tickfont: {size: 12},
+            tickfont: { size: 12 },
             gridcolor: 'rgba(0, 0, 0, 0.05)',
             showline: false,
             range: [0, 100]
         },
         hovermode: 'closest',
-        margin: {t: 60, b: 60, l: 70, r: 40},
+        margin: { t: 60, b: 60, l: 70, r: 40 },
         plot_bgcolor: 'rgba(0, 0, 0, 0)',
         paper_bgcolor: 'rgba(0, 0, 0, 0)',
         font: {
@@ -329,7 +329,7 @@ function createKingdomDistributionChart(divId) {
                 y: 85,
                 text: '85%',
                 showarrow: false,
-                font: {size: 14, weight: 'bold', color: '#2ecc71'},
+                font: { size: 14, weight: 'bold', color: '#2ecc71' },
                 yshift: 15
             }
         ]
@@ -368,7 +368,7 @@ function createFamilyDistributionSankey(divId) {
                 // Phyla (0-2)
                 'Bacteroidetes', 'Firmicutes', 'Actinobacteria',
                 // Families (3-8)
-                'Bacteroidaceae', 'Prevotellaceae', 'Lachnospiraceae', 
+                'Bacteroidaceae', 'Prevotellaceae', 'Lachnospiraceae',
                 'Ruminococcaceae', 'Faecalibacterium', 'Bifidobacteriaceae'
             ],
             color: [
@@ -412,7 +412,7 @@ function createFamilyDistributionSankey(divId) {
             family: "'Inter', 'Segoe UI', sans-serif",
             size: 13
         },
-        margin: {t: 80, b: 40, l: 40, r: 40},
+        margin: { t: 80, b: 40, l: 40, r: 40 },
         plot_bgcolor: 'rgba(0, 0, 0, 0)',
         paper_bgcolor: 'rgba(0, 0, 0, 0)'
     };
@@ -426,114 +426,6 @@ function createFamilyDistributionSankey(divId) {
     Plotly.newPlot(element, data, layout, config);
 }
 
-// ============================================
-// 4. IMPROVED HEALTHY COMPARISON (RADAR)
-// ============================================
-
-function createHealthyComparisonChart(canvasId) {
-    const ctx = document.getElementById(canvasId);
-    if (!ctx) return;
-
-    new Chart(ctx, {
-        type: 'radar',
-        data: {
-            labels: [
-                'Diversity',
-                'Beneficial Species',
-                'Short-Chain Fatty Acids',
-                'Stability',
-                'Resilience',
-                'Immune Support'
-            ],
-            datasets: [
-                {
-                    label: 'Your Microbiome',
-                    data: [72, 68, 75, 70, 65, 72],
-                    borderColor: 'rgb(52, 152, 219)',
-                    backgroundColor: 'rgba(52, 152, 219, 0.25)',
-                    borderWidth: 3,
-                    pointRadius: 5,
-                    pointHoverRadius: 8,
-                    pointBackgroundColor: 'rgb(52, 152, 219)',
-                    pointBorderColor: '#fff',
-                    pointBorderWidth: 2
-                },
-                {
-                    label: 'Healthy Reference',
-                    data: [80, 80, 85, 80, 80, 85],
-                    borderColor: 'rgb(46, 204, 113)',
-                    backgroundColor: 'rgba(46, 204, 113, 0.15)',
-                    borderWidth: 2,
-                    borderDash: [5, 5],
-                    pointRadius: 4,
-                    pointHoverRadius: 7,
-                    pointBackgroundColor: 'rgb(46, 204, 113)',
-                    pointBorderColor: '#fff',
-                    pointBorderWidth: 2
-                }
-            ]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-                legend: {
-                    position: 'top',
-                    labels: {
-                        font: {size: 14, weight: 'bold'},
-                        padding: 20,
-                        usePointStyle: true
-                    }
-                },
-                tooltip: {
-                    ...CHART_DEFAULTS.tooltip,
-                    callbacks: {
-                        label: function(context) {
-                            const label = context.dataset.label;
-                            const value = context.parsed.r;
-                            const interpretation = getInterpretation(value, {
-                                excellent: 80,
-                                good: 70,
-                                moderate: 60
-                            });
-                            return `${label}: ${value}% ${interpretation}`;
-                        }
-                    }
-                }
-            },
-            scales: {
-                r: {
-                    beginAtZero: true,
-                    max: 100,
-                    min: 0,
-                    ticks: {
-                        stepSize: 20,
-                        font: {size: 11},
-                        backdropColor: 'rgba(255, 255, 255, 0.9)',
-                        backdropPadding: 4,
-                        color: '#666'
-                    },
-                    angleLines: {
-                        color: 'rgba(0, 0, 0, 0.1)',
-                        lineWidth: 1
-                    },
-                    grid: {
-                        color: 'rgba(0, 0, 0, 0.05)',
-                        circular: true
-                    },
-                    pointLabels: {
-                        font: {
-                            size: 13,
-                            weight: '500'
-                        },
-                        color: '#333'
-                    }
-                }
-            },
-            animation: CHART_DEFAULTS.animation
-        }
-    });
-}
 
 // ============================================
 // 5. COMBINED VITAMIN PRODUCTION CHART
@@ -580,7 +472,7 @@ function createCombinedVitaminChart(canvasId) {
                 tooltip: {
                     ...CHART_DEFAULTS.tooltip,
                     callbacks: {
-                        label: function(context) {
+                        label: function (context) {
                             const value = context.parsed.y;
                             const status = value >= 70 ? '✓ Adequate' : '⚠ Needs improvement';
                             return `Production: ${value}% - ${status}`;
@@ -604,7 +496,7 @@ function createCombinedVitaminChart(canvasId) {
                         display: false
                     },
                     ticks: {
-                        font: {size: 12, weight: 'bold'},
+                        font: { size: 12, weight: 'bold' },
                         color: '#333'
                     }
                 },
@@ -613,7 +505,7 @@ function createCombinedVitaminChart(canvasId) {
                     max: 100,
                     ticks: {
                         callback: (value) => value + '%',
-                        font: {size: 11},
+                        font: { size: 11 },
                         color: '#666'
                     },
                     grid: {
@@ -623,7 +515,7 @@ function createCombinedVitaminChart(canvasId) {
                     title: {
                         display: true,
                         text: 'Production Level (%)',
-                        font: {size: 14, weight: 'bold'},
+                        font: { size: 14, weight: 'bold' },
                         color: '#333'
                     }
                 }
@@ -704,7 +596,7 @@ function createCombinedSCFAChart(canvasId) {
                 legend: {
                     position: 'top',
                     labels: {
-                        font: {size: 14, weight: 'bold'},
+                        font: { size: 14, weight: 'bold' },
                         padding: 20,
                         usePointStyle: true
                     }
@@ -712,7 +604,7 @@ function createCombinedSCFAChart(canvasId) {
                 tooltip: {
                     ...CHART_DEFAULTS.tooltip,
                     callbacks: {
-                        afterLabel: function(context) {
+                        afterLabel: function (context) {
                             const datasetIndex = context.datasetIndex;
                             const weekIndex = context.dataIndex;
                             if (weekIndex > 0) {
@@ -738,7 +630,7 @@ function createCombinedSCFAChart(canvasId) {
                                 display: true,
                                 content: 'Target: Acetate 50 mmol/L',
                                 position: 'end',
-                                font: {size: 11},
+                                font: { size: 11 },
                                 color: '#2ecc71'
                             }
                         }
@@ -751,14 +643,14 @@ function createCombinedSCFAChart(canvasId) {
                         display: false
                     },
                     ticks: {
-                        font: {size: 12, weight: '500'},
+                        font: { size: 12, weight: '500' },
                         color: '#333'
                     }
                 },
                 y: {
                     beginAtZero: true,
                     ticks: {
-                        font: {size: 11},
+                        font: { size: 11 },
                         color: '#666'
                     },
                     grid: {
@@ -768,7 +660,7 @@ function createCombinedSCFAChart(canvasId) {
                     title: {
                         display: true,
                         text: 'Production Level (mmol/L)',
-                        font: {size: 14, weight: 'bold'},
+                        font: { size: 14, weight: 'bold' },
                         color: '#333'
                     }
                 }
@@ -784,17 +676,17 @@ function createCombinedSCFAChart(canvasId) {
 
 function initializeAllCharts() {
     console.log('Initializing improved charts...');
-    
+
     // Initialize each chart
     createAlphaBetaDiversityChart('alphaBetaDiversityChart');
     createKingdomDistributionChart('kingdomDistributionChart');
     createFamilyDistributionSankey('familyDistributionChart');
-    createHealthyComparisonChart('healthyComparisonChart');
-    
+
+
     // Create new combined charts
     createCombinedVitaminChart('combinedVitaminChart');
     createCombinedSCFAChart('combinedSCFAChart');
-    
+
     console.log('All charts initialized successfully!');
 }
 
@@ -812,9 +704,9 @@ if (document.readyState === 'loading') {
 
 // Optional: Re-initialize charts on window resize with debounce
 let resizeTimer;
-window.addEventListener('resize', function() {
+window.addEventListener('resize', function () {
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function() {
+    resizeTimer = setTimeout(function () {
         console.log('Window resized - charts will auto-adjust');
         // Charts automatically resize with responsive: true
     }, 250);

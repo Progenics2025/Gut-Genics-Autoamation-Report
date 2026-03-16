@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Liver Neoplasms",
+  "mesh_id": "D008113",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:18.122275"
+}

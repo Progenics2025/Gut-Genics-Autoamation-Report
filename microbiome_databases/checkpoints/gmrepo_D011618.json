@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Psychotic Disorders",
+  "mesh_id": "D011618",
+  "total_runs": 35,
+  "downloaded_runs": 35,
+  "last_offset": 35,
+  "completed": true,
+  "timestamp": "2026-02-09T13:50:50.867479"
+}

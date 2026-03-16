@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Anti-N-Methyl-D-Aspartate Receptor Encephalitis",
+  "mesh_id": "D060426",
+  "total_runs": 58,
+  "downloaded_runs": 58,
+  "last_offset": 58,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:33.686383"
+}

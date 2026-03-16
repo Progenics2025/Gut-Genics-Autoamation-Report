@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Autoimmune Diseases of the Nervous System",
+  "mesh_id": "D020274",
+  "total_runs": 16,
+  "downloaded_runs": 16,
+  "last_offset": 16,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:17.104117"
+}

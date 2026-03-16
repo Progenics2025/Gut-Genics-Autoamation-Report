@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Fatty Liver, Alcoholic",
+  "mesh_id": "D005235",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:14.696662"
+}

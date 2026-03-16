@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Helminthiasis",
+  "mesh_id": "D006373",
+  "total_runs": 68,
+  "downloaded_runs": 68,
+  "last_offset": 68,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:37.142394"
+}

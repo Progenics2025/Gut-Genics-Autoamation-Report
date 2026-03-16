@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Abortion, Spontaneous",
+  "mesh_id": "D000022",
+  "total_runs": 41,
+  "downloaded_runs": 41,
+  "last_offset": 41,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:46.634044"
+}

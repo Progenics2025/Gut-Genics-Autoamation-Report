@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Cholestasis",
+  "mesh_id": "D002779",
+  "total_runs": 69,
+  "downloaded_runs": 69,
+  "last_offset": 69,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:33.717879"
+}

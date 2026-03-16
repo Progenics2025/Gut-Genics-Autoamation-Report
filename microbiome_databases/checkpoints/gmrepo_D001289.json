@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Attention Deficit Disorder with Hyperactivity",
+  "mesh_id": "D001289",
+  "total_runs": 87,
+  "downloaded_runs": 87,
+  "last_offset": 87,
+  "completed": true,
+  "timestamp": "2026-02-09T13:52:45.408299"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Rett Syndrome",
+  "mesh_id": "D015518",
+  "total_runs": 42,
+  "downloaded_runs": 42,
+  "last_offset": 42,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:00.139401"
+}

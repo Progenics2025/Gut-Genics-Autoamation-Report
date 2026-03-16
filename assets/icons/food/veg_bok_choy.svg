@@ -1,0 +1,18 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Bok choy - white thick stems with green tops -->
+    <!-- White stems -->
+    <path fill="#f0f0e8" d="M28,64c-1-6,0-14,2-22,1-4,3-8,6-10,3,2,5,6,6,10,2,8,3,16,2,22Z"/>
+    <path fill="#e8e8d8" d="M32,64c0-5,1-12,2-18,0.5-2,1.5-4,2-5,0.5,1,1.5,3,2,5,1,6,2,13,2,18Z"/>
+    <!-- Green leaves -->
+    <path fill="#5c9e31" d="M22,36c-2-6,0-12,4-16,3-3,7-5,10-5,0,4-1,10-4,16C29,35,25,37,22,36Z"/>
+    <path fill="#5c9e31" d="M50,36c2-6,0-12-4-16-3-3-7-5-10-5,0,4,1,10,4,16C43,35,47,37,50,36Z"/>
+    <path fill="#40916c" d="M26,28c-1-4,1-8,4-10,2-2,5-3,6-3,0,3,0,7-2,11C32,29,29,30,26,28Z"/>
+    <path fill="#40916c" d="M46,28c1-4-1-8-4-10-2-2-5-3-6-3,0,3,0,7,2,11C40,29,43,30,46,28Z"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M28,64c-1-6,0-14,2-22,1-4,3-8,6-10,3,2,5,6,6,10,2,8,3,16,2,22"/>
+    <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22,36c-2-6,0-12,4-16,3-3,7-5,10-5,0,4-1,10-4,16C29,35,25,37,22,36Z"/>
+    <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M50,36c2-6,0-12-4-16-3-3-7-5-10-5,0,4,1,10,4,16C43,35,47,37,50,36Z"/>
+  </g>
+</svg>

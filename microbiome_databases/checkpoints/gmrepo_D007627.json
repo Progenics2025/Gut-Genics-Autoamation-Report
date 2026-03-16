@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Keloid",
+  "mesh_id": "D007627",
+  "total_runs": 35,
+  "downloaded_runs": 35,
+  "last_offset": 35,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:12.779274"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Mucocutaneous Lymph Node Syndrome",
+  "mesh_id": "D009080",
+  "total_runs": 60,
+  "downloaded_runs": 60,
+  "last_offset": 60,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:57.382991"
+}

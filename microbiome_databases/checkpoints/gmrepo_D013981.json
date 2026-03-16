@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Tic Disorders",
+  "mesh_id": "D013981",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:53.149675"
+}

@@ -1,0 +1,29 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Wheat - single golden wheat stalk with awns -->
+    <path fill="none" stroke="#a67c00" stroke-width="2" d="M36,56V20"/>
+    <!-- Wheat kernels left -->
+    <ellipse cx="31" cy="18" rx="3" ry="5" fill="#f4aa41" transform="rotate(-15,31,18)"/>
+    <ellipse cx="30" cy="26" rx="3" ry="5" fill="#f4aa41" transform="rotate(-15,30,26)"/>
+    <ellipse cx="30" cy="34" rx="3" ry="5" fill="#f4aa41" transform="rotate(-15,30,34)"/>
+    <!-- Wheat kernels right -->
+    <ellipse cx="41" cy="22" rx="3" ry="5" fill="#f4aa41" transform="rotate(15,41,22)"/>
+    <ellipse cx="42" cy="30" rx="3" ry="5" fill="#f4aa41" transform="rotate(15,42,30)"/>
+    <ellipse cx="42" cy="38" rx="3" ry="5" fill="#f4aa41" transform="rotate(15,42,38)"/>
+    <!-- Top kernel -->
+    <ellipse cx="36" cy="12" rx="3" ry="5" fill="#f4aa41"/>
+    <!-- Awns (whiskers) -->
+    <path fill="none" stroke="#c68a17" stroke-width="1" stroke-linecap="round" d="M36,7l0-3M31,13l-4-4M41,17l4-4M30,21l-5-3M42,25l5-3"/>
+    <!-- Stem base -->
+    <path fill="none" stroke="#a67c00" stroke-width="2" stroke-linecap="round" d="M36,56l-4,8M36,56l4,8"/>
+  </g>
+  <g id="line">
+    <ellipse cx="31" cy="18" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(-15,31,18)"/>
+    <ellipse cx="30" cy="26" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(-15,30,26)"/>
+    <ellipse cx="30" cy="34" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(-15,30,34)"/>
+    <ellipse cx="41" cy="22" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(15,41,22)"/>
+    <ellipse cx="42" cy="30" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(15,42,30)"/>
+    <ellipse cx="42" cy="38" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5" transform="rotate(15,42,38)"/>
+    <ellipse cx="36" cy="12" rx="3" ry="5" fill="none" stroke="#000" stroke-width="1.5"/>
+  </g>
+</svg>

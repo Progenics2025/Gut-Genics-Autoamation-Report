@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Colorectal Neoplasms, Hereditary Nonpolyposis",
+  "mesh_id": "D003123",
+  "total_runs": 18,
+  "downloaded_runs": 18,
+  "last_offset": 18,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:56.801716"
+}

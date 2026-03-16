@@ -1,0 +1,11 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR1778105,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778102,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778107,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778110,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778103,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778108,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778109,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778104,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778106,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,
+SRR1778101,PRJNA273295,Burns,D002056,Diseased,,United States,North America,,,,,,

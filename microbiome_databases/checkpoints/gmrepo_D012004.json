@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Rectal Neoplasms",
+  "mesh_id": "D012004",
+  "total_runs": 18,
+  "downloaded_runs": 18,
+  "last_offset": 18,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:57.625883"
+}

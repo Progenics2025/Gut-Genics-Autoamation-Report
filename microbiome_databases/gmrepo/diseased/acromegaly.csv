@@ -1,0 +1,12 @@
+run_id,project_id,phenotype,mesh_id,health_status,disease_category,country,region,age,sex,bmi,antibiotics,nr_species,nr_genera
+SRR27172153,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,31.0,,,,,
+SRR27172170,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,61.0,,,,,
+SRR27172154,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,33.0,,,,,
+SRR27172150,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,25.0,,,,,
+SRR27172155,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,36.0,,,,,
+SRR27172156,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,42.0,,,,,
+SRR27172152,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,55.0,,,,,
+SRR27172169,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,42.0,,,,,
+SRR27172168,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,36.0,,,,,
+SRR27172160,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,49.0,,,,,
+SRR27172151,PRJNA1050923,Acromegaly,D000172,Diseased,,Turkey,Middle East,42.0,,,,,

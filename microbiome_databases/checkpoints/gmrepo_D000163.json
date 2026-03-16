@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Acquired Immunodeficiency Syndrome",
+  "mesh_id": "D000163",
+  "total_runs": 99,
+  "downloaded_runs": 99,
+  "last_offset": 99,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:54.234681"
+}

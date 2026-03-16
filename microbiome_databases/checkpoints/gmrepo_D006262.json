@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Health",
+  "mesh_id": "D006262",
+  "total_runs": 49587,
+  "downloaded_runs": 49587,
+  "last_offset": 49587,
+  "completed": true,
+  "timestamp": "2026-02-09T13:40:37.830229"
+}

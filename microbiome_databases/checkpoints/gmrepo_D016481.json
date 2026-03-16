@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Helicobacter Infections",
+  "mesh_id": "D016481",
+  "total_runs": 93,
+  "downloaded_runs": 93,
+  "last_offset": 93,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:46.083200"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Digestive System Diseases",
+  "mesh_id": "D004066",
+  "total_runs": 30,
+  "downloaded_runs": 30,
+  "last_offset": 30,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:47.051342"
+}

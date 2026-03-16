@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "COVID-19",
+  "mesh_id": "D000086382",
+  "total_runs": 2911,
+  "downloaded_runs": 2911,
+  "last_offset": 2911,
+  "completed": true,
+  "timestamp": "2026-02-09T13:43:48.718338"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Ischemic Stroke",
+  "mesh_id": "D000083242",
+  "total_runs": 288,
+  "downloaded_runs": 288,
+  "last_offset": 288,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:12.694662"
+}

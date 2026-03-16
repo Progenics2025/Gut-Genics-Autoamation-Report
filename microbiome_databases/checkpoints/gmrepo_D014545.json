@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Urinary Calculi",
+  "mesh_id": "D014545",
+  "total_runs": 83,
+  "downloaded_runs": 83,
+  "last_offset": 83,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:10.530687"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Non-alcoholic Fatty Liver Disease",
+  "mesh_id": "D065626",
+  "total_runs": 962,
+  "downloaded_runs": 962,
+  "last_offset": 962,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:12.502295"
+}

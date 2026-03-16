@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Diabetes Mellitus, Type 2",
+  "mesh_id": "D003924",
+  "total_runs": 1257,
+  "downloaded_runs": 1257,
+  "last_offset": 1257,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:00.477046"
+}

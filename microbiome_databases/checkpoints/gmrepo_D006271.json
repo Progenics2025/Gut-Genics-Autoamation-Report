@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Health Facility Closure",
+  "mesh_id": "D006271",
+  "total_runs": 1,
+  "downloaded_runs": 1,
+  "last_offset": 1,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:36.957152"
+}

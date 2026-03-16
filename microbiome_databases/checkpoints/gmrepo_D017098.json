@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "IgA Deficiency",
+  "mesh_id": "D017098",
+  "total_runs": 207,
+  "downloaded_runs": 207,
+  "last_offset": 207,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:50.272687"
+}

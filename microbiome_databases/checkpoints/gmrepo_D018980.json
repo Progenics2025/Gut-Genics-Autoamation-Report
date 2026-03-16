@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Williams Syndrome",
+  "mesh_id": "D018980",
+  "total_runs": 46,
+  "downloaded_runs": 46,
+  "last_offset": 46,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:04.626348"
+}

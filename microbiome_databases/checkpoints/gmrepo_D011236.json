@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Prediabetic State",
+  "mesh_id": "D011236",
+  "total_runs": 66,
+  "downloaded_runs": 66,
+  "last_offset": 66,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:03.534199"
+}

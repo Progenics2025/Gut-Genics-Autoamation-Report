@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Renal Insufficiency, Chronic",
+  "mesh_id": "D051436",
+  "total_runs": 867,
+  "downloaded_runs": 867,
+  "last_offset": 867,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:23.117296"
+}

@@ -1,0 +1,14 @@
+<svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <g id="color">
+    <!-- Bottle shell -->
+    <path fill="#F3F4F6" d="M30 10h12v6H30v-6zM32 16h8v8l8 6v32H24V30l8-6V16z"/>
+    <!-- Liquid (Clear/White for Coconut Oil) -->
+    <path fill="#FFFFFF" d="M26 35h20v25H26V35z"/>
+    <!-- Label/Coconut Icon -->
+    <circle cx="36" cy="45" r="5" fill="#6B4F29"/>
+    <circle cx="36" cy="45" r="3" fill="#FFF"/>
+  </g>
+  <g id="line">
+    <path fill="none" stroke="#000" stroke-width="2" d="M30 10h12v6H30v-6zM32 16h8v8l8 6v32H24V30l8-6V16z"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Gallstones",
+  "mesh_id": "D042882",
+  "total_runs": 79,
+  "downloaded_runs": 79,
+  "last_offset": 79,
+  "completed": true,
+  "timestamp": "2026-02-09T13:54:13.769797"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Leukemia",
+  "mesh_id": "D007938",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:10.465305"
+}

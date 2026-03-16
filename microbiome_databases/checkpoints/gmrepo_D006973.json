@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hypertension",
+  "mesh_id": "D006973",
+  "total_runs": 110,
+  "downloaded_runs": 110,
+  "last_offset": 110,
+  "completed": true,
+  "timestamp": "2026-02-09T13:47:09.386605"
+}

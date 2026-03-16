@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Pancreatic Neoplasms",
+  "mesh_id": "D010190",
+  "total_runs": 155,
+  "downloaded_runs": 155,
+  "last_offset": 155,
+  "completed": true,
+  "timestamp": "2026-02-09T13:52:34.833101"
+}

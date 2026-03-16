@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Obesity",
+  "mesh_id": "D009765",
+  "total_runs": 629,
+  "downloaded_runs": 629,
+  "last_offset": 629,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:49.969704"
+}

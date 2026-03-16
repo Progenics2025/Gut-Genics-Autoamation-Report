@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Uterine Cervical Neoplasms",
+  "mesh_id": "D002583",
+  "total_runs": 41,
+  "downloaded_runs": 41,
+  "last_offset": 41,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:50.773829"
+}

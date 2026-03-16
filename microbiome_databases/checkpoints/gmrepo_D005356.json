@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Fibromyalgia",
+  "mesh_id": "D005356",
+  "total_runs": 94,
+  "downloaded_runs": 94,
+  "last_offset": 94,
+  "completed": true,
+  "timestamp": "2026-02-09T13:49:41.019794"
+}

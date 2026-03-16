@@ -1,0 +1,96 @@
+Field Name,Value
+patient-name,John Doe
+patient-id,PG-12345
+sample-id,S-998877
+report-date,05 Feb 2026
+patient-age,35
+patient-gender,Male
+evennessIndexChart_data,[0.75]
+evennessIndexChart_ref_data,"[0.4, 0.5, 0.6, 0.7, 0.8, 0.9]"
+rychIndexChart_data,[65]
+shannonIndexChart_data,[3.2]
+PartE_Shannon_Index,3.2
+simpsonIndexChart_data,[0.9]
+phylumDistributionChart_data,"[45, 30, 10, 8, 5, 2]"
+bacteriaDistributionChart_data,"[25, 20, 15, 10, 8, 5, 5, 4, 4, 4]"
+kingdomDistributionChart_data,[100]
+familyDistributionChart_data,"[30, 20, 15, 10, 10, 15]"
+ratioFBChart_data,"[40, 60]"
+Ratio_FB_Value,1.5
+ratioPAChart_data,"[10, 25]"
+Ratio_PA_Value,2.5
+ratioPBChart_data,"[30, 10]"
+Ratio_PB_Value,0.33
+dysbiosisIndexChart_data,"[15, 25, 30, 45, 65]"
+PartE_Dysbiosis_Index,65
+infectionResistanceChart_data,"[40, 50, 60, 45, 55, 30]"
+PartE_Table_Richness,450
+PartE_Table_PathogenLoad,15%
+PartE_Table_SCFA,25%
+PartE_Table_Ratio,2.5
+acetateChart_data,[50]
+propionateChart_data,[30]
+butyrateChart_data,[10]
+PartF_SCFA_Acetate,50
+PartF_SCFA_Propionate,30
+PartF_SCFA_Butyrate,10
+PartF_SCFA_Total,90
+PartF_Calprotectin_Value,120
+PartF_Hpylori_Ag,Negative
+PartF_Hpylori_DNA,Not Detected
+PartF_Cdiff_Toxin,Negative
+PartF_Cdiff_DNA,Not Detected
+PartF_Ecoli_Commensal,Normal
+PartF_Ecoli_EAEC,Not Detected
+PartF_Ecoli_ETEC,Not Detected
+PartF_Ecoli_STEC,Not Detected
+PartF_Blood_CRP,2.5
+PartF_Blood_IL6,5.0
+PartF_Blood_LPS,15.0
+PartF_Blood_Glucose,95
+PartF_Blood_HbA1c,5.4
+PartF_Blood_Cholesterol,180
+PartF_Blood_LDL,100
+PartF_Blood_HDL,50
+PartF_Blood_Triglycerides,120
+PartF_Blood_Lymphocytes,30
+PartF_Blood_IgA,200
+gutBrainAxisChart_data,[45]
+gutLungAxisChart_data,[75]
+gutLiverAxisChart_data,[60]
+gutMuscleAxisChart_data,[85]
+gutJointAxisChart_data,[30]
+gutAgingAxisChart_data,[55]
+diseaseRiskChart_data,"[80, 20, 60, 40, 90, 10, 70, 30, 50, 25]"
+foodIntoleranceChart_data,"[90, 30, 20, 80, 50, 10, 5, 25]"
+amrDistributionChart_data,"[10, 5, 2, 1]"
+amrGeneBurdenChart_data,"[15, 25, 40, 20]"
+PartF_Tile_Prevalence,Moderate
+PartF_Tile_MDR,Detected
+PartF_Tile_Critical,None
+nutritionIntakeChart_data,"[80, 60, 90, 40, 50]"
+Beneficial_Species_Name,Bifidobacterium longum
+Beneficial_Species_Class,Actinobacteria
+Beneficial_Species_Abundance,Low (2%)
+Beneficial_Species_Impact,"Digestion, Immunity"
+Pathogenic_Species_Name,Clostridium difficile
+Pathogenic_Species_Class,Firmicutes
+Pathogenic_Species_Abundance,High (5%)
+Pathogenic_Species_Impact,"Inflammation, Diarrhea"
+PartH_Diet_Title,Gut Restoration Plan - Phase 1
+PartH_Diet_Objective,Reduce inflammation and repair gut barrier.
+PartH_Foods_Increase,Bone Broth | Kefir | Sauerkraut | Wild Salmon | Blueberries
+PartH_Foods_Limit,Processed Sugar | Gluten | Alcohol | Conventionally Raised Meat
+PartH_Supplements,L-Glutamine (5g daily) | Probiotic (50B CFU) | Zinc Carnosine | Omega-3
+PartH_Lifestyle,Intermittent Fasting (16:8) | Stress Management (Meditation) | Sleep 8 Hours
+PartH_Meal_Plan,Breakfast: Smoothie with collagen|Lunch: Quinoa salad with salmon|Dinner: Chicken soup with veggies|Snack: Handful of almonds
+PartF_Allergy_Dairy_IgE,Neg
+PartF_Allergy_Dairy_IgG,High
+PartF_Allergy_Eggs_IgE,Neg
+PartF_Allergy_Eggs_IgG,Mod
+PartF_Allergy_Wheat_IgE,Neg
+PartF_Allergy_Wheat_IgG,High
+PartF_Allergy_Peanuts_IgE,Pos
+PartF_Allergy_Peanuts_IgG,Neg
+PartF_Allergy_TreeNuts_IgE,Neg
+PartF_Allergy_TreeNuts_IgG,Neg

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Epilepsy",
+  "mesh_id": "D004827",
+  "total_runs": 21,
+  "downloaded_runs": 21,
+  "last_offset": 21,
+  "completed": true,
+  "timestamp": "2026-02-09T13:56:16.580624"
+}

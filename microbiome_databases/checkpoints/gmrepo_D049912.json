@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Growth Hormone-Secreting Pituitary Adenoma",
+  "mesh_id": "D049912",
+  "total_runs": 28,
+  "downloaded_runs": 28,
+  "last_offset": 28,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:11.114869"
+}

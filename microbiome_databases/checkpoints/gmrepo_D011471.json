@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Prostatic Neoplasms",
+  "mesh_id": "D011471",
+  "total_runs": 499,
+  "downloaded_runs": 499,
+  "last_offset": 499,
+  "completed": true,
+  "timestamp": "2026-02-09T13:43:20.691567"
+}

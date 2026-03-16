@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Multiple Sclerosis, Relapsing-Remitting",
+  "mesh_id": "D020529",
+  "total_runs": 98,
+  "downloaded_runs": 98,
+  "last_offset": 98,
+  "completed": true,
+  "timestamp": "2026-02-09T13:58:21.696866"
+}

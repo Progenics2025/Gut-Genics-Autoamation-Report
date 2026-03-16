@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Colitis, Lymphocytic",
+  "mesh_id": "D046730",
+  "total_runs": 10,
+  "downloaded_runs": 10,
+  "last_offset": 10,
+  "completed": true,
+  "timestamp": "2026-02-09T13:58:40.317058"
+}

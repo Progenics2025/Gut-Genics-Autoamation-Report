@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Schizophrenia",
+  "mesh_id": "D012559",
+  "total_runs": 420,
+  "downloaded_runs": 420,
+  "last_offset": 420,
+  "completed": true,
+  "timestamp": "2026-02-09T13:45:38.055129"
+}

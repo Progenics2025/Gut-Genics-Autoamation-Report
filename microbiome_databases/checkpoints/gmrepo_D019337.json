@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hematologic Neoplasms",
+  "mesh_id": "D019337",
+  "total_runs": 29,
+  "downloaded_runs": 29,
+  "last_offset": 29,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:28.186144"
+}

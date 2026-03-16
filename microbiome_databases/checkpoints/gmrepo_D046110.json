@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hypertension, Pregnancy-Induced",
+  "mesh_id": "D046110",
+  "total_runs": 129,
+  "downloaded_runs": 129,
+  "last_offset": 129,
+  "completed": true,
+  "timestamp": "2026-02-09T13:48:02.338814"
+}

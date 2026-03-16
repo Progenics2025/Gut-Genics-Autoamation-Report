@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Gastroesophageal Reflux",
+  "mesh_id": "D005764",
+  "total_runs": 40,
+  "downloaded_runs": 40,
+  "last_offset": 40,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:05.457982"
+}

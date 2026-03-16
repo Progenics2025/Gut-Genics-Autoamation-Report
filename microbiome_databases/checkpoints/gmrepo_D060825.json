@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Cognitive Dysfunction",
+  "mesh_id": "D060825",
+  "total_runs": 153,
+  "downloaded_runs": 153,
+  "last_offset": 153,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:55.113472"
+}

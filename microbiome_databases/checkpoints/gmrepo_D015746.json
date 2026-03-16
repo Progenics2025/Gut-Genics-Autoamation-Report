@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Abdominal Pain",
+  "mesh_id": "D015746",
+  "total_runs": 71,
+  "downloaded_runs": 71,
+  "last_offset": 71,
+  "completed": true,
+  "timestamp": "2026-02-09T13:59:08.571963"
+}

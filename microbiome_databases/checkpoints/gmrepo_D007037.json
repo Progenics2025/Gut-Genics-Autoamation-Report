@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Hypothyroidism",
+  "mesh_id": "D007037",
+  "total_runs": 57,
+  "downloaded_runs": 57,
+  "last_offset": 57,
+  "completed": true,
+  "timestamp": "2026-02-09T13:57:30.478310"
+}

@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Myositis",
+  "mesh_id": "D009220",
+  "total_runs": 19,
+  "downloaded_runs": 19,
+  "last_offset": 19,
+  "completed": true,
+  "timestamp": "2026-02-09T14:00:01.029256"
+}

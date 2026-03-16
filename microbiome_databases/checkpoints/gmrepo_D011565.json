@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Psoriasis",
+  "mesh_id": "D011565",
+  "total_runs": 187,
+  "downloaded_runs": 187,
+  "last_offset": 187,
+  "completed": true,
+  "timestamp": "2026-02-09T13:46:25.420423"
+}

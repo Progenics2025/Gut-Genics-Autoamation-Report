@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Stroke",
+  "mesh_id": "D020521",
+  "total_runs": 677,
+  "downloaded_runs": 677,
+  "last_offset": 677,
+  "completed": true,
+  "timestamp": "2026-02-09T13:58:17.982864"
+}

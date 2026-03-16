@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Arthritis, Rheumatoid",
+  "mesh_id": "D001172",
+  "total_runs": 544,
+  "downloaded_runs": 544,
+  "last_offset": 544,
+  "completed": true,
+  "timestamp": "2026-02-09T13:44:45.076441"
+}

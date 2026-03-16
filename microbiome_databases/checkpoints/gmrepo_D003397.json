@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Craniopharyngioma",
+  "mesh_id": "D003397",
+  "total_runs": 113,
+  "downloaded_runs": 113,
+  "last_offset": 113,
+  "completed": true,
+  "timestamp": "2026-02-09T13:51:08.709181"
+}

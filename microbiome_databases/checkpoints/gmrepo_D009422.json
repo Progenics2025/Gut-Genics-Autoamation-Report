@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Nervous System Diseases",
+  "mesh_id": "D009422",
+  "total_runs": 18,
+  "downloaded_runs": 18,
+  "last_offset": 18,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:33.081568"
+}

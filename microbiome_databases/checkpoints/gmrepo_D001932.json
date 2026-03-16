@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Brain Neoplasms",
+  "mesh_id": "D001932",
+  "total_runs": 12,
+  "downloaded_runs": 12,
+  "last_offset": 12,
+  "completed": true,
+  "timestamp": "2026-02-09T13:55:52.091499"
+}

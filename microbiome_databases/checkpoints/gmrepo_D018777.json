@@ -1,0 +1,10 @@
+{
+  "database": "gmrepo",
+  "phenotype": "Multiple Chemical Sensitivity",
+  "mesh_id": "D018777",
+  "total_runs": 30,
+  "downloaded_runs": 30,
+  "last_offset": 30,
+  "completed": true,
+  "timestamp": "2026-02-09T13:53:02.642228"
+}
